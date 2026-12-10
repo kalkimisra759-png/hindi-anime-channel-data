@@ -1,5 +1,6 @@
 {
- "generated_at": "2026-12-10T20:58:09Z",
+ "exampleProbe": [],
+ "generated_at": "2026-12-10T21:01:01Z",
  "source": "Prime /detail/<id> extraction (GitHub Actions): Bing ck/a decoding, Prime search JSON, DuckDuckGo",
  "exampleIdBelongsTo": null,
  "entries": [
@@ -22,6 +23,15 @@
    "score": 1.0
   },
   {
+   "title": "Bleach: Thousand-Year Blood War",
+   "type": "Anime",
+   "primeId": "0TSM51XHC0COY47WKLNH4J42XE",
+   "primeUrl": "https://www.primevideo.com/detail/0TSM51XHC0COY47WKLNH4J42XE",
+   "source": "bing",
+   "matchedText": "Prime Video: BLEACH: Thousand-Year Blood War - Season 1",
+   "score": 1.0
+  },
+  {
    "title": "That Time I Got Reincarnated as a Slime",
    "type": "Anime",
    "primeId": "0OD4QN4CRHXLXUNQO2DM6DGEVH",
@@ -37,6 +47,24 @@
    "primeUrl": "https://www.primevideo.com/detail/0JQYPK40U7KUUKMGZE05VSVOJV",
    "source": "bing",
    "matchedText": "Re:ZERO -Starting Life in Another World - Prime Video",
+   "score": 1.0
+  },
+  {
+   "title": "Sword Art Online",
+   "type": "Anime",
+   "primeId": "0LRNKEAMAWMMT8I2BXV519P3FD",
+   "primeUrl": "https://www.primevideo.com/detail/0LRNKEAMAWMMT8I2BXV519P3FD",
+   "source": "bing",
+   "matchedText": "Prime Video: Sword Art Online Alicization - Season 3",
+   "score": 1.0
+  },
+  {
+   "title": "Assassination Classroom",
+   "type": "Anime",
+   "primeId": "0R1ZRGOU0L1BUXSNWY03P24PGK",
+   "primeUrl": "https://www.primevideo.com/detail/0R1ZRGOU0L1BUXSNWY03P24PGK",
+   "source": "bing",
+   "matchedText": "Assassination Classroom - Prime Video",
    "score": 1.0
   },
   {
@@ -58,6 +86,15 @@
    "score": 1.0
   },
   {
+   "title": "Dr. Stone",
+   "type": "Anime",
+   "primeId": "0MW0LK0F7UG8GRIHYJG4D36GEF",
+   "primeUrl": "https://www.primevideo.com/detail/0MW0LK0F7UG8GRIHYJG4D36GEF",
+   "source": "bing",
+   "matchedText": "Dr. Stone - Prime Video",
+   "score": 1.0
+  },
+  {
    "title": "One-Punch Man",
    "type": "Anime",
    "primeId": "0GBUFZAB9R3FC60Q9MPMW4DN3O",
@@ -67,12 +104,30 @@
    "score": 1.0
   },
   {
+   "title": "I'm Standing on a Million Lives",
+   "type": "Anime",
+   "primeId": "0GHVN54J36B6U6OVLKECCX5UK3",
+   "primeUrl": "https://www.primevideo.com/detail/0GHVN54J36B6U6OVLKECCX5UK3",
+   "source": "bing",
+   "matchedText": "I'm Standing on a Million Lives - Prime Video",
+   "score": 1.0
+  },
+  {
    "title": "Gintama",
    "type": "Anime",
    "primeId": "0FCDH7ACH0ZNHLGP5E0JCE86XQ",
    "primeUrl": "https://www.primevideo.com/detail/0FCDH7ACH0ZNHLGP5E0JCE86XQ",
    "source": "bing",
    "matchedText": "Gintama - Prime Video",
+   "score": 1.0
+  },
+  {
+   "title": "Food Wars!: Shokugeki no Soma",
+   "type": "Anime",
+   "primeId": "0M8YK4ZE3HJWRKGYAOWKV1CV0S",
+   "primeUrl": "https://www.primevideo.com/detail/0M8YK4ZE3HJWRKGYAOWKV1CV0S",
+   "source": "bing",
+   "matchedText": "Food Wars! Shokugeki No Soma - Prime Video",
    "score": 1.0
   },
   {
@@ -103,12 +158,48 @@
    "score": 1.0
   },
   {
+   "title": "Chainsaw Man",
+   "type": "Anime",
+   "primeId": "0G6YAXRZW221NSA48HL4H6CI1E",
+   "primeUrl": "https://www.primevideo.com/detail/0G6YAXRZW221NSA48HL4H6CI1E",
+   "source": "bing",
+   "matchedText": "Chainsaw Man - Prime Video",
+   "score": 1.0
+  },
+  {
    "title": "Mob Psycho 100",
    "type": "Anime",
    "primeId": "0LVZLK7SDFC4K3C0IPOD20YBNP",
    "primeUrl": "https://www.primevideo.com/detail/0LVZLK7SDFC4K3C0IPOD20YBNP",
    "source": "bing",
    "matchedText": "Mob Psycho 100 - Prime Video",
+   "score": 1.0
+  },
+  {
+   "title": "Kaguya-sama: Love Is War",
+   "type": "Anime",
+   "primeId": "0M7SG1YJARGX348PK8VX4YZDXT",
+   "primeUrl": "https://www.primevideo.com/detail/0M7SG1YJARGX348PK8VX4YZDXT",
+   "source": "bing",
+   "matchedText": "Kaguya-sama: Love is War - Prime Video",
+   "score": 1.0
+  },
+  {
+   "title": "Zom 100: Bucket List of the Dead",
+   "type": "Anime",
+   "primeId": "0MSX3L1I5O2KHYWLDF7LZLQ44W",
+   "primeUrl": "https://www.primevideo.com/detail/0MSX3L1I5O2KHYWLDF7LZLQ44W",
+   "source": "bingp2",
+   "matchedText": "Zom 100: Bucket List of the Dead (English) - Prime Video",
+   "score": 1.0
+  },
+  {
+   "title": "My Unique Skill Makes Me OP Even at Level 1",
+   "type": "Anime",
+   "primeId": "0JJ8C0CMD0POBLKEYSC2X0R5KR",
+   "primeUrl": "https://www.primevideo.com/detail/0JJ8C0CMD0POBLKEYSC2X0R5KR",
+   "source": "bing",
+   "matchedText": "My Unique Skill Makes Me OP Even at Level 1 - Prime Video",
    "score": 1.0
   },
   {
@@ -130,6 +221,15 @@
    "score": 1.0
   },
   {
+   "title": "The First Order",
+   "type": "Donghua",
+   "primeId": "0PO0C89RRV43MXRE80U6HRA3AX",
+   "primeUrl": "https://www.primevideo.com/detail/0PO0C89RRV43MXRE80U6HRA3AX",
+   "source": "bing",
+   "matchedText": "The First Order - Prime Video",
+   "score": 1.0
+  },
+  {
    "title": "Kuroko's Basketball",
    "type": "Anime",
    "primeId": "0IG44R9A0Q2FX1M7VCKW6BNC5F",
@@ -144,15 +244,7 @@
    "title": "Bleach",
    "candidates": {
     "bing": [],
-    "bing2": [],
-    "prime": [],
-    "ddg": []
-   }
-  },
-  {
-   "title": "Bleach: Thousand-Year Blood War",
-   "candidates": {
-    "bing": [],
+    "bingp2": [],
     "bing2": [],
     "prime": [],
     "ddg": []
@@ -162,6 +254,7 @@
    "title": "My Hero Academia",
    "candidates": {
     "bing": [],
+    "bingp2": [],
     "bing2": [],
     "prime": [],
     "ddg": []
@@ -171,33 +264,7 @@
    "title": "Hunter x Hunter (2011)",
    "candidates": {
     "bing": [],
-    "bing2": [],
-    "prime": [],
-    "ddg": []
-   }
-  },
-  {
-   "title": "Sword Art Online",
-   "candidates": {
-    "bing": [],
-    "bing2": [],
-    "prime": [],
-    "ddg": []
-   }
-  },
-  {
-   "title": "Assassination Classroom",
-   "candidates": {
-    "bing": [],
-    "bing2": [],
-    "prime": [],
-    "ddg": []
-   }
-  },
-  {
-   "title": "Dr. Stone",
-   "candidates": {
-    "bing": [],
+    "bingp2": [],
     "bing2": [],
     "prime": [],
     "ddg": []
@@ -207,6 +274,7 @@
    "title": "Overlord",
    "candidates": {
     "bing": [],
+    "bingp2": [],
     "bing2": [],
     "prime": [],
     "ddg": []
@@ -216,15 +284,7 @@
    "title": "Dan Da Dan",
    "candidates": {
     "bing": [],
-    "bing2": [],
-    "prime": [],
-    "ddg": []
-   }
-  },
-  {
-   "title": "I'm Standing on a Million Lives",
-   "candidates": {
-    "bing": [],
+    "bingp2": [],
     "bing2": [],
     "prime": [],
     "ddg": []
@@ -234,6 +294,7 @@
    "title": "Campfire Cooking in Another World",
    "candidates": {
     "bing": [],
+    "bingp2": [],
     "bing2": [],
     "prime": [],
     "ddg": []
@@ -243,6 +304,7 @@
    "title": "JoJo's Bizarre Adventure",
    "candidates": {
     "bing": [],
+    "bingp2": [],
     "bing2": [],
     "prime": [],
     "ddg": []
@@ -252,6 +314,7 @@
    "title": "Haikyu!!",
    "candidates": {
     "bing": [],
+    "bingp2": [],
     "bing2": [],
     "prime": [],
     "ddg": []
@@ -261,15 +324,7 @@
    "title": "Blue Lock",
    "candidates": {
     "bing": [],
-    "bing2": [],
-    "prime": [],
-    "ddg": []
-   }
-  },
-  {
-   "title": "Food Wars!: Shokugeki no Soma",
-   "candidates": {
-    "bing": [],
+    "bingp2": [],
     "bing2": [],
     "prime": [],
     "ddg": []
@@ -279,24 +334,7 @@
    "title": "Welcome to Demon School! Iruma-kun",
    "candidates": {
     "bing": [],
-    "bing2": [],
-    "prime": [],
-    "ddg": []
-   }
-  },
-  {
-   "title": "Chainsaw Man",
-   "candidates": {
-    "bing": [],
-    "bing2": [],
-    "prime": [],
-    "ddg": []
-   }
-  },
-  {
-   "title": "Kaguya-sama: Love Is War",
-   "candidates": {
-    "bing": [],
+    "bingp2": [],
     "bing2": [],
     "prime": [],
     "ddg": []
@@ -306,6 +344,7 @@
    "title": "Goblin Slayer",
    "candidates": {
     "bing": [],
+    "bingp2": [],
     "bing2": [
      [
       "0LLETLX69T6YKAFYLRBEJKCBZW",
@@ -323,33 +362,8 @@
   {
    "title": "Rent-a-Girlfriend",
    "candidates": {
-    "bing": [
-     [
-      "0S4GR78PVDKU6P1J2VLP06IYO7",
-      "Prime Video: Season 1"
-     ],
-     [
-      "0S4GR78PVDKU6P1J2VLP06IYO7",
-      "Read more"
-     ],
-     [
-      "0SZ4KZ41QHCX11SFC9FQ8DMTC6",
-      "Prime Video: Season 5"
-     ],
-     [
-      "0SZ4KZ41QHCX11SFC9FQ8DMTC6",
-      "Read more"
-     ]
-    ],
-    "bing2": [],
-    "prime": [],
-    "ddg": []
-   }
-  },
-  {
-   "title": "Zom 100: Bucket List of the Dead",
-   "candidates": {
     "bing": [],
+    "bingp2": [],
     "bing2": [],
     "prime": [],
     "ddg": []
@@ -359,15 +373,7 @@
    "title": "Re:Monster",
    "candidates": {
     "bing": [],
-    "bing2": [],
-    "prime": [],
-    "ddg": []
-   }
-  },
-  {
-   "title": "My Unique Skill Makes Me OP Even at Level 1",
-   "candidates": {
-    "bing": [],
+    "bingp2": [],
     "bing2": [],
     "prime": [],
     "ddg": []
@@ -376,7 +382,18 @@
   {
    "title": "Oshi no Ko",
    "candidates": {
-    "bing": [],
+    "bing": [
+     [
+      "0PZTA4R91YDJYNMGUVLODMQ0BN",
+      "Prime Video: Season 1"
+     ]
+    ],
+    "bingp2": [
+     [
+      "0PZTA4R91YDJYNMGUVLODMQ0BN",
+      "Prime Video: Season 1"
+     ]
+    ],
     "bing2": [],
     "prime": [],
     "ddg": []
@@ -386,15 +403,7 @@
    "title": "A Mortal's Journey",
    "candidates": {
     "bing": [],
-    "bing2": [],
-    "prime": [],
-    "ddg": []
-   }
-  },
-  {
-   "title": "The First Order",
-   "candidates": {
-    "bing": [],
+    "bingp2": [],
     "bing2": [],
     "prime": [],
     "ddg": []
@@ -404,6 +413,7 @@
    "title": "First Dragon",
    "candidates": {
     "bing": [],
+    "bingp2": [],
     "bing2": [],
     "prime": [],
     "ddg": []
@@ -413,6 +423,7 @@
    "title": "Legend of Exorcism",
    "candidates": {
     "bing": [],
+    "bingp2": [],
     "bing2": [],
     "prime": [],
     "ddg": []
