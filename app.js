@@ -9,6 +9,7 @@ let CHANNELS = [];
 let TOTALS = {};
 let filtered = [];
 let lastFocused = null;
+let openShowKey = null;
 
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -38,6 +39,71 @@ function monogram(name) {
 function channelDots(channels) {
   return `<span class="channel-dots" aria-hidden="true">${channels.map((c) =>
     `<i style="background:${CHANNEL_COLORS[c] || "#8b5cf6"}" title="${esc(c)}"></i>`).join("")}</span>`;
+}
+
+/* ---------- artwork ---------- */
+function posterTag(show, cls) {
+  if (!show.poster) return "";
+  return `<img class="${cls}" src="${esc(show.poster)}" alt="" loading="lazy" aria-hidden="true" onload="this.classList.add('loaded')" onerror="this.remove()">`;
+}
+function slugKey(t) {
+  return String(t).toLowerCase().replace(/×/g, " x ").replace(/\(\d{4}\)/g, " ").replace(/[^a-z0-9]+/g, " ").trim().replace(/\s+/g, " ");
+}
+const ANILIST_SEARCH = {
+  "Bleach: Thousand-Year Blood War": "Bleach: Sennen Koukaisen-hen",
+  "A Mortal's Journey": "Fanren Xiu Xian Zhuan",
+  "Legend of Exorcism": "Legend of Exorcism",
+  "Heaven Official's Blessing": "Heaven Official's Blessing",
+};
+function applyPoster(show, url) {
+  show.poster = url;
+  const escKey = show.key.replace(/"/g, "");
+  const mkImg = (cls) => {
+    const img = new Image();
+    img.className = cls; img.alt = ""; img.setAttribute("aria-hidden", "true"); img.loading = "lazy";
+    img.onload = () => img.classList.add("loaded");
+    img.onerror = () => img.remove();
+    img.src = url;
+    return img;
+  };
+  document.querySelectorAll(`.card[data-key="${escKey}"] .card-poster`).forEach((p) => {
+    if (!p.querySelector(".card-img")) p.prepend(mkImg("card-img"));
+  });
+  document.querySelectorAll(`.spot-card[data-key="${escKey}"] .spot-mono`).forEach((p) => {
+    if (!p.querySelector(".spot-img")) p.appendChild(mkImg("spot-img"));
+  });
+  document.querySelectorAll(`.mx-row[data-mx-key="${escKey}"] .mx-thumb`).forEach((p) => {
+    if (!p.querySelector("img")) p.appendChild(mkImg("mx-thumb-img"));
+  });
+  if (openShowKey === show.key) {
+    const m = $("#mImg");
+    if (m) { m.src = url; m.hidden = false; m.onerror = () => { m.hidden = true; }; }
+  }
+}
+async function loadMxPosters() {
+  const targets = SHOWS.filter((s) => s.mxOnly && !s.poster);
+  if (!targets.length) return;
+  let cache = {};
+  try { cache = JSON.parse(localStorage.getItem("atlasPostersV1") || "{}"); } catch { cache = {}; }
+  let changed = false;
+  for (const show of targets) {
+    if (cache[show.key]) { applyPoster(show, cache[show.key]); continue; }
+    const term = ANILIST_SEARCH[show.name] || show.name;
+    try {
+      const r = await fetch("https://graphql.anilist.co", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify({ query: "query($s:String){Media(search:$s,type:ANIME){bannerImage,coverImage{extraLarge large}}}", variables: { s: term } }),
+      });
+      if (!r.ok) continue;
+      const j = await r.json();
+      const media = j && j.data && j.data.Media;
+      const url = media && (media.bannerImage || (media.coverImage && (media.coverImage.extraLarge || media.coverImage.large)));
+      if (url) { cache[show.key] = url; changed = true; applyPoster(show, url); }
+    } catch { /* offline/blocked — gradient fallback stays */ }
+    await new Promise((res) => setTimeout(res, 160));
+  }
+  if (changed) { try { localStorage.setItem("atlasPostersV1", JSON.stringify(cache)); } catch { /* ignore */ } }
 }
 
 /* ---------- stats ---------- */
@@ -76,7 +142,7 @@ function renderSpotlight() {
   $("#spotlight").innerHTML = top.map((s) => {
     const p = palette(s.name);
     return `<button type="button" class="spot-card" data-key="${esc(s.key)}" style="--spot-a:${p.a};--spot-b:${p.b}" aria-label="Open ${esc(s.name)} episode list">
-      <span class="spot-mono" aria-hidden="true">${esc(monogram(s.name))}</span>
+      <span class="spot-mono" aria-hidden="true">${esc(monogram(s.name))}${posterTag(s, "spot-img")}</span>
       <span><span class="spot-name">${esc(s.name)}</span><br /><span class="spot-meta">${s.episode_unique_count} Hindi episodes · ${esc(s.channels.join(" + "))}</span></span>
       <span class="spot-arrow" aria-hidden="true">→</span>
     </button>`;
@@ -120,6 +186,27 @@ function filtersActive() {
     $("#channelSelect").value !== "all" ||
     $("#sortSelect").value !== "az" ||
     activeFilter() !== "hindi";
+}
+
+function renderFeatured() {
+  const wrap = $("#featuredBanner");
+  if (!wrap || !SHOWS.length) return;
+  const feat = [...SHOWS].sort((a, b) => (b.episode_unique_count - a.episode_unique_count) || a.name.localeCompare(b.name))[0];
+  if (!feat) return;
+  const p = palette(feat.name);
+  const seasons = seasonLabels(feat);
+  wrap.innerHTML = `
+    <button type="button" class="featured-card" data-key="${esc(feat.key)}" style="--a:${p.a};--b:${p.b}" aria-label="Open the ${esc(feat.name)} episode vault">
+      ${posterTag(feat, "featured-img")}
+      <span class="featured-overlay">
+        <span class="featured-kicker">★ Featured vault</span>
+        <span class="featured-title">${esc(feat.name)}</span>
+        <span class="featured-meta">${feat.episode_unique_count} Hindi episodes${seasons.length ? ` · ${esc(seasons.join(" · "))}` : ""} · ${esc(feat.channels.join(" + "))}</span>
+        <span class="featured-cta">Open episode vault →</span>
+      </span>
+    </button>`;
+  const btn = wrap.querySelector(".featured-card");
+  if (btn) btn.addEventListener("click", () => openDrawer(feat.key, btn));
 }
 
 function renderGrid() {
@@ -170,6 +257,7 @@ function renderGrid() {
              aria-label="Open episode list for ${esc(show.name)}"
              data-key="${esc(show.key)}" style="--a:${p.a};--b:${p.b};animation-delay:${Math.min(i * 35, 520)}ms">
       <div class="card-poster" aria-hidden="true">
+        ${posterTag(show, "card-img")}
         <span class="card-mono">${esc(monogram(show.name))}</span>
         <span class="card-badges">
           <span class="badge hindi">● HINDI DUBBED</span>
@@ -221,8 +309,11 @@ function renderMx() {
     <h3 class="mx-group-title">${esc(type)} <span class="mx-count">${items.length} titles</span></h3>
     <div class="mx-grid">
       ${items.map((m) => `
-      <article class="mx-row">
-        <h4>${esc(m.title)}</h4>
+      <article class="mx-row" data-mx-key="${esc(m.matchedKey || slugKey(m.title))}">
+        <div class="mx-row-head">
+          <span class="mx-thumb" aria-hidden="true">${esc(monogram(m.title))}${posterTag((SHOWS.find((x) => x.key === (m.matchedKey || slugKey(m.title))) || {}), "mx-thumb-img")}</span>
+          <h4>${esc(m.title)}</h4>
+        </div>
         <span class="mx-free">FREE · ${esc(m.freeSeasonsShort || m.freeSeasons)}</span>
         <span class="mx-sub">${esc(mxEpsLine(m))}</span>
         <div class="mx-actions">
@@ -296,6 +387,12 @@ function openDrawer(key, returnFocusEl) {
   const show = SHOWS.find((s) => s.key === key);
   if (!show) return;
   lastFocused = returnFocusEl || document.activeElement;
+  openShowKey = show.key;
+  const mImg = $("#mImg");
+  if (mImg) {
+    if (show.poster) { mImg.src = show.poster; mImg.hidden = false; mImg.onerror = () => { mImg.hidden = true; }; }
+    else mImg.hidden = true;
+  }
 
   const p = palette(show.name);
   const hero = $("#mHero");
@@ -358,6 +455,7 @@ function openDrawer(key, returnFocusEl) {
   if (closeBtn) closeBtn.focus();
 }
 function closeDrawer() {
+  openShowKey = null;
   $("#modal").hidden = true;
   document.body.classList.remove("drawer-open");
   if (lastFocused && typeof lastFocused.focus === "function") lastFocused.focus();
@@ -486,7 +584,9 @@ async function init() {
     renderSpotlight();
     renderPlatforms();
     renderMx();
+    renderFeatured();
     renderGrid();
+    loadMxPosters();
   } catch (err) {
     $("#grid").innerHTML = `<div class="empty" style="grid-column:1/-1">
       <div class="empty-glyph" aria-hidden="true">!</div>

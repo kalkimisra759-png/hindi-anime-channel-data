@@ -7,7 +7,7 @@
 <meta name="description" content="42 Hindi-dubbed anime shows and 1,699 unique episodes from Muse India, Muse Hindi Dub, Ani-One India and Anime Times India — with per-episode links and an Excel tracker. Promos removed." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link rel="stylesheet" href="styles.css?v=4" />
+<link rel="stylesheet" href="styles.css?v=5" />
 </head>
 <body>
 <a class="skip-link" href="#report">Skip to the report</a>
@@ -47,7 +47,7 @@
         <span class="mt-line mt-grad">ANIME ATLAS</span>
       </h1>
       <p class="hero-sub">Every show with Hindi audio. Every season. Every episode link.
-        Promos, PVs, marathons and shorts — <strong>removed</strong>. Click any poster to open its full episode vault. <strong>41 titles also free on Amazon MX Player.</strong></p>
+        Promos, PVs, marathons and shorts — <strong>removed</strong>. Click any poster to open its full episode vault. <strong>43 titles also free on Amazon MX Player.</strong></p>
       <div class="hero-cta">
         <a class="btn btn-primary" href="#report">Explore the report <span aria-hidden="true">↓</span></a>
         <a class="btn btn-ghost" href="output/Hindi_Dubbed_Anime_Tracker.xlsx" download>Download Excel tracker</a>
@@ -69,6 +69,9 @@
     </div>
   </div>
 </section>
+
+<!-- ===== FEATURED BANNER ===== -->
+<section class="featured reveal" id="featuredBanner" aria-label="Featured show"></section>
 
 <!-- ===== TICKER ===== -->
 <div class="ticker" aria-hidden="true"><div class="ticker-track" id="ticker"></div></div>
@@ -164,6 +167,7 @@
   <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="mTitle" id="drawerPanel">
     <button class="drawer-close" data-close type="button" aria-label="Close episode list">×</button>
     <div class="drawer-hero" id="mHero">
+      <img class="drawer-img" id="mImg" alt="" hidden />
       <span class="drawer-mono" id="mMono" aria-hidden="true"></span>
       <div class="drawer-head">
         <p class="modal-kicker" id="mKicker"></p>
@@ -201,6 +205,6 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-<script src="app.js?v=4"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>
