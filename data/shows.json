@@ -3,12 +3,15 @@
  "source": "User-provided raw dump of Hindi-dubbed videos from 4 YouTube channels (2,135 videos)",
  "totals": {
   "channels": 4,
-  "shows": 42,
+  "shows": 64,
   "episode_videos": 2063,
   "unique_episodes": 1699,
   "compilations": 35,
   "extras": 9,
   "excluded_promo_clutter": 28,
+  "mx_entries": 41,
+  "mx_matched": 19,
+  "mx_only": 22,
   "raw_videos": 2135
  },
  "channels": [
@@ -72,6 +75,40 @@
   }
  ],
  "shows": [
+  {
+   "name": "A Mortal's Journey",
+   "key": "a mortal s journey",
+   "channels": [
+    "Amazon MX Player"
+   ],
+   "episode_unique_count": 0,
+   "episode_video_count": 0,
+   "compilation_count": 0,
+   "extra_count": 0,
+   "seasons": [
+    {
+     "season": null,
+     "season_num": null,
+     "count_unique": 0,
+     "videos": 0,
+     "min": null,
+     "max": null,
+     "numbers": [],
+     "complete_via_compilation": false
+    }
+   ],
+   "comp_seasons": [],
+   "episodes": [],
+   "compilations": [],
+   "extras": [],
+   "first_url": "https://www.mxplayer.in/show/watch-a-mortals-journey-series-online-321323aa9931f3a84c978537175b2e5b",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-a-mortals-journey-series-online-321323aa9931f3a84c978537175b2e5b",
+    "freeSeasons": "Season 1",
+    "type": "Donghua"
+   },
+   "mxOnly": true
+  },
   {
    "name": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World",
    "key": "as a reincarnated aristocrat, i'll use my appraisal skill to rise in the world",
@@ -232,7 +269,9 @@
    ],
    "compilations": [],
    "extras": [],
-   "first_url": "https://www.youtube.com/watch?v=dPuwXjxeShs"
+   "first_url": "https://www.youtube.com/watch?v=dPuwXjxeShs",
+   "mx": null,
+   "mxOnly": false
   },
   {
    "name": "Assassination Classroom",
@@ -790,7 +829,13 @@
    ],
    "compilations": [],
    "extras": [],
-   "first_url": "https://www.youtube.com/watch?v=wEhnJXEsgH8"
+   "first_url": "https://www.youtube.com/watch?v=wEhnJXEsgH8",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-assassination-classroom-series-online-24c01032195025fe0b090e1bfd37ab98",
+    "freeSeasons": "Seasons 1–2",
+    "type": "Anime"
+   },
+   "mxOnly": false
   },
   {
    "name": "Attack on Titan",
@@ -2954,7 +2999,77 @@
     }
    ],
    "extras": [],
-   "first_url": "https://www.youtube.com/watch?v=tKkHaK8MozI"
+   "first_url": "https://www.youtube.com/watch?v=tKkHaK8MozI",
+   "mx": null,
+   "mxOnly": false
+  },
+  {
+   "name": "Bleach",
+   "key": "bleach",
+   "channels": [
+    "Amazon MX Player"
+   ],
+   "episode_unique_count": 0,
+   "episode_video_count": 0,
+   "compilation_count": 0,
+   "extra_count": 0,
+   "seasons": [
+    {
+     "season": null,
+     "season_num": null,
+     "count_unique": 0,
+     "videos": 0,
+     "min": null,
+     "max": null,
+     "numbers": [],
+     "complete_via_compilation": false
+    }
+   ],
+   "comp_seasons": [],
+   "episodes": [],
+   "compilations": [],
+   "extras": [],
+   "first_url": "https://www.mxplayer.in/show/watch-bleach-series-online-4905a4a74ffaf1e8cd575a376cc3c627",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-bleach-series-online-4905a4a74ffaf1e8cd575a376cc3c627",
+    "freeSeasons": "Episodes 1–109",
+    "type": "Anime"
+   },
+   "mxOnly": true
+  },
+  {
+   "name": "Bleach: Thousand-Year Blood War",
+   "key": "bleach thousand year blood war",
+   "channels": [
+    "Amazon MX Player"
+   ],
+   "episode_unique_count": 0,
+   "episode_video_count": 0,
+   "compilation_count": 0,
+   "extra_count": 0,
+   "seasons": [
+    {
+     "season": null,
+     "season_num": null,
+     "count_unique": 0,
+     "videos": 0,
+     "min": null,
+     "max": null,
+     "numbers": [],
+     "complete_via_compilation": false
+    }
+   ],
+   "comp_seasons": [],
+   "episodes": [],
+   "compilations": [],
+   "extras": [],
+   "first_url": "https://www.mxplayer.in/show/watch-bleach-thousandyear-blood-war-series-online-6fd6d7113128dd85ede1d6c0a9b9ced9",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-bleach-thousandyear-blood-war-series-online-6fd6d7113128dd85ede1d6c0a9b9ced9",
+    "freeSeasons": "Cour 1+",
+    "type": "Anime"
+   },
+   "mxOnly": true
   },
   {
    "name": "BLUE LOCK",
@@ -3413,7 +3528,13 @@
    ],
    "compilations": [],
    "extras": [],
-   "first_url": "https://www.youtube.com/watch?v=-7AD70jdntE"
+   "first_url": "https://www.youtube.com/watch?v=-7AD70jdntE",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-blue-lock-series-online-c541b5f2c29114f0874520dce27d9c90",
+    "freeSeasons": "Season 1",
+    "type": "Anime"
+   },
+   "mxOnly": false
   },
   {
    "name": "BOFURI: I Don’t Want to Get Hurt, so I’ll Max Out My Defense",
@@ -3742,7 +3863,9 @@
     }
    ],
    "extras": [],
-   "first_url": "https://www.youtube.com/watch?v=6sTzkSjiUBQ"
+   "first_url": "https://www.youtube.com/watch?v=6sTzkSjiUBQ",
+   "mx": null,
+   "mxOnly": false
   },
   {
    "name": "Campfire Cooking in Another World with My Absurd Skill",
@@ -4060,7 +4183,13 @@
     }
    ],
    "extras": [],
-   "first_url": "https://www.youtube.com/watch?v=DaQWe2-sajQ"
+   "first_url": "https://www.youtube.com/watch?v=DaQWe2-sajQ",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-campfire-cooking-in-another-world-with-my-absurd-skill/seasons/season-1-11cbc4683273ffb421088bf6cd489d6e",
+    "freeSeasons": "Seasons 1–2",
+    "type": "Anime"
+   },
+   "mxOnly": false
   },
   {
    "name": "Cells at Work!",
@@ -4244,7 +4373,77 @@
      "ep_in_season": null
     }
    ],
-   "first_url": "https://www.youtube.com/watch?v=pQP8SjxORVA"
+   "first_url": "https://www.youtube.com/watch?v=pQP8SjxORVA",
+   "mx": null,
+   "mxOnly": false
+  },
+  {
+   "name": "Chainsaw Man",
+   "key": "chainsaw man",
+   "channels": [
+    "Amazon MX Player"
+   ],
+   "episode_unique_count": 0,
+   "episode_video_count": 0,
+   "compilation_count": 0,
+   "extra_count": 0,
+   "seasons": [
+    {
+     "season": null,
+     "season_num": null,
+     "count_unique": 0,
+     "videos": 0,
+     "min": null,
+     "max": null,
+     "numbers": [],
+     "complete_via_compilation": false
+    }
+   ],
+   "comp_seasons": [],
+   "episodes": [],
+   "compilations": [],
+   "extras": [],
+   "first_url": "https://www.mxplayer.in/show/watch-chainsaw-man-series-online-eba58cd2ac23a9744072fb877555b31d",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-chainsaw-man-series-online-eba58cd2ac23a9744072fb877555b31d",
+    "freeSeasons": "Season 1",
+    "type": "Anime"
+   },
+   "mxOnly": true
+  },
+  {
+   "name": "Cinderella Chef",
+   "key": "cinderella chef",
+   "channels": [
+    "Amazon MX Player"
+   ],
+   "episode_unique_count": 0,
+   "episode_video_count": 0,
+   "compilation_count": 0,
+   "extra_count": 0,
+   "seasons": [
+    {
+     "season": null,
+     "season_num": null,
+     "count_unique": 0,
+     "videos": 0,
+     "min": null,
+     "max": null,
+     "numbers": [],
+     "complete_via_compilation": false
+    }
+   ],
+   "comp_seasons": [],
+   "episodes": [],
+   "compilations": [],
+   "extras": [],
+   "first_url": "https://www.mxplayer.in/show/watch-cinderella-chef-series-online-6cb5eb24aa416dbcbca94104d01498f8",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-cinderella-chef-series-online-6cb5eb24aa416dbcbca94104d01498f8",
+    "freeSeasons": "Seasons 1–3",
+    "type": "Donghua"
+   },
+   "mxOnly": true
   },
   {
    "name": "Classroom of the Elite",
@@ -4835,7 +5034,13 @@
    ],
    "compilations": [],
    "extras": [],
-   "first_url": "https://www.youtube.com/watch?v=S7LtjQvh6Qc"
+   "first_url": "https://www.youtube.com/watch?v=S7LtjQvh6Qc",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-classroom-of-the-elite/season-1/classroom-of-the-elite-ep-1-online-a4aca4501e7fc0ea22b4eb7fd3d2ef4a",
+    "freeSeasons": "Seasons 1–3",
+    "type": "Anime"
+   },
+   "mxOnly": false
   },
   {
    "name": "DAN DA DAN",
@@ -5129,7 +5334,13 @@
    ],
    "compilations": [],
    "extras": [],
-   "first_url": "https://www.youtube.com/watch?v=JStare1TEDw"
+   "first_url": "https://www.youtube.com/watch?v=JStare1TEDw",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-dan-da-dan/season-1/thats-how-love-starts-ya-know-online-f7040374f786542e8e8589a5318da677",
+    "freeSeasons": "Seasons 1–2",
+    "type": "Anime"
+   },
+   "mxOnly": false
   },
   {
    "name": "Dekin no Mogura: The Earthbound Mole",
@@ -5170,7 +5381,77 @@
    ],
    "compilations": [],
    "extras": [],
-   "first_url": "https://www.youtube.com/watch?v=1Fax_OXhqx0"
+   "first_url": "https://www.youtube.com/watch?v=1Fax_OXhqx0",
+   "mx": null,
+   "mxOnly": false
+  },
+  {
+   "name": "Demon Slayer: Kimetsu no Yaiba",
+   "key": "demon slayer kimetsu no yaiba",
+   "channels": [
+    "Amazon MX Player"
+   ],
+   "episode_unique_count": 0,
+   "episode_video_count": 0,
+   "compilation_count": 0,
+   "extra_count": 0,
+   "seasons": [
+    {
+     "season": null,
+     "season_num": null,
+     "count_unique": 0,
+     "videos": 0,
+     "min": null,
+     "max": null,
+     "numbers": [],
+     "complete_via_compilation": false
+    }
+   ],
+   "comp_seasons": [],
+   "episodes": [],
+   "compilations": [],
+   "extras": [],
+   "first_url": "https://www.mxplayer.in/show/watch-demon-slayer-series-online-8f245ff90a4f7d0e11c2dd48b3de733d",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-demon-slayer-series-online-8f245ff90a4f7d0e11c2dd48b3de733d",
+    "freeSeasons": "Seasons 1–4",
+    "type": "Anime"
+   },
+   "mxOnly": true
+  },
+  {
+   "name": "Dr. Stone",
+   "key": "dr stone",
+   "channels": [
+    "Amazon MX Player"
+   ],
+   "episode_unique_count": 0,
+   "episode_video_count": 0,
+   "compilation_count": 0,
+   "extra_count": 0,
+   "seasons": [
+    {
+     "season": null,
+     "season_num": null,
+     "count_unique": 0,
+     "videos": 0,
+     "min": null,
+     "max": null,
+     "numbers": [],
+     "complete_via_compilation": false
+    }
+   ],
+   "comp_seasons": [],
+   "episodes": [],
+   "compilations": [],
+   "extras": [],
+   "first_url": "https://www.mxplayer.in/show/watch-dr-stone-series-online-6c0c4877501892a89d1cc51f37d35c25",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-dr-stone-series-online-6c0c4877501892a89d1cc51f37d35c25",
+    "freeSeasons": "Seasons 1–2",
+    "type": "Anime"
+   },
+   "mxOnly": true
   },
   {
    "name": "Easygoing Territory Defense by the Optimistic Lord",
@@ -5332,7 +5613,9 @@
    ],
    "compilations": [],
    "extras": [],
-   "first_url": "https://www.youtube.com/watch?v=HYtpisixpfg"
+   "first_url": "https://www.youtube.com/watch?v=HYtpisixpfg",
+   "mx": null,
+   "mxOnly": false
   },
   {
    "name": "Even Given the Worthless \"Appraiser\" Class, I'm Actually the Strongest",
@@ -5505,7 +5788,9 @@
     }
    ],
    "extras": [],
-   "first_url": "https://www.youtube.com/watch?v=_IzPlFJmqUo"
+   "first_url": "https://www.youtube.com/watch?v=_IzPlFJmqUo",
+   "mx": null,
+   "mxOnly": false
   },
   {
    "name": "Fairy Tail",
@@ -8659,7 +8944,9 @@
    ],
    "compilations": [],
    "extras": [],
-   "first_url": "https://www.youtube.com/watch?v=zs-jXgEm8HI"
+   "first_url": "https://www.youtube.com/watch?v=zs-jXgEm8HI",
+   "mx": null,
+   "mxOnly": false
   },
   {
    "name": "FAIRY TAIL 100 YEARS QUEST",
@@ -8700,7 +8987,213 @@
    ],
    "compilations": [],
    "extras": [],
-   "first_url": "https://www.youtube.com/watch?v=zBoaZKkDgmg"
+   "first_url": "https://www.youtube.com/watch?v=zBoaZKkDgmg",
+   "mx": null,
+   "mxOnly": false
+  },
+  {
+   "name": "First Dragon",
+   "key": "first dragon",
+   "channels": [
+    "Amazon MX Player"
+   ],
+   "episode_unique_count": 0,
+   "episode_video_count": 0,
+   "compilation_count": 0,
+   "extra_count": 0,
+   "seasons": [
+    {
+     "season": null,
+     "season_num": null,
+     "count_unique": 0,
+     "videos": 0,
+     "min": null,
+     "max": null,
+     "numbers": [],
+     "complete_via_compilation": false
+    }
+   ],
+   "comp_seasons": [],
+   "episodes": [],
+   "compilations": [],
+   "extras": [],
+   "first_url": "https://www.mxplayer.in/show/watch-first-dragon-series-online-dc02be2d67ec50f6225ad0b37c24b6cf",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-first-dragon-series-online-dc02be2d67ec50f6225ad0b37c24b6cf",
+    "freeSeasons": "Season 1",
+    "type": "Donghua"
+   },
+   "mxOnly": true
+  },
+  {
+   "name": "Food Wars!: Shokugeki no Soma",
+   "key": "food wars shokugeki no soma",
+   "channels": [
+    "Amazon MX Player"
+   ],
+   "episode_unique_count": 0,
+   "episode_video_count": 0,
+   "compilation_count": 0,
+   "extra_count": 0,
+   "seasons": [
+    {
+     "season": null,
+     "season_num": null,
+     "count_unique": 0,
+     "videos": 0,
+     "min": null,
+     "max": null,
+     "numbers": [],
+     "complete_via_compilation": false
+    }
+   ],
+   "comp_seasons": [],
+   "episodes": [],
+   "compilations": [],
+   "extras": [],
+   "first_url": "https://www.mxplayer.in/show/watch-food-wars-shokugeki-no-soma-series-online-8e939136429abba2d37b2895ba101397",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-food-wars-shokugeki-no-soma-series-online-8e939136429abba2d37b2895ba101397",
+    "freeSeasons": "Season 1",
+    "type": "Anime"
+   },
+   "mxOnly": true
+  },
+  {
+   "name": "Gintama",
+   "key": "gintama",
+   "channels": [
+    "Amazon MX Player"
+   ],
+   "episode_unique_count": 0,
+   "episode_video_count": 0,
+   "compilation_count": 0,
+   "extra_count": 0,
+   "seasons": [
+    {
+     "season": null,
+     "season_num": null,
+     "count_unique": 0,
+     "videos": 0,
+     "min": null,
+     "max": null,
+     "numbers": [],
+     "complete_via_compilation": false
+    }
+   ],
+   "comp_seasons": [],
+   "episodes": [],
+   "compilations": [],
+   "extras": [],
+   "first_url": "https://www.mxplayer.in/show/watch-gintama-series-online-ef58803dbcbf79c90fb59ebf2a8653d8",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-gintama-series-online-ef58803dbcbf79c90fb59ebf2a8653d8",
+    "freeSeasons": "Season 1",
+    "type": "Anime"
+   },
+   "mxOnly": true
+  },
+  {
+   "name": "Goblin Slayer",
+   "key": "goblin slayer",
+   "channels": [
+    "Amazon MX Player"
+   ],
+   "episode_unique_count": 0,
+   "episode_video_count": 0,
+   "compilation_count": 0,
+   "extra_count": 0,
+   "seasons": [
+    {
+     "season": null,
+     "season_num": null,
+     "count_unique": 0,
+     "videos": 0,
+     "min": null,
+     "max": null,
+     "numbers": [],
+     "complete_via_compilation": false
+    }
+   ],
+   "comp_seasons": [],
+   "episodes": [],
+   "compilations": [],
+   "extras": [],
+   "first_url": "https://www.mxplayer.in/show/watch-goblin-slayer-series-online-7753cf0b1b369a4e09dfa40022b20bf2",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-goblin-slayer-series-online-7753cf0b1b369a4e09dfa40022b20bf2",
+    "freeSeasons": "Season 1",
+    "type": "Anime"
+   },
+   "mxOnly": true
+  },
+  {
+   "name": "Haikyu!!",
+   "key": "haikyu",
+   "channels": [
+    "Amazon MX Player"
+   ],
+   "episode_unique_count": 0,
+   "episode_video_count": 0,
+   "compilation_count": 0,
+   "extra_count": 0,
+   "seasons": [
+    {
+     "season": null,
+     "season_num": null,
+     "count_unique": 0,
+     "videos": 0,
+     "min": null,
+     "max": null,
+     "numbers": [],
+     "complete_via_compilation": false
+    }
+   ],
+   "comp_seasons": [],
+   "episodes": [],
+   "compilations": [],
+   "extras": [],
+   "first_url": "https://www.mxplayer.in/show/watch-haikyu-series-online-ab1b3301b2cc06f2c5a7b4c6efc0bf06",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-haikyu-series-online-ab1b3301b2cc06f2c5a7b4c6efc0bf06",
+    "freeSeasons": "Season 1",
+    "type": "Anime"
+   },
+   "mxOnly": true
+  },
+  {
+   "name": "Heaven Official's Blessing",
+   "key": "heaven official s blessing",
+   "channels": [
+    "Amazon MX Player"
+   ],
+   "episode_unique_count": 0,
+   "episode_video_count": 0,
+   "compilation_count": 0,
+   "extra_count": 0,
+   "seasons": [
+    {
+     "season": null,
+     "season_num": null,
+     "count_unique": 0,
+     "videos": 0,
+     "min": null,
+     "max": null,
+     "numbers": [],
+     "complete_via_compilation": false
+    }
+   ],
+   "comp_seasons": [],
+   "episodes": [],
+   "compilations": [],
+   "extras": [],
+   "first_url": "https://www.mxplayer.in/show/watch-heaven-officials-blessing/seasons/season-1-6dfb6d4bdd0200de448e815156cd2fc7",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-heaven-officials-blessing/seasons/season-1-6dfb6d4bdd0200de448e815156cd2fc7",
+    "freeSeasons": "Season 1",
+    "type": "Donghua"
+   },
+   "mxOnly": true
   },
   {
    "name": "HUNTER×HUNTER",
@@ -11420,7 +11913,13 @@
     }
    ],
    "extras": [],
-   "first_url": "https://www.youtube.com/watch?v=AYRxom1higw"
+   "first_url": "https://www.youtube.com/watch?v=AYRxom1higw",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-hunter-x-hunter-series-online-686472fb4dfad577bea35ddb10949d1a",
+    "freeSeasons": "Episodes 1–100",
+    "type": "Anime"
+   },
+   "mxOnly": false
   },
   {
    "name": "I PARRY EVERYTHING",
@@ -11593,7 +12092,9 @@
     }
    ],
    "extras": [],
-   "first_url": "https://www.youtube.com/watch?v=y7g4yMSLlbc"
+   "first_url": "https://www.youtube.com/watch?v=y7g4yMSLlbc",
+   "mx": null,
+   "mxOnly": false
   },
   {
    "name": "I Was Reincarnated as the 7th Prince",
@@ -11922,7 +12423,43 @@
     }
    ],
    "extras": [],
-   "first_url": "https://www.youtube.com/watch?v=4k1YC2z5VOw"
+   "first_url": "https://www.youtube.com/watch?v=4k1YC2z5VOw",
+   "mx": null,
+   "mxOnly": false
+  },
+  {
+   "name": "I'm Standing on a Million Lives",
+   "key": "i m standing on a million lives",
+   "channels": [
+    "Amazon MX Player"
+   ],
+   "episode_unique_count": 0,
+   "episode_video_count": 0,
+   "compilation_count": 0,
+   "extra_count": 0,
+   "seasons": [
+    {
+     "season": null,
+     "season_num": null,
+     "count_unique": 0,
+     "videos": 0,
+     "min": null,
+     "max": null,
+     "numbers": [],
+     "complete_via_compilation": false
+    }
+   ],
+   "comp_seasons": [],
+   "episodes": [],
+   "compilations": [],
+   "extras": [],
+   "first_url": "https://www.mxplayer.in/show/watch-im-standing-on-a-million-lives-series-online-1fce4484cabcffb14c0fbff8082bc259",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-im-standing-on-a-million-lives-series-online-1fce4484cabcffb14c0fbff8082bc259",
+    "freeSeasons": "Seasons 1–2",
+    "type": "Anime"
+   },
+   "mxOnly": true
   },
   {
    "name": "JoJo's Bizarre Adventure",
@@ -13670,7 +14207,13 @@
     }
    ],
    "extras": [],
-   "first_url": "https://www.youtube.com/watch?v=QLFA1MkDkww"
+   "first_url": "https://www.youtube.com/watch?v=QLFA1MkDkww",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-jojos-bizarre-adventure/seasons/season-1-05b50cf14cf7f6c15e90cea81e615db7",
+    "freeSeasons": "Season 1",
+    "type": "Anime"
+   },
+   "mxOnly": false
   },
   {
    "name": "JUJUTSU KAISEN",
@@ -14217,7 +14760,13 @@
    ],
    "compilations": [],
    "extras": [],
-   "first_url": "https://www.youtube.com/watch?v=1Id_f3GDlus"
+   "first_url": "https://www.youtube.com/watch?v=1Id_f3GDlus",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-jujutsu-kaisen-series-online-c871a0719e229551978c6c6603aaeb11",
+    "freeSeasons": "Seasons 1–3",
+    "type": "Anime"
+   },
+   "mxOnly": false
   },
   {
    "name": "Junji Ito Collection",
@@ -14390,7 +14939,43 @@
      "ep_in_season": null
     }
    ],
-   "first_url": "https://www.youtube.com/watch?v=tC0N80cMdJA"
+   "first_url": "https://www.youtube.com/watch?v=tC0N80cMdJA",
+   "mx": null,
+   "mxOnly": false
+  },
+  {
+   "name": "Kaguya-sama: Love Is War",
+   "key": "kaguya sama love is war",
+   "channels": [
+    "Amazon MX Player"
+   ],
+   "episode_unique_count": 0,
+   "episode_video_count": 0,
+   "compilation_count": 0,
+   "extra_count": 0,
+   "seasons": [
+    {
+     "season": null,
+     "season_num": null,
+     "count_unique": 0,
+     "videos": 0,
+     "min": null,
+     "max": null,
+     "numbers": [],
+     "complete_via_compilation": false
+    }
+   ],
+   "comp_seasons": [],
+   "episodes": [],
+   "compilations": [],
+   "extras": [],
+   "first_url": "https://www.mxplayer.in/show/watch-kaguyasama-love-is-war/season-1/kaguyasama-love-is-war-ep-1-online-ba634d6cea97104ade9db8e3223bfdf9",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-kaguyasama-love-is-war/season-1/kaguyasama-love-is-war-ep-1-online-ba634d6cea97104ade9db8e3223bfdf9",
+    "freeSeasons": "Season 1",
+    "type": "Anime"
+   },
+   "mxOnly": true
   },
   {
    "name": "Love Unseen Beneath the Clear Night Sky",
@@ -14442,7 +15027,9 @@
    ],
    "compilations": [],
    "extras": [],
-   "first_url": "https://www.youtube.com/watch?v=70dmdht7zco"
+   "first_url": "https://www.youtube.com/watch?v=70dmdht7zco",
+   "mx": null,
+   "mxOnly": false
   },
   {
    "name": "Mob Psycho 100",
@@ -14912,7 +15499,13 @@
      "ep_in_season": null
     }
    ],
-   "first_url": "https://www.youtube.com/watch?v=eZ_rS0vj2Hg"
+   "first_url": "https://www.youtube.com/watch?v=eZ_rS0vj2Hg",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-mob-psycho-100-series-online-f4882bd59f9569a33171a160bc4bc75f",
+    "freeSeasons": "Season 1",
+    "type": "Anime"
+   },
+   "mxOnly": false
   },
   {
    "name": "Mushoku Tensei: Jobless Reincarnation",
@@ -16007,7 +16600,9 @@
      "ep_in_season": null
     }
    ],
-   "first_url": "https://www.youtube.com/watch?v=_eP2RM7FGK0"
+   "first_url": "https://www.youtube.com/watch?v=_eP2RM7FGK0",
+   "mx": null,
+   "mxOnly": false
   },
   {
    "name": "MY HERO ACADEMIA",
@@ -16730,7 +17325,13 @@
    ],
    "compilations": [],
    "extras": [],
-   "first_url": "https://www.youtube.com/watch?v=UrWfd2XQrig"
+   "first_url": "https://www.youtube.com/watch?v=UrWfd2XQrig",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-my-hero-academia-series-online-e7c68fb3951e61986af073a719c2ee4f",
+    "freeSeasons": "Seasons 1–4",
+    "type": "Anime"
+   },
+   "mxOnly": false
   },
   {
    "name": "My Unique Skill Makes Me OP Even at Level 1",
@@ -16870,7 +17471,13 @@
    ],
    "compilations": [],
    "extras": [],
-   "first_url": "https://www.youtube.com/watch?v=rLubaxQs8_g"
+   "first_url": "https://www.youtube.com/watch?v=rLubaxQs8_g",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-my-unique-skill-makes-me-op-even-at-level-1-series-online-504163a38f19140e15ab2fa55723a78d",
+    "freeSeasons": "Season 1",
+    "type": "Anime"
+   },
+   "mxOnly": false
   },
   {
    "name": "One-Punch Man",
@@ -17318,7 +17925,47 @@
    ],
    "compilations": [],
    "extras": [],
-   "first_url": "https://www.youtube.com/watch?v=sl8LwAqFOvo"
+   "first_url": "https://www.youtube.com/watch?v=sl8LwAqFOvo",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-one-punch-man/season-2/return-of-the-hero-online-09a3b1d53aeba90e176ebf5f0bbfca5c",
+    "freeSeasons": "Seasons 1–2",
+    "type": "Anime"
+   },
+   "mxOnly": false
+  },
+  {
+   "name": "Oshi no Ko",
+   "key": "oshi no ko",
+   "channels": [
+    "Amazon MX Player"
+   ],
+   "episode_unique_count": 0,
+   "episode_video_count": 0,
+   "compilation_count": 0,
+   "extra_count": 0,
+   "seasons": [
+    {
+     "season": null,
+     "season_num": null,
+     "count_unique": 0,
+     "videos": 0,
+     "min": null,
+     "max": null,
+     "numbers": [],
+     "complete_via_compilation": false
+    }
+   ],
+   "comp_seasons": [],
+   "episodes": [],
+   "compilations": [],
+   "extras": [],
+   "first_url": "https://www.mxplayer.in/show/watch-oshi-no-ko-series-online-f52ff527a81312af24ebd472a9e251da",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-oshi-no-ko-series-online-f52ff527a81312af24ebd472a9e251da",
+    "freeSeasons": "Season 1",
+    "type": "Anime"
+   },
+   "mxOnly": true
   },
   {
    "name": "OVERLORD",
@@ -17953,7 +18600,13 @@
    ],
    "compilations": [],
    "extras": [],
-   "first_url": "https://www.youtube.com/watch?v=xA69sCrsyto"
+   "first_url": "https://www.youtube.com/watch?v=xA69sCrsyto",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-overlord/seasons/season-1-9cc3d8525b12cd65fe4c8bae8dcb0506",
+    "freeSeasons": "Seasons 1–2",
+    "type": "Anime"
+   },
+   "mxOnly": false
   },
   {
    "name": "Ragna Crimson",
@@ -18247,7 +18900,47 @@
    ],
    "compilations": [],
    "extras": [],
-   "first_url": "https://www.youtube.com/watch?v=yT0T75OgAHo"
+   "first_url": "https://www.youtube.com/watch?v=yT0T75OgAHo",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-ragna-crimson-series-online-a89b083372aa6a4c2302cac83c7c90e8",
+    "freeSeasons": "Season 1",
+    "type": "Anime"
+   },
+   "mxOnly": false
+  },
+  {
+   "name": "Re:Monster",
+   "key": "re monster",
+   "channels": [
+    "Amazon MX Player"
+   ],
+   "episode_unique_count": 0,
+   "episode_video_count": 0,
+   "compilation_count": 0,
+   "extra_count": 0,
+   "seasons": [
+    {
+     "season": null,
+     "season_num": null,
+     "count_unique": 0,
+     "videos": 0,
+     "min": null,
+     "max": null,
+     "numbers": [],
+     "complete_via_compilation": false
+    }
+   ],
+   "comp_seasons": [],
+   "episodes": [],
+   "compilations": [],
+   "extras": [],
+   "first_url": "https://www.mxplayer.in/show/watch-re-monster/seasons/season-1-fc41c1ba606fac932d9a4cef956a8bfa",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-re-monster/seasons/season-1-fc41c1ba606fac932d9a4cef956a8bfa",
+    "freeSeasons": "Season 1",
+    "type": "Anime"
+   },
+   "mxOnly": true
   },
   {
    "name": "Re:ZERO -Starting Life in Another World",
@@ -19165,7 +19858,13 @@
      "ep_in_season": null
     }
    ],
-   "first_url": "https://www.youtube.com/watch?v=dMtxbs6M1gc"
+   "first_url": "https://www.youtube.com/watch?v=dMtxbs6M1gc",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-rezero-starting-life-in-another-world-series-online-1421e25cae193ff678e0337ecf974b71",
+    "freeSeasons": "Seasons 1–3",
+    "type": "Anime"
+   },
+   "mxOnly": false
   },
   {
    "name": "Reborn to Master the Blade",
@@ -19327,7 +20026,43 @@
    ],
    "compilations": [],
    "extras": [],
-   "first_url": "https://www.youtube.com/watch?v=eoMJ-UVWrf8"
+   "first_url": "https://www.youtube.com/watch?v=eoMJ-UVWrf8",
+   "mx": null,
+   "mxOnly": false
+  },
+  {
+   "name": "Rent-a-Girlfriend",
+   "key": "rent a girlfriend",
+   "channels": [
+    "Amazon MX Player"
+   ],
+   "episode_unique_count": 0,
+   "episode_video_count": 0,
+   "compilation_count": 0,
+   "extra_count": 0,
+   "seasons": [
+    {
+     "season": null,
+     "season_num": null,
+     "count_unique": 0,
+     "videos": 0,
+     "min": null,
+     "max": null,
+     "numbers": [],
+     "complete_via_compilation": false
+    }
+   ],
+   "comp_seasons": [],
+   "episodes": [],
+   "compilations": [],
+   "extras": [],
+   "first_url": "https://www.mxplayer.in/show/watch-rentagirlfriend-series-online-10efc2ce3e6bd68748be48a3b3d39904",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-rentagirlfriend-series-online-10efc2ce3e6bd68748be48a3b3d39904",
+    "freeSeasons": "Season 1",
+    "type": "Anime"
+   },
+   "mxOnly": true
   },
   {
    "name": "Skeleton Knight in Another World",
@@ -19489,7 +20224,9 @@
    ],
    "compilations": [],
    "extras": [],
-   "first_url": "https://www.youtube.com/watch?v=XoAKeIR2bdE"
+   "first_url": "https://www.youtube.com/watch?v=XoAKeIR2bdE",
+   "mx": null,
+   "mxOnly": false
   },
   {
    "name": "SPY×FAMILY",
@@ -20507,7 +21244,81 @@
      "ep_in_season": null
     }
    ],
-   "first_url": "https://www.youtube.com/watch?v=dXgq4u3ViFs"
+   "first_url": "https://www.youtube.com/watch?v=dXgq4u3ViFs",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-spy-family/season-1/spy-family-ep-1-online-f4c7456c6ea47d89fe6e7018c1170748",
+    "freeSeasons": "Seasons 1–2",
+    "type": "Anime"
+   },
+   "mxOnly": false
+  },
+  {
+   "name": "Sword Art Online",
+   "key": "sword art online",
+   "channels": [
+    "Amazon MX Player"
+   ],
+   "episode_unique_count": 0,
+   "episode_video_count": 0,
+   "compilation_count": 0,
+   "extra_count": 0,
+   "seasons": [
+    {
+     "season": null,
+     "season_num": null,
+     "count_unique": 0,
+     "videos": 0,
+     "min": null,
+     "max": null,
+     "numbers": [],
+     "complete_via_compilation": false
+    }
+   ],
+   "comp_seasons": [],
+   "episodes": [],
+   "compilations": [],
+   "extras": [],
+   "first_url": "https://www.mxplayer.in/show/watch-sword-art-online-series-online-d41785a923e556c3d8150ffdeb96093d",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-sword-art-online-series-online-d41785a923e556c3d8150ffdeb96093d",
+    "freeSeasons": "Seasons 1–2",
+    "type": "Anime"
+   },
+   "mxOnly": true
+  },
+  {
+   "name": "Sword of the Demon Hunter",
+   "key": "sword of the demon hunter",
+   "channels": [
+    "Amazon MX Player"
+   ],
+   "episode_unique_count": 0,
+   "episode_video_count": 0,
+   "compilation_count": 0,
+   "extra_count": 0,
+   "seasons": [
+    {
+     "season": null,
+     "season_num": null,
+     "count_unique": 0,
+     "videos": 0,
+     "min": null,
+     "max": null,
+     "numbers": [],
+     "complete_via_compilation": false
+    }
+   ],
+   "comp_seasons": [],
+   "episodes": [],
+   "compilations": [],
+   "extras": [],
+   "first_url": "https://www.mxplayer.in/show/watch-sword-of-the-demon-hunter-series-online-9f3c7a16d645d39bb75741fc8137f51f",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-sword-of-the-demon-hunter-series-online-9f3c7a16d645d39bb75741fc8137f51f",
+    "freeSeasons": "Season 1",
+    "type": "Anime"
+   },
+   "mxOnly": true
   },
   {
    "name": "Takopi's Original Sin",
@@ -20603,7 +21414,9 @@
    ],
    "compilations": [],
    "extras": [],
-   "first_url": "https://www.youtube.com/watch?v=tAryFRAwaiI"
+   "first_url": "https://www.youtube.com/watch?v=tAryFRAwaiI",
+   "mx": null,
+   "mxOnly": false
   },
   {
    "name": "Tamon's B-Side",
@@ -20776,7 +21589,9 @@
    ],
    "compilations": [],
    "extras": [],
-   "first_url": "https://www.youtube.com/watch?v=ahSGip8YENA"
+   "first_url": "https://www.youtube.com/watch?v=ahSGip8YENA",
+   "mx": null,
+   "mxOnly": false
   },
   {
    "name": "That Time I Got Reincarnated as a Slime",
@@ -21830,7 +22645,47 @@
     }
    ],
    "extras": [],
-   "first_url": "https://www.youtube.com/watch?v=B1LyaPY2SYw"
+   "first_url": "https://www.youtube.com/watch?v=B1LyaPY2SYw",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-that-time-i-got-reincarnated-as-a-slime-series-online-1f77222f5c62b8e954fbbfad9e80b155",
+    "freeSeasons": "Seasons 1–3",
+    "type": "Anime"
+   },
+   "mxOnly": false
+  },
+  {
+   "name": "The First Order",
+   "key": "the first order",
+   "channels": [
+    "Amazon MX Player"
+   ],
+   "episode_unique_count": 0,
+   "episode_video_count": 0,
+   "compilation_count": 0,
+   "extra_count": 0,
+   "seasons": [
+    {
+     "season": null,
+     "season_num": null,
+     "count_unique": 0,
+     "videos": 0,
+     "min": null,
+     "max": null,
+     "numbers": [],
+     "complete_via_compilation": false
+    }
+   ],
+   "comp_seasons": [],
+   "episodes": [],
+   "compilations": [],
+   "extras": [],
+   "first_url": "https://www.mxplayer.in/show/watch-the-first-order-series-online-49fb822fdb5acb8a459c51e8596889d2",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-the-first-order-series-online-49fb822fdb5acb8a459c51e8596889d2",
+    "freeSeasons": "Season 1",
+    "type": "Donghua"
+   },
+   "mxOnly": true
   },
   {
    "name": "THE GOD OF HIGH SCHOOL",
@@ -22003,7 +22858,9 @@
    ],
    "compilations": [],
    "extras": [],
-   "first_url": "https://www.youtube.com/watch?v=jSeXcj5y3Ao"
+   "first_url": "https://www.youtube.com/watch?v=jSeXcj5y3Ao",
+   "mx": null,
+   "mxOnly": false
   },
   {
    "name": "The World's Finest Assassin Gets Reincarnated in Another World",
@@ -22176,7 +23033,9 @@
     }
    ],
    "extras": [],
-   "first_url": "https://www.youtube.com/watch?v=_9HuJ5QRpSw"
+   "first_url": "https://www.youtube.com/watch?v=_9HuJ5QRpSw",
+   "mx": null,
+   "mxOnly": false
   },
   {
    "name": "Tokyo Revengers",
@@ -22722,7 +23581,9 @@
     }
    ],
    "extras": [],
-   "first_url": "https://www.youtube.com/watch?v=Td2EU01WGgs"
+   "first_url": "https://www.youtube.com/watch?v=Td2EU01WGgs",
+   "mx": null,
+   "mxOnly": false
   },
   {
    "name": "Welcome To Demon School! Iruma-kun",
@@ -23970,7 +24831,13 @@
    ],
    "compilations": [],
    "extras": [],
-   "first_url": "https://www.youtube.com/watch?v=9mb9zxJpZmg"
+   "first_url": "https://www.youtube.com/watch?v=9mb9zxJpZmg",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-welcome-to-demon-school-iruma-kun/season-1/welcome-to-demon-school-iruma-kun-ep-1-online-283231204ea01b1d6e848a07cc239e6d",
+    "freeSeasons": "Season 1",
+    "type": "Anime"
+   },
+   "mxOnly": false
   },
   {
    "name": "Welcome to the Outcast's Restaurant!",
@@ -24132,7 +24999,43 @@
    ],
    "compilations": [],
    "extras": [],
-   "first_url": "https://www.youtube.com/watch?v=ivW-8sLUmuw"
+   "first_url": "https://www.youtube.com/watch?v=ivW-8sLUmuw",
+   "mx": null,
+   "mxOnly": false
+  },
+  {
+   "name": "Your Lie in April",
+   "key": "your lie in april",
+   "channels": [
+    "Amazon MX Player"
+   ],
+   "episode_unique_count": 0,
+   "episode_video_count": 0,
+   "compilation_count": 0,
+   "extra_count": 0,
+   "seasons": [
+    {
+     "season": null,
+     "season_num": null,
+     "count_unique": 0,
+     "videos": 0,
+     "min": null,
+     "max": null,
+     "numbers": [],
+     "complete_via_compilation": false
+    }
+   ],
+   "comp_seasons": [],
+   "episodes": [],
+   "compilations": [],
+   "extras": [],
+   "first_url": "https://www.mxplayer.in/show/watch-your-lie-in-april-series-online-76e3bde8e584e842dafcad7d75035e47",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-your-lie-in-april-series-online-76e3bde8e584e842dafcad7d75035e47",
+    "freeSeasons": "Complete Series",
+    "type": "Anime"
+   },
+   "mxOnly": true
   },
   {
    "name": "Yowayowa Sensei",
@@ -24294,7 +25197,9 @@
    ],
    "compilations": [],
    "extras": [],
-   "first_url": "https://www.youtube.com/watch?v=e4WOAnLDSu0"
+   "first_url": "https://www.youtube.com/watch?v=e4WOAnLDSu0",
+   "mx": null,
+   "mxOnly": false
   },
   {
    "name": "Zom 100: Bucket List of the Dead",
@@ -24577,7 +25482,13 @@
    ],
    "compilations": [],
    "extras": [],
-   "first_url": "https://www.youtube.com/watch?v=ISfN8977sAk"
+   "first_url": "https://www.youtube.com/watch?v=ISfN8977sAk",
+   "mx": {
+    "url": "https://www.mxplayer.in/show/watch-zom-100-bucket-list-of-the-dead-series-online-abaed00c204a09dd59d30f0f687737d7",
+    "freeSeasons": "Season 1",
+    "type": "Anime"
+   },
+   "mxOnly": false
   }
  ],
  "excluded": [
@@ -24776,6 +25687,336 @@
    "url": "https://www.youtube.com/watch?v=Wo97ZqfDewc",
    "channel": "Ani-One India",
    "reason": "Voice-actor promo clip"
+  }
+ ],
+ "mxPlayer": [
+  {
+   "url": "https://www.mxplayer.in/show/watch-demon-slayer-series-online-8f245ff90a4f7d0e11c2dd48b3de733d",
+   "freeSeasons": "Seasons 1–4",
+   "type": "Anime",
+   "title": "Demon Slayer: Kimetsu no Yaiba",
+   "matchedKey": null,
+   "matchedName": null
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-jujutsu-kaisen-series-online-c871a0719e229551978c6c6603aaeb11",
+   "freeSeasons": "Seasons 1–3",
+   "type": "Anime",
+   "title": "Jujutsu Kaisen",
+   "matchedKey": "jujutsu kaisen",
+   "matchedName": "JUJUTSU KAISEN"
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-bleach-series-online-4905a4a74ffaf1e8cd575a376cc3c627",
+   "freeSeasons": "Episodes 1–109",
+   "type": "Anime",
+   "title": "Bleach",
+   "matchedKey": null,
+   "matchedName": null
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-bleach-thousandyear-blood-war-series-online-6fd6d7113128dd85ede1d6c0a9b9ced9",
+   "freeSeasons": "Cour 1+",
+   "type": "Anime",
+   "title": "Bleach: Thousand-Year Blood War",
+   "matchedKey": null,
+   "matchedName": null
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-my-hero-academia-series-online-e7c68fb3951e61986af073a719c2ee4f",
+   "freeSeasons": "Seasons 1–4",
+   "type": "Anime",
+   "title": "My Hero Academia",
+   "matchedKey": "my hero academia",
+   "matchedName": "MY HERO ACADEMIA"
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-hunter-x-hunter-series-online-686472fb4dfad577bea35ddb10949d1a",
+   "freeSeasons": "Episodes 1–100",
+   "type": "Anime",
+   "title": "Hunter x Hunter (2011)",
+   "matchedKey": "hunterxhunter",
+   "matchedName": "HUNTER×HUNTER"
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-that-time-i-got-reincarnated-as-a-slime-series-online-1f77222f5c62b8e954fbbfad9e80b155",
+   "freeSeasons": "Seasons 1–3",
+   "type": "Anime",
+   "title": "That Time I Got Reincarnated as a Slime",
+   "matchedKey": "that time i got reincarnated as a slime",
+   "matchedName": "That Time I Got Reincarnated as a Slime"
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-rezero-starting-life-in-another-world-series-online-1421e25cae193ff678e0337ecf974b71",
+   "freeSeasons": "Seasons 1–3",
+   "type": "Anime",
+   "title": "Re:ZERO -Starting Life in Another World-",
+   "matchedKey": "re:zero -starting life in another world",
+   "matchedName": "Re:ZERO -Starting Life in Another World"
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-sword-art-online-series-online-d41785a923e556c3d8150ffdeb96093d",
+   "freeSeasons": "Seasons 1–2",
+   "type": "Anime",
+   "title": "Sword Art Online",
+   "matchedKey": null,
+   "matchedName": null
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-assassination-classroom-series-online-24c01032195025fe0b090e1bfd37ab98",
+   "freeSeasons": "Seasons 1–2",
+   "type": "Anime",
+   "title": "Assassination Classroom",
+   "matchedKey": "assassination classroom",
+   "matchedName": "Assassination Classroom"
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-classroom-of-the-elite/season-1/classroom-of-the-elite-ep-1-online-a4aca4501e7fc0ea22b4eb7fd3d2ef4a",
+   "freeSeasons": "Seasons 1–3",
+   "type": "Anime",
+   "title": "Classroom of the Elite",
+   "matchedKey": "classroom of the elite",
+   "matchedName": "Classroom of the Elite"
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-spy-family/season-1/spy-family-ep-1-online-f4c7456c6ea47d89fe6e7018c1170748",
+   "freeSeasons": "Seasons 1–2",
+   "type": "Anime",
+   "title": "SPY x FAMILY",
+   "matchedKey": "spyxfamily",
+   "matchedName": "SPY×FAMILY"
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-dr-stone-series-online-6c0c4877501892a89d1cc51f37d35c25",
+   "freeSeasons": "Seasons 1–2",
+   "type": "Anime",
+   "title": "Dr. Stone",
+   "matchedKey": null,
+   "matchedName": null
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-overlord/seasons/season-1-9cc3d8525b12cd65fe4c8bae8dcb0506",
+   "freeSeasons": "Seasons 1–2",
+   "type": "Anime",
+   "title": "Overlord",
+   "matchedKey": "overlord",
+   "matchedName": "OVERLORD"
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-one-punch-man/season-2/return-of-the-hero-online-09a3b1d53aeba90e176ebf5f0bbfca5c",
+   "freeSeasons": "Seasons 1–2",
+   "type": "Anime",
+   "title": "One-Punch Man",
+   "matchedKey": "one-punch man",
+   "matchedName": "One-Punch Man"
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-dan-da-dan/season-1/thats-how-love-starts-ya-know-online-f7040374f786542e8e8589a5318da677",
+   "freeSeasons": "Seasons 1–2",
+   "type": "Anime",
+   "title": "Dan Da Dan",
+   "matchedKey": "dan da dan",
+   "matchedName": "DAN DA DAN"
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-im-standing-on-a-million-lives-series-online-1fce4484cabcffb14c0fbff8082bc259",
+   "freeSeasons": "Seasons 1–2",
+   "type": "Anime",
+   "title": "I'm Standing on a Million Lives",
+   "matchedKey": null,
+   "matchedName": null
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-campfire-cooking-in-another-world-with-my-absurd-skill/seasons/season-1-11cbc4683273ffb421088bf6cd489d6e",
+   "freeSeasons": "Seasons 1–2",
+   "type": "Anime",
+   "title": "Campfire Cooking in Another World",
+   "matchedKey": "campfire cooking in another world with my absurd skill",
+   "matchedName": "Campfire Cooking in Another World with My Absurd Skill"
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-gintama-series-online-ef58803dbcbf79c90fb59ebf2a8653d8",
+   "freeSeasons": "Season 1",
+   "type": "Anime",
+   "title": "Gintama",
+   "matchedKey": null,
+   "matchedName": null
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-jojos-bizarre-adventure/seasons/season-1-05b50cf14cf7f6c15e90cea81e615db7",
+   "freeSeasons": "Season 1",
+   "type": "Anime",
+   "title": "JoJo's Bizarre Adventure",
+   "matchedKey": "jojo's bizarre adventure",
+   "matchedName": "JoJo's Bizarre Adventure"
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-haikyu-series-online-ab1b3301b2cc06f2c5a7b4c6efc0bf06",
+   "freeSeasons": "Season 1",
+   "type": "Anime",
+   "title": "Haikyu!!",
+   "matchedKey": null,
+   "matchedName": null
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-blue-lock-series-online-c541b5f2c29114f0874520dce27d9c90",
+   "freeSeasons": "Season 1",
+   "type": "Anime",
+   "title": "Blue Lock",
+   "matchedKey": "blue lock",
+   "matchedName": "BLUE LOCK"
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-food-wars-shokugeki-no-soma-series-online-8e939136429abba2d37b2895ba101397",
+   "freeSeasons": "Season 1",
+   "type": "Anime",
+   "title": "Food Wars!: Shokugeki no Soma",
+   "matchedKey": null,
+   "matchedName": null
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-ragna-crimson-series-online-a89b083372aa6a4c2302cac83c7c90e8",
+   "freeSeasons": "Season 1",
+   "type": "Anime",
+   "title": "Ragna Crimson",
+   "matchedKey": "ragna crimson",
+   "matchedName": "Ragna Crimson"
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-sword-of-the-demon-hunter-series-online-9f3c7a16d645d39bb75741fc8137f51f",
+   "freeSeasons": "Season 1",
+   "type": "Anime",
+   "title": "Sword of the Demon Hunter",
+   "matchedKey": null,
+   "matchedName": null
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-welcome-to-demon-school-iruma-kun/season-1/welcome-to-demon-school-iruma-kun-ep-1-online-283231204ea01b1d6e848a07cc239e6d",
+   "freeSeasons": "Season 1",
+   "type": "Anime",
+   "title": "Welcome to Demon School! Iruma-kun",
+   "matchedKey": "welcome to demon school! iruma-kun",
+   "matchedName": "Welcome To Demon School! Iruma-kun"
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-your-lie-in-april-series-online-76e3bde8e584e842dafcad7d75035e47",
+   "freeSeasons": "Complete Series",
+   "type": "Anime",
+   "title": "Your Lie in April",
+   "matchedKey": null,
+   "matchedName": null
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-chainsaw-man-series-online-eba58cd2ac23a9744072fb877555b31d",
+   "freeSeasons": "Season 1",
+   "type": "Anime",
+   "title": "Chainsaw Man",
+   "matchedKey": null,
+   "matchedName": null
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-mob-psycho-100-series-online-f4882bd59f9569a33171a160bc4bc75f",
+   "freeSeasons": "Season 1",
+   "type": "Anime",
+   "title": "Mob Psycho 100",
+   "matchedKey": "mob psycho 100",
+   "matchedName": "Mob Psycho 100"
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-kaguyasama-love-is-war/season-1/kaguyasama-love-is-war-ep-1-online-ba634d6cea97104ade9db8e3223bfdf9",
+   "freeSeasons": "Season 1",
+   "type": "Anime",
+   "title": "Kaguya-sama: Love Is War",
+   "matchedKey": null,
+   "matchedName": null
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-goblin-slayer-series-online-7753cf0b1b369a4e09dfa40022b20bf2",
+   "freeSeasons": "Season 1",
+   "type": "Anime",
+   "title": "Goblin Slayer",
+   "matchedKey": null,
+   "matchedName": null
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-rentagirlfriend-series-online-10efc2ce3e6bd68748be48a3b3d39904",
+   "freeSeasons": "Season 1",
+   "type": "Anime",
+   "title": "Rent-a-Girlfriend",
+   "matchedKey": null,
+   "matchedName": null
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-zom-100-bucket-list-of-the-dead-series-online-abaed00c204a09dd59d30f0f687737d7",
+   "freeSeasons": "Season 1",
+   "type": "Anime",
+   "title": "Zom 100: Bucket List of the Dead",
+   "matchedKey": "zom 100: bucket list of the dead",
+   "matchedName": "Zom 100: Bucket List of the Dead"
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-re-monster/seasons/season-1-fc41c1ba606fac932d9a4cef956a8bfa",
+   "freeSeasons": "Season 1",
+   "type": "Anime",
+   "title": "Re:Monster",
+   "matchedKey": null,
+   "matchedName": null
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-my-unique-skill-makes-me-op-even-at-level-1-series-online-504163a38f19140e15ab2fa55723a78d",
+   "freeSeasons": "Season 1",
+   "type": "Anime",
+   "title": "My Unique Skill Makes Me OP Even at Level 1",
+   "matchedKey": "my unique skill makes me op even at level 1",
+   "matchedName": "My Unique Skill Makes Me OP Even at Level 1"
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-oshi-no-ko-series-online-f52ff527a81312af24ebd472a9e251da",
+   "freeSeasons": "Season 1",
+   "type": "Anime",
+   "title": "Oshi no Ko",
+   "matchedKey": null,
+   "matchedName": null
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-heaven-officials-blessing/seasons/season-1-6dfb6d4bdd0200de448e815156cd2fc7",
+   "freeSeasons": "Season 1",
+   "type": "Donghua",
+   "title": "Heaven Official's Blessing",
+   "matchedKey": null,
+   "matchedName": null
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-cinderella-chef-series-online-6cb5eb24aa416dbcbca94104d01498f8",
+   "freeSeasons": "Seasons 1–3",
+   "type": "Donghua",
+   "title": "Cinderella Chef",
+   "matchedKey": null,
+   "matchedName": null
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-a-mortals-journey-series-online-321323aa9931f3a84c978537175b2e5b",
+   "freeSeasons": "Season 1",
+   "type": "Donghua",
+   "title": "A Mortal's Journey",
+   "matchedKey": null,
+   "matchedName": null
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-the-first-order-series-online-49fb822fdb5acb8a459c51e8596889d2",
+   "freeSeasons": "Season 1",
+   "type": "Donghua",
+   "title": "The First Order",
+   "matchedKey": null,
+   "matchedName": null
+  },
+  {
+   "url": "https://www.mxplayer.in/show/watch-first-dragon-series-online-dc02be2d67ec50f6225ad0b37c24b6cf",
+   "freeSeasons": "Season 1",
+   "type": "Donghua",
+   "title": "First Dragon",
+   "matchedKey": null,
+   "matchedName": null
   }
  ],
  "kind_counter": {

@@ -30,6 +30,7 @@
   </a>
   <nav class="topnav" aria-label="Primary">
     <a href="#report">Report</a>
+    <a href="#mx">MX Player</a>
     <a href="#sources">Channels</a>
     <a class="nav-excel" href="output/Hindi_Dubbed_Anime_Tracker.xlsx" download>↓ Excel tracker</a>
     <span class="live-pill"><i aria-hidden="true"></i> LIVE DATA</span>
@@ -46,7 +47,7 @@
         <span class="mt-line mt-grad">ANIME ATLAS</span>
       </h1>
       <p class="hero-sub">Every show with Hindi audio. Every season. Every episode link.
-        Promos, PVs, marathons and shorts — <strong>removed</strong>. Click any poster to open its full episode vault.</p>
+        Promos, PVs, marathons and shorts — <strong>removed</strong>. Click any poster to open its full episode vault. <strong>41 titles also free on Amazon MX Player.</strong></p>
       <div class="hero-cta">
         <a class="btn btn-primary" href="#report">Explore the report <span aria-hidden="true">↓</span></a>
         <a class="btn btn-ghost" href="output/Hindi_Dubbed_Anime_Tracker.xlsx" download>Download Excel tracker</a>
@@ -123,6 +124,16 @@
   </div>
 </main>
 
+
+<!-- ===== AMAZON MX PLAYER ===== -->
+<section class="platforms mx-section reveal" id="mx">
+  <p class="kicker" style="color:#38bdf8">// Amazon MX Player — free Hindi dub</p>
+  <h2 class="section-title">Also free on<br /><span class="outline-text">MX Player</span></h2>
+  <p class="section-sub">Direct links to every anime &amp; donghua on Amazon MX Player. Titles also in the YouTube tracker open their full episode list.
+    If a video starts in Japanese/Mandarin audio, open the player settings (gear icon) and switch the audio track to <strong>Hindi</strong>.</p>
+  <div id="mxGroups" aria-label="Amazon MX Player titles"></div>
+</section>
+
 <!-- ===== CHANNELS ===== -->
 <section class="platforms reveal" id="sources">
   <p class="kicker kicker-coral">// 02 — Where it lives</p>
@@ -130,7 +141,7 @@
   <p class="section-sub">Four free YouTube channels publish this Hindi-dub catalogue. Episode counts below are the videos actually used in this report.</p>
   <div class="platform-grid" id="platformGrid"></div>
   <p class="provenance">Built from the full raw dump of 2,135 Hindi-dubbed videos across the four channels
-    (1,699 unique episodes · 42 shows · 28 promo/clutter videos excluded).
+    (1,699 unique YouTube episodes · 64 shows incl. 22 Amazon MX Player-only titles · 28 promo/clutter videos excluded).
     Tracker spreadsheet: <a href="output/Hindi_Dubbed_Anime_Tracker.xlsx" download>Hindi_Dubbed_Anime_Tracker.xlsx</a> ·
     <a href="https://github.com/kalkimisra759-png/hindi-anime-channel-data" target="_blank" rel="noopener">Repo &amp; rebuild script →</a></p>
 </section>
@@ -173,6 +184,7 @@
       </section>
     </div>
     <div class="drawer-actions">
+      <a id="mMx" class="btn btn-mx" target="_blank" rel="noopener" hidden>Watch on MX Player ↗</a>
       <a id="mSource" class="btn btn-primary" target="_blank" rel="noopener">▶ First episode</a>
       <a id="mChannel" class="btn btn-ghost" target="_blank" rel="noopener">Visit channel ↗</a>
       <a class="btn btn-ghost" href="output/Hindi_Dubbed_Anime_Tracker.xlsx" download>Excel ↓</a>

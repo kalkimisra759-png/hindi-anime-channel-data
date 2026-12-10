@@ -5,7 +5,7 @@ available with **Hindi dubbed audio** on YouTube.
 
 - Live site: https://kalkimisra759-png.github.io/hindi-anime-channel-data/
 - Excel tracker: `output/Hindi_Dubbed_Anime_Tracker.xlsx` (also downloadable from the site)
-- Channels: Muse India, Muse Hindi Dub, Ani-One India, Anime Times India
+- Channels: Muse India, Muse Hindi Dub, Ani-One India, Anime Times India — plus Amazon MX Player (see below)
 
 ## Data (current — user-provided raw dump)
 
@@ -25,6 +25,14 @@ Rules: promos removed (PV/teaser/announcement, marathons, highlights, shorts,
 BTS/sneak-peek/voice clips — 28 videos, listed in the Excel). Complete Series
 videos are never counted as episodes; they mark a season complete. The same
 episode uploaded on two channels keeps both links but counts once.
+
+## Amazon MX Player
+
+`data/mx_player.json` holds 41 direct Amazon MX Player links (36 anime + 5 donghua,
+user-provided). `scripts/build_tracker.py` matches 19 of them to YouTube shows
+(adding an MX button/link everywhere) and adds the other 22 as MX-only shows.
+The site has an "MX Player" section, and the Excel has an "MX Player Links" sheet
+plus an MX URL column. If MX audio is not Hindi, switch to Hindi in the player settings.
 
 Rebuild any time with:
 

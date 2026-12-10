@@ -4,6 +4,7 @@
 "use strict";
 
 let SHOWS = [];
+let MX = [];
 let CHANNELS = [];
 let TOTALS = {};
 let filtered = [];
@@ -16,6 +17,7 @@ const CHANNEL_COLORS = {
   "Muse Hindi Dub": "#ffb02e",
   "Ani-One India": "#22d3ee",
   "Anime Times India": "#2ee6a8",
+  "Amazon MX Player": "#00a8e1",
 };
 
 /* ---------- deterministic poster art ---------- */
@@ -86,12 +88,17 @@ function renderSpotlight() {
 function seasonLabels(show) {
   return (show.seasons || []).map((s) => s.season).filter(Boolean);
 }
+function isMulti(show) {
+  if (seasonLabels(show).length > 1) return true;
+  const fs = (show.mx && show.mx.freeSeasons) || "";
+  return /Seasons\s*1\s*[–-]\s*[2-9]/i.test(fs);
+}
 function chipCounts() {
   return {
     all: SHOWS.length,
     hindi: SHOWS.length,
     complete: SHOWS.filter((s) => s.compilation_count > 0).length,
-    multi: SHOWS.filter((s) => seasonLabels(s).length > 1).length,
+    multi: SHOWS.filter((s) => isMulti(s)).length,
   };
 }
 function activeFilter() {
@@ -124,7 +131,7 @@ function renderGrid() {
     if (ch !== "all" && !show.channels.includes(ch)) return false;
     if (q && !`${show.name} ${show.channels.join(" ")} ${seasonLabels(show).join(" ")}`.toLowerCase().includes(q)) return false;
     if (filter === "complete") return show.compilation_count > 0;
-    if (filter === "multi") return seasonLabels(show).length > 1;
+    if (filter === "multi") return isMulti(show);
     return true; // "all" and default "hindi" — every show here is Hindi dubbed, promo-free
   });
   list = applySort(list);
@@ -149,6 +156,7 @@ function renderGrid() {
       (show.extra_count ? `<span class="tag extra">OVA / EXTRA</span>` : "") +
       (show.channels.length > 1 ? `<span class="tag">${show.channels.length} CHANNELS</span>` : "");
     const seasonCount = seasons.length || (show.seasons && show.seasons.length ? 1 : 0);
+    const mxPill = show.mx ? `<a class="mx-pill" href="${esc(show.mx.url)}" target="_blank" rel="noopener" aria-label="Watch ${esc(show.name)} on Amazon MX Player">MX PLAYER ↗</a>` : "";
     return `
     <article class="card" tabindex="0" role="button" aria-haspopup="dialog"
              aria-label="Open episode list for ${esc(show.name)}"
@@ -157,32 +165,65 @@ function renderGrid() {
         <span class="card-mono">${esc(monogram(show.name))}</span>
         <span class="card-badges">
           <span class="badge hindi">● HINDI DUBBED</span>
-          <span class="badge eps">${show.episode_unique_count} EPS</span>
+          <span class="badge eps">${show.mxOnly ? "MX · FREE" : `${show.episode_unique_count} EPS`}</span>
         </span>
       </div>
       <div class="card-body">
         <h3>${esc(show.name)}</h3>
-        <div class="card-tags">${seasonTags}${extraTags}</div>
+        <div class="card-tags">${seasonTags}${extraTags}${mxPill}</div>
+        ${show.mxOnly ? `
+        <div class="card-metrics">
+          <div class="metric"><span>Episodes</span><b>—<small> MX only</small></b></div>
+          <div class="metric"><span>Platform</span><b style="font-size:1rem">MX Player</b></div>
+          <div class="metric"><span>Free arcs</span><b style="font-size:.82rem;line-height:1.3">${esc((show.mx && show.mx.freeSeasons) || "—")}</b></div>
+        </div>` : `
         <div class="card-metrics">
           <div class="metric"><span>Episodes</span><b>${show.episode_unique_count}<small> unique</small></b></div>
           <div class="metric"><span>Videos</span><b>${show.episode_video_count}</b></div>
           <div class="metric"><span>Seasons</span><b>${seasonCount || "—"}</b></div>
-        </div>
+        </div>`}
         <div class="progress" aria-hidden="true"><i style="width:${Math.max(4, Math.min(100, (Math.sqrt(show.episode_unique_count) / Math.sqrt(maxEps)) * 100))}%"></i></div>
         <div class="card-foot">
           <span>${channelDots(show.channels)}${esc(show.channels.join(" · ").toUpperCase())}</span>
-          <span class="card-cta">EPISODES →</span>
+          <span class="card-cta">${show.mxOnly ? "WATCH FREE ↗" : "EPISODES →"}</span>
         </div>
       </div>
     </article>`;
   }).join("");
 
+  grid.querySelectorAll(".mx-pill").forEach((el) => el.addEventListener("click", (e) => e.stopPropagation()));
   grid.querySelectorAll(".card").forEach((el) => {
     el.addEventListener("click", () => openDrawer(el.dataset.key, el));
     el.addEventListener("keydown", (e) => {
       if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openDrawer(el.dataset.key, el); }
     });
   });
+}
+
+/* ---------- Amazon MX Player section ---------- */
+function renderMx() {
+  const wrap = $("#mxGroups");
+  if (!wrap || !MX.length) return;
+  const groups = new Map();
+  for (const m of MX) {
+    if (!groups.has(m.type)) groups.set(m.type, []);
+    groups.get(m.type).push(m);
+  }
+  wrap.innerHTML = [...groups.entries()].map(([type, items]) => `
+    <h3 class="mx-group-title">${esc(type)} <span class="mx-count">${items.length} titles</span></h3>
+    <div class="mx-grid">
+      ${items.map((m) => `
+      <article class="mx-row">
+        <h4>${esc(m.title)}</h4>
+        <span class="mx-free">FREE · ${esc(m.freeSeasons)}</span>
+        <div class="mx-actions">
+          <a class="mx-watch" href="${esc(m.url)}" target="_blank" rel="noopener">Watch on MX Player ↗</a>
+          ${m.matchedKey ? `<button type="button" class="mx-yt" data-open-show="${esc(m.matchedKey)}">YouTube episodes ↓</button>` : ""}
+        </div>
+      </article>`).join("")}
+    </div>`).join("");
+  wrap.querySelectorAll("[data-open-show]").forEach((btn) =>
+    btn.addEventListener("click", () => openDrawer(btn.dataset.openShow, btn)));
 }
 
 /* ---------- platforms ---------- */
@@ -245,18 +286,28 @@ function openDrawer(key, returnFocusEl) {
   if (show.extra_count) tags.push(`<span class="tag extra">OVA / MOVIE EXTRA</span>`);
   $("#mTags").innerHTML = tags.join("");
 
-  $("#mMetrics").innerHTML = `
+  $("#mMetrics").innerHTML = show.mxOnly ? `
+    <div><span>Hindi dub</span><b>Yes ●</b></div>
+    <div><span>Platform</span><b style="font-size:1.05rem">Amazon MX Player</b></div>
+    <div><span>Free seasons / arcs</span><b style="font-size:1.05rem">${esc((show.mx && show.mx.freeSeasons) || "—")}</b></div>` : `
     <div><span>Hindi dub</span><b>Yes ●</b></div>
     <div><span>Unique episodes</span><b>${show.episode_unique_count}</b></div>
     <div><span>Episode videos</span><b>${show.episode_video_count}</b></div>`;
 
-  $("#mSeasons").innerHTML = (show.seasons || []).map((s) => {
+  $("#mSeasons").innerHTML = show.mxOnly
+    ? `<span class="season-chip is-complete">Free on Amazon MX Player<small>${esc((show.mx && show.mx.freeSeasons) || "")} · Hindi audio track available in player</small></span>`
+    : (show.seasons || []).map((s) => {
     const lab = s.season || "Sequential";
     const comp = s.complete_via_compilation;
     return `<span class="season-chip${comp ? " is-complete" : ""}">${esc(lab)}<small>Ep ${s.min}–${s.max} · ${s.count_unique} unique${comp ? " · Complete ✓" : ""}</small></span>`;
   }).join("") || `<span class="season-chip">—</span>`;
 
-  $("#mEpisodes").innerHTML = groupedEpisodes(show);
+  $("#mEpisodes").innerHTML = show.mxOnly ? `
+    <div class="mx-panel">
+      <p>Stream free on Amazon MX Player · ${esc((show.mx && show.mx.freeSeasons) || "")}</p>
+      <a class="btn btn-mx" href="${esc(show.mx.url)}" target="_blank" rel="noopener">Watch on MX Player ↗</a>
+      <small>Not part of the YouTube dump — no per-episode YouTube links for this title. If the MX Player opens in Japanese/Mandarin audio, tap the player settings (gear icon) → Audio → <strong>Hindi</strong>.</small>
+    </div>` : groupedEpisodes(show);
 
   const compSec = $("#mCompilationsSection");
   compSec.hidden = !(show.compilations && show.compilations.length);
@@ -266,10 +317,13 @@ function openDrawer(key, returnFocusEl) {
   extraSec.hidden = !(show.extras && show.extras.length);
   if (show.extras?.length) $("#mExtras").innerHTML = episodeItems(show.extras, () => "✦");
 
+  const mxBtn = $("#mMx");
+  if (show.mx && show.mx.url) { mxBtn.href = show.mx.url; mxBtn.hidden = false; } else mxBtn.hidden = true;
   const srcBtn = $("#mSource");
-  if (show.first_url) { srcBtn.href = show.first_url; srcBtn.hidden = false; } else srcBtn.hidden = true;
+  if (show.first_url && !show.mxOnly) { srcBtn.href = show.first_url; srcBtn.hidden = false; } else srcBtn.hidden = true;
   const chMeta = CHANNELS.find((c) => c.name === show.channels[0]);
-  $("#mChannel").href = chMeta ? chMeta.url : "https://www.youtube.com";
+  const chBtn = $("#mChannel");
+  if (chMeta) { chBtn.href = chMeta.url; chBtn.hidden = false; } else chBtn.hidden = true;
 
   $("#modal").hidden = false;
   document.body.classList.add("drawer-open");
@@ -399,11 +453,13 @@ async function init() {
     SHOWS = data.shows || [];
     CHANNELS = data.channels || [];
     TOTALS = data.totals || {};
+    MX = data.mxPlayer || [];
     $("#channelSelect").innerHTML = `<option value="all">All channels</option>` +
       CHANNELS.map((c) => `<option value="${esc(c.name)}">${esc(c.name)}</option>`).join("");
     renderStats();
     renderSpotlight();
     renderPlatforms();
+    renderMx();
     renderGrid();
   } catch (err) {
     $("#grid").innerHTML = `<div class="empty" style="grid-column:1/-1">

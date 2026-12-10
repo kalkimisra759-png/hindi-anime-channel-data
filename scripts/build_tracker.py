@@ -22,6 +22,7 @@ ROOT = Path(__file__).resolve().parent.parent if Path(__file__).resolve().parent
 RAW = ROOT / "data" / "raw_hindi_dump.json"
 SHOWS_OUT = ROOT / "data" / "shows.json"
 XLSX_OUT = ROOT / "output" / "Hindi_Dubbed_Anime_Tracker.xlsx"
+MX_PATH = ROOT / "data" / "mx_player.json"
 
 CHANNEL_INFO = {
     "Muse India": ("@MuseIndiaChannel", "UCYYhAzgWuxPauRXdPpLAX3Q"),
@@ -334,6 +335,60 @@ def build(raw):
     return out_shows, excluded, kind_counter
 
 
+
+# --- Amazon MX Player integration -------------------------------------------
+def _norm_mx(title: str) -> str:
+    t = title.lower().replace("×", " x ")
+    t = re.sub(r"\(\d{4}\)", " ", t)
+    t = re.sub(r"[^a-z0-9]+", " ", t)
+    return re.sub(r"\s+", " ", t).strip()
+
+MX_ALIASES = {
+    "campfire cooking in another world": "campfire cooking in another world with my absurd skill",
+}
+
+def merge_mx(shows):
+    """Annotate matched YouTube shows with mx info; append MX-only shows.
+    Returns (shows, mx_entries_out)."""
+    if not MX_PATH.exists():
+        for s in shows:
+            s.setdefault("mx", None); s.setdefault("mxOnly", False)
+        return shows, []
+    mx = json.loads(MX_PATH.read_text(encoding="utf-8"))
+    entries = mx.get("entries", []) if isinstance(mx, dict) else mx
+    by_norm = {_norm_mx(s["name"]): s for s in shows}
+    out = []
+    for e in entries:
+        key = _norm_mx(e["title"])
+        key = MX_ALIASES.get(key, key)
+        info = {"url": e["url"], "freeSeasons": e.get("freeSeasons", ""), "type": e.get("type", "Anime")}
+        target = by_norm.get(key)
+        if target is not None:
+            target["mx"] = info; target["mxOnly"] = False
+            out.append({**info, "title": e["title"], "matchedKey": target["key"], "matchedName": target["name"]})
+        else:
+            out.append({**info, "title": e["title"], "matchedKey": None, "matchedName": None})
+    matched_titles = {_norm_mx(o["title"]) for o in out if o["matchedKey"]}
+    for s in shows:
+        s.setdefault("mx", None); s.setdefault("mxOnly", False)
+    for e in entries:
+        if _norm_mx(e["title"]) in matched_titles:
+            continue
+        info = {"url": e["url"], "freeSeasons": e.get("freeSeasons", ""), "type": e.get("type", "Anime")}
+        shows.append({
+            "name": e["title"], "key": _norm_mx(e["title"]),
+            "channels": ["Amazon MX Player"],
+            "episode_unique_count": 0, "episode_video_count": 0,
+            "compilation_count": 0, "extra_count": 0,
+            "seasons": [{"season": None, "season_num": None, "count_unique": 0, "videos": 0,
+                         "min": None, "max": None, "numbers": [], "complete_via_compilation": False}],
+            "comp_seasons": [], "episodes": [], "compilations": [], "extras": [],
+            "first_url": e["url"], "mx": info, "mxOnly": True,
+        })
+    shows.sort(key=lambda s: norm_key(s["name"]))
+    return shows, out
+
+
 def seasons_complete_text(show):
     parts = []
     comp = show["comp_seasons"]
@@ -352,6 +407,7 @@ def seasons_complete_text(show):
 def main():
     raw = json.loads(RAW.read_text(encoding="utf-8"))
     shows, excluded, kind_counter = build(raw)
+    shows, mx_entries = merge_mx(shows)
 
     total_ep_videos = sum(s["episode_video_count"] for s in shows)
     total_unique = sum(s["episode_unique_count"] for s in shows)
@@ -371,6 +427,9 @@ def main():
             "episode_videos": total_ep_videos, "unique_episodes": total_unique,
             "compilations": total_comp, "extras": total_extras,
             "excluded_promo_clutter": len(excluded),
+            "mx_entries": len(mx_entries),
+            "mx_matched": sum(1 for m in mx_entries if m["matchedKey"]),
+            "mx_only": sum(1 for m in mx_entries if not m["matchedKey"]),
             "raw_videos": len(raw["videos"]),
         },
         "channels": [
@@ -383,6 +442,7 @@ def main():
         "summary": raw.get("summary", []),
         "shows": shows,
         "excluded": excluded,
+        "mxPlayer": mx_entries,
         "kind_counter": dict(kind_counter),
     }
     SHOWS_OUT.parent.mkdir(parents=True, exist_ok=True)
@@ -413,8 +473,15 @@ def main():
     header(ws, ["Anime / Show Name", "Hindi Dubbed Audio Available (Yes/No)",
                 "Episodes Available in Hindi", "Episode Videos Found",
                 "Seasons Found", "Seasons Complete", "Upcoming Season Announcements",
-                "Source Channel(s)", "Source URL", "Notes"], [44, 20, 20, 17, 26, 52, 22, 30, 52, 52])
+                "Source Channel(s)", "Source URL", "Amazon MX Player URL", "Notes"], [44, 20, 20, 17, 26, 52, 22, 30, 52, 52, 52])
     for s in shows:
+        if s.get("mxOnly"):
+            mx = s.get("mx") or {}
+            ws.append([s["name"], "Yes", "—", "—", mx.get("freeSeasons", "—"),
+                       f"Per MX Player listing: {mx.get('freeSeasons', '—')}", "No",
+                       "Amazon MX Player", mx.get("url", ""), mx.get("url", ""),
+                       f"MX Player only ({mx.get('type', 'Anime')}) — not in the YouTube dump. Also switch audio to Hindi in the MX player if needed."])
+            continue
         seasons_found = ", ".join(x["season"] or "Sequential (no season label)" for x in s["seasons"]) or \
                         (", ".join(f"Season {n}" for n in s["comp_seasons"]) if s["comp_seasons"] else "—")
         notes = []
@@ -424,16 +491,35 @@ def main():
             notes.append(f"{s['extra_count']}× OVA/OAD/movie extra(s)")
         if s["episode_video_count"] > s["episode_unique_count"]:
             notes.append("Same episode uploaded on >1 channel; counted once, all links in Episode Links sheet")
+        mx_url = (s.get("mx") or {}).get("url", "")
+        if mx_url:
+            notes.append("Also free on Amazon MX Player (link in next column)")
         ws.append([s["name"], "Yes", s["episode_unique_count"], s["episode_video_count"],
                    seasons_found, seasons_complete_text(s), "No",
-                   ", ".join(s["channels"]), s["first_url"], "; ".join(notes)])
+                   ", ".join(s["channels"]), s["first_url"], mx_url, "; ".join(notes)])
     for row in ws.iter_rows(min_row=2):
         for cell in row:
             cell.alignment = Alignment(vertical="top", wrap_text=True)
-        u = row[8]
-        if u.value:
-            u.hyperlink = u.value; u.font = LINK
+        for idx in (8, 9):
+            u = row[idx]
+            if u.value:
+                u.hyperlink = u.value; u.font = LINK
     ws.auto_filter.ref = ws.dimensions
+
+    wsmx = wb.create_sheet("MX Player Links")
+    header(wsmx, ["Anime / Show Title", "Type", "Free Seasons / Arcs", "Amazon MX Player URL",
+                  "Also on YouTube Tracker?", "YouTube Unique Episodes"],
+           [44, 12, 24, 60, 22, 22])
+    yt_by_key = {s["key"]: s for s in shows}
+    for m in mx_entries:
+        yt = yt_by_key.get(m["matchedKey"]) if m["matchedKey"] else None
+        wsmx.append([m["title"], m["type"], m["freeSeasons"], m["url"],
+                     "Yes" if yt else "No", yt["episode_unique_count"] if yt else "—"])
+    for row in wsmx.iter_rows(min_row=2):
+        for cell in row:
+            cell.alignment = Alignment(vertical="top", wrap_text=True)
+        row[3].hyperlink = row[3].value; row[3].font = LINK
+    wsmx.auto_filter.ref = wsmx.dimensions
 
     ws2 = wb.create_sheet("Episode Links")
     header(ws2, ["Anime / Show Name", "Season", "Episode", "Video Title", "Source Channel", "Source URL"],
@@ -499,6 +585,7 @@ def main():
         "- Seasons Complete is derived honestly: 'complete' only where a Complete Series video exists; otherwise it lists the episode range found.",
         "- Upcoming Season Announcements = No for all rows: the source dump contains no announcement videos (promos were removed per spec).",
         "- All Source URLs are per-video watch links (https://www.youtube.com/watch?v=...).",
+        "- Amazon MX Player: 41 direct links (19 also on YouTube here, 22 MX-only shows) — see 'MX Player Links' sheet. If MX audio is not Hindi, switch to Hindi in the player settings.",
         "",
         "Rebuild: python3 scripts/build_tracker.py  (reads data/raw_hindi_dump.json).",
         "Live site: https://kalkimisra759-png.github.io/hindi-anime-channel-data/",
