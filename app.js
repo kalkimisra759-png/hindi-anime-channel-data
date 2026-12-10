@@ -134,7 +134,7 @@ function renderGrid() {
   filtered = ITEMS.filter((it) => {
     if (ch !== "all" && it.channel !== ch) return false;
     if (q && !`${it.title} ${it.channel} ${it.season}`.toLowerCase().includes(q)) return false;
-    if (filter === "hindi" && !(it.dub.cls === "hindi" && !it.promo)) return false;
+    if (filter === "hindi" && !(it.dub.label === "Hindi Dubbed" && !it.promo)) return false;
     if (filter === "telugu" && !it.telugu) return false;
     if (filter === "season" && !it.season) return false;
     if (filter === "complete" && !it.complete) return false;
