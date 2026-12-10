@@ -29,7 +29,7 @@ YDL_OPTS = {
     "playlistend": LIMIT,
     "ignoreerrors": True,
     "retries": 3,
-    "extractor_args": {"youtube": {"player_client": ["android", "web"]}},
+    "extractor_args": {"youtube": {"player_client": ["android", "web", "tv", "mweb"]}},
 }
 
 
