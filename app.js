@@ -227,9 +227,8 @@ function renderStats() {
   const words = SHOWS.map((s) => `<span><b>◆</b> ${esc(s.name)}</span>`).join("");
   $("#ticker").innerHTML = words + words;
 
-  const ytChannels = CHANNELS.filter((c) => c.name !== "Amazon MX Player");
-  const max = Math.max(1, ...ytChannels.map((c) => c.episode_videos || 0));
-  $("#channelBars").innerHTML = ytChannels.map((c) => `
+  const max = Math.max(1, ...CHANNELS.map((c) => c.episode_videos || 0));
+  $("#channelBars").innerHTML = CHANNELS.map((c) => `
     <div class="bar-row"><span>${esc(c.name)}</span><div class="bar-track"><div class="bar-fill" style="width:${((c.episode_videos || 0) / max) * 100}%"></div></div><b>${(c.episode_videos || 0).toLocaleString()}</b></div>`).join("");
 }
 

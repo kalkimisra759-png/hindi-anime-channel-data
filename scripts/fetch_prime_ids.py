@@ -24,7 +24,10 @@ MX = json.loads((ROOT / "data" / "mx_player.json").read_text(encoding="utf-8"))
 OUT = ROOT / "data" / "prime_video.json"
 EXAMPLE_ID = "0HQOJ4J34A1ORBK2EM6NKXYQHA"
 
-OVERRIDES = {}
+OVERRIDES = {
+    # Verified from captured Bing result: "Demon Slayer: Kimetsu no Yaiba - Prime Video"
+    "Demon Slayer: Kimetsu no Yaiba": "0SJWRMEX7E9V2W3XFP5T8079Y8",
+}
 
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36")
@@ -169,6 +172,14 @@ def find_for_title(title):
 
 
 def main():
+    # cumulative: keep previous finds so re-runs only add
+    prev = {}
+    if OUT.exists():
+        try:
+            old = json.loads(OUT.read_text(encoding="utf-8"))
+            prev = {e["title"]: e for e in old.get("entries", [])}
+        except Exception:  # noqa: BLE001
+            prev = {}
     entries, missing, errors = [], [], []
     example_for = None
     for e in MX["entries"]:
@@ -179,6 +190,10 @@ def main():
                             "primeUrl": f"https://www.primevideo.com/detail/{pid}",
                             "source": "override", "matchedText": "(manual override)", "score": 1.0})
             print(f"OVERRIDE {title} -> {pid}")
+            continue
+        if title in prev and title not in OVERRIDES:
+            entries.append(prev[title])
+            print(f"KEEP  {title} -> {prev[title]['primeId']} (previous run)")
             continue
         try:
             result, info = find_for_title(title)
