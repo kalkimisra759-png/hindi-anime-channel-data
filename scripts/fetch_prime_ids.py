@@ -131,13 +131,17 @@ def pick(title, pairs):
 
 def find_for_title(title):
     notes = {}
-    # 1) Bing (proven source), two query shapes
-    for label, qtext in [
-        ("bing", f'site:primevideo.com/detail "{title}"'),
-        ("bing2", f'"{title}" primevideo.com detail'),
+    # 1) Bing (proven source): site query p1+p2, then loose query
+    for label, qtext, first in [
+        ("bing", f'site:primevideo.com/detail "{title}"', 1),
+        ("bingp2", f'site:primevideo.com/detail "{title}"', 11),
+        ("bing2", f'"{title}" prime video watch online', 1),
     ]:
         try:
-            html = fetch("https://www.bing.com/search?q=" + urllib.parse.quote_plus(qtext))
+            u = "https://www.bing.com/search?q=" + urllib.parse.quote_plus(qtext)
+            if first > 1:
+                u += f"&first={first}"
+            html = fetch(u)
             pairs = bing_candidates(html)
             notes[label] = pairs[:6]
             hit = pick(title, pairs)
@@ -214,7 +218,16 @@ def main():
             print(f"ERR   {title}: {ex}")
         time.sleep(1.2)
 
+    # reverse-probe the user-supplied example ID: which title is it?
+    example_probe = []
+    try:
+        html = fetch("https://www.bing.com/search?q=" + urllib.parse.quote_plus(f'"{EXAMPLE_ID}"'))
+        example_probe = bing_candidates(html)[:6]
+    except Exception as ex:  # noqa: BLE001
+        example_probe = [f"error: {ex}"]
+
     data = {
+        "exampleProbe": example_probe,
         "generated_at": __import__("datetime").datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"),
         "source": "Prime /detail/<id> extraction (GitHub Actions): Bing ck/a decoding, Prime search JSON, DuckDuckGo",
         "exampleIdBelongsTo": example_for,
