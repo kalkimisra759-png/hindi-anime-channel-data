@@ -541,12 +541,12 @@ function openDrawer(key, returnFocusEl) {
   if (show.extras?.length) $("#mExtras").innerHTML = episodeItems(show.extras, () => "✦");
 
   const mxBtn = $("#mMx");
-  if (show.mx && show.mx.url) { mxBtn.href = show.mx.url; mxBtn.hidden = false; } else mxBtn.hidden = true;
+  if (show.mx && show.mx.url) { mxBtn.href = show.mx.url; mxBtn.hidden = false; } else { mxBtn.hidden = true; mxBtn.removeAttribute("href"); }
   const srcBtn = $("#mSource");
-  if (show.first_url && !show.mxOnly) { srcBtn.href = show.first_url; srcBtn.hidden = false; } else srcBtn.hidden = true;
+  if (show.first_url && !show.mxOnly) { srcBtn.href = show.first_url; srcBtn.hidden = false; } else { srcBtn.hidden = true; srcBtn.removeAttribute("href"); }
   const chMeta = CHANNELS.find((c) => c.name === show.channels[0]);
   const chBtn = $("#mChannel");
-  if (chMeta) { chBtn.href = chMeta.url; chBtn.hidden = false; } else chBtn.hidden = true;
+  if (chMeta && !show.mxOnly) { chBtn.href = chMeta.url; chBtn.hidden = false; } else { chBtn.hidden = true; chBtn.removeAttribute("href"); }
 
   $("#modal").hidden = false;
   document.body.classList.add("drawer-open");
