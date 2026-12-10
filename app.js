@@ -119,32 +119,52 @@ function applyPoster(show, url) {
     if (m) { m.dataset.fallbacks = (show.posterCandidates || []).join("|"); m.onerror = () => window.posterFail(m); m.src = url; m.hidden = false; }
   }
 }
+async function fetchTimeout(url, opts, ms = 8000) {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), ms);
+  try { return await fetch(url, { ...opts, signal: ctrl.signal }); }
+  finally { clearTimeout(timer); }
+}
 async function fetchAniList(term, show) {
-  const r = await fetch("https://graphql.anilist.co", {
-    method: "POST",
-    headers: { "Content-Type": "application/json", "Accept": "application/json" },
-    body: JSON.stringify({ query: "query($s:String){Media(search:$s,type:ANIME){bannerImage,coverImage{extraLarge large},title{english romaji}}}", variables: { s: term } }),
-  });
+  // GET GraphQL: simple request, no CORS preflight (POST+JSON can be blocked)
+  const query = "query($s:String){Media(search:$s,type:ANIME){bannerImage,coverImage{extraLarge large},title{english romaji}}}";
+  const url = `https://graphql.anilist.co?query=${encodeURIComponent(query)}&variables=${encodeURIComponent(JSON.stringify({ s: term }))}`;
+  const r = await fetchTimeout(url, {});
   if (!r.ok) return null;
   const j = await r.json();
   const m = j && j.data && j.data.Media;
   if (!m) return null;
-  const url = m.bannerImage || (m.coverImage && (m.coverImage.extraLarge || m.coverImage.large));
-  if (!url) return null;
-  if (ANILIST_SEARCH[show.name]) return url;
+  const img = m.bannerImage || (m.coverImage && (m.coverImage.extraLarge || m.coverImage.large));
+  if (!img) return null;
+  if (ANILIST_SEARCH[show.name]) return img;
   const t = m.title || {};
-  return (titleSimilar(show.name, t.english) || titleSimilar(show.name, t.romaji)) ? url : null;
+  return (titleSimilar(show.name, t.english) || titleSimilar(show.name, t.romaji)) ? img : null;
 }
 async function fetchJikan(term, show) {
-  const r = await fetch(`https://api.jikan.moe/v4/anime?q=${encodeURIComponent(term)}&limit=3&sfw`);
+  const r = await fetchTimeout(`https://api.jikan.moe/v4/anime?q=${encodeURIComponent(term)}&limit=3&sfw`, {});
   if (!r.ok) return null;
   const j = await r.json();
   const items = (j && j.data) || [];
   for (const it of items) {
-    const url = it.images && it.images.jpg && (it.images.jpg.large_image_url || it.images.jpg.image_url);
-    if (!url) continue;
-    if (ANILIST_SEARCH[show.name]) return url;
-    if (titleSimilar(show.name, it.title_english) || titleSimilar(show.name, it.title)) return url;
+    const img = it.images && it.images.jpg && (it.images.jpg.large_image_url || it.images.jpg.image_url);
+    if (!img) continue;
+    if (ANILIST_SEARCH[show.name]) return img;
+    if (titleSimilar(show.name, it.title_english) || titleSimilar(show.name, it.title)) return img;
+  }
+  return null;
+}
+async function fetchKitsu(term, show) {
+  const r = await fetchTimeout(`https://kitsu.io/api/edge/anime?filter[text]=${encodeURIComponent(term)}&page[limit]=3`, {});
+  if (!r.ok) return null;
+  const j = await r.json();
+  const items = (j && j.data) || [];
+  for (const it of items) {
+    const a = it.attributes || {};
+    const img = (a.coverImage && (a.coverImage.large || a.coverImage.original)) || (a.posterImage && (a.posterImage.large || a.posterImage.original));
+    if (!img) continue;
+    if (ANILIST_SEARCH[show.name]) return img;
+    const titles = [a.titles && a.titles.en, a.canonicalTitle, a.titles && a.titles.en_jp];
+    if (titles.some((t) => titleSimilar(show.name, t))) return img;
   }
   return null;
 }
@@ -155,20 +175,33 @@ async function loadExternalPosters() {
     const old = JSON.parse(localStorage.getItem("atlasPostersV1") || "{}");
     for (const k in old) { if (typeof old[k] === "string" && !cache[k]) cache[k] = old[k]; }
   } catch { /* ignore */ }
+  // MX-only shows first (they have no poster yet), then the rest
+  const queue = [...SHOWS.filter((s) => s.mxOnly), ...SHOWS.filter((s) => !s.mxOnly)];
+  let cursor = 0;
   let changed = false;
-  for (const show of SHOWS) {
-    if (cache[show.key]) { if (show.poster !== cache[show.key]) applyPoster(show, cache[show.key]); continue; }
-    const term = ANILIST_SEARCH[show.name] || show.name;
-    let url = null;
-    try { url = await fetchAniList(term, show); } catch { /* offline/blocked */ }
-    if (!url) {
-      await new Promise((res) => setTimeout(res, 380));
-      try { url = await fetchJikan(term, show); } catch { /* offline/blocked */ }
+  const saveCache = () => { try { localStorage.setItem("atlasPostersV2", JSON.stringify(cache)); } catch { /* ignore */ } };
+  async function worker() {
+    while (cursor < queue.length) {
+      const show = queue[cursor++];
+      try {
+        if (cache[show.key]) { if (show.poster !== cache[show.key]) applyPoster(show, cache[show.key]); continue; }
+        const term = ANILIST_SEARCH[show.name] || show.name;
+        let url = null;
+        try { url = await fetchAniList(term, show); } catch { /* next source */ }
+        if (!url) {
+          await new Promise((res) => setTimeout(res, 350));
+          try { url = await fetchJikan(term, show); } catch { /* next source */ }
+        }
+        if (!url) {
+          await new Promise((res) => setTimeout(res, 200));
+          try { url = await fetchKitsu(term, show); } catch { /* gradient/YT fallback stays */ }
+        }
+        if (url) { cache[show.key] = url; changed = true; applyPoster(show, url); saveCache(); }
+      } catch { /* one show must never kill the queue */ }
     }
-    if (url) { cache[show.key] = url; changed = true; applyPoster(show, url); }
-    await new Promise((res) => setTimeout(res, 150));
   }
-  if (changed) { try { localStorage.setItem("atlasPostersV2", JSON.stringify(cache)); } catch { /* ignore */ } }
+  await Promise.all([worker(), worker(), worker(), worker()]);
+  if (changed) saveCache();
 }
 
 /* ---------- stats ---------- */
