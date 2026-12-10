@@ -328,6 +328,7 @@ def build(raw):
             "compilations": sorted(rec["compilations"], key=lambda x: (x["season"] or 0, x["title"])),
             "extras": rec["extras"],
             "poster": (f"https://i.ytimg.com/vi/{eps_sorted[0]['id']}/hqdefault.jpg" if eps_sorted else None),
+            "posterCandidates": list(dict.fromkeys(f"https://i.ytimg.com/vi/{e['id']}/hqdefault.jpg" for e in eps_sorted[:3])),
             "first_url": (eps_sorted[0]["url"] if eps_sorted else
                           (rec["compilations"][0]["url"] if rec["compilations"] else
                            (rec["extras"][0]["url"] if rec["extras"] else ""))),
@@ -384,7 +385,7 @@ def merge_mx(shows):
             "seasons": [{"season": None, "season_num": None, "count_unique": 0, "videos": 0,
                          "min": None, "max": None, "numbers": [], "complete_via_compilation": False}],
             "comp_seasons": [], "episodes": [], "compilations": [], "extras": [],
-            "first_url": e["url"], "poster": None, "mx": info, "mxOnly": True, "isDonghua": info.get("type") == "Donghua",
+            "first_url": e["url"], "poster": None, "posterCandidates": [], "mx": info, "mxOnly": True, "isDonghua": info.get("type") == "Donghua",
         })
     shows.sort(key=lambda s: norm_key(s["name"]))
     return shows, out

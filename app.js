@@ -42,9 +42,24 @@ function channelDots(channels) {
 }
 
 /* ---------- artwork ---------- */
+window.posterFail = (img) => {
+  const list = (img.dataset.fallbacks || "").split("|").filter(Boolean);
+  if (list.length) {
+    const next = list.shift();
+    img.dataset.fallbacks = list.join("|");
+    img.classList.remove("loaded");
+    img.src = next;
+  } else if (img.classList.contains("drawer-img")) {
+    img.hidden = true;
+  } else {
+    img.remove();
+  }
+};
 function posterTag(show, cls) {
-  if (!show.poster) return "";
-  return `<img class="${cls}" src="${esc(show.poster)}" alt="" loading="lazy" aria-hidden="true" onload="this.classList.add('loaded')" onerror="this.remove()">`;
+  const url = show.poster;
+  if (!url) return "";
+  const fallbacks = (show.posterCandidates || []).filter((u) => u && u !== url).join("|");
+  return `<img class="${cls}" src="${esc(url)}" data-poster-key="${esc(show.key)}" data-fallbacks="${esc(fallbacks)}" alt="" loading="lazy" aria-hidden="true" onload="this.classList.add('loaded')" onerror="posterFail(this)">`;
 }
 function slugKey(t) {
   return String(t).toLowerCase().replace(/×/g, " x ").replace(/\(\d{4}\)/g, " ").replace(/[^a-z0-9]+/g, " ").trim().replace(/\s+/g, " ");
@@ -52,17 +67,41 @@ function slugKey(t) {
 const ANILIST_SEARCH = {
   "Bleach: Thousand-Year Blood War": "Bleach: Sennen Koukaisen-hen",
   "A Mortal's Journey": "Fanren Xiu Xian Zhuan",
-  "Legend of Exorcism": "Legend of Exorcism",
-  "Heaven Official's Blessing": "Heaven Official's Blessing",
+  "Legend of Exorcism": "Zhu Yao",
+  "Heaven Official's Blessing": "Tian Guan Ci Fu",
+  "Welcome to Demon School! Iruma-kun": "Mairimashita! Iruma-kun",
+  "Re:ZERO -Starting Life in Another World-": "Re:Zero kara Hajimeru Isekai Seikatsu",
+  "That Time I Got Reincarnated as a Slime": "Tensei shitara Slime Datta Ken",
+  "Campfire Cooking in Another World with My Absurd Skill": "Tondemo Skill de Isekai Hourou Meshi",
+  "Kuroko's Basketball": "Kuroko no Basket",
 };
+function normTokens(t) {
+  return new Set(String(t || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").split(/\s+/).filter((w) => w && !["the", "a", "an", "of", "to"].includes(w)));
+}
+function titleSimilar(showName, cand) {
+  const A = normTokens(showName), B = normTokens(cand);
+  if (!A.size || !B.size) return false;
+  let n = 0;
+  A.forEach((w) => { if (B.has(w)) n++; });
+  return n / Math.min(A.size, B.size) >= 0.6;
+}
 function applyPoster(show, url) {
+  if (!url) return;
+  const old = show.poster;
   show.poster = url;
   const escKey = show.key.replace(/"/g, "");
+  document.querySelectorAll(`img[data-poster-key="${escKey}"]`).forEach((img) => {
+    const fallbacks = [...new Set([img.src, old, ...(show.posterCandidates || [])].filter((u) => u && u !== url))];
+    img.dataset.fallbacks = fallbacks.join("|");
+    if (img.src !== url) { img.classList.remove("loaded"); img.src = url; }
+  });
   const mkImg = (cls) => {
     const img = new Image();
     img.className = cls; img.alt = ""; img.setAttribute("aria-hidden", "true"); img.loading = "lazy";
+    img.dataset.posterKey = show.key;
+    img.dataset.fallbacks = (show.posterCandidates || []).join("|");
     img.onload = () => img.classList.add("loaded");
-    img.onerror = () => img.remove();
+    img.onerror = () => window.posterFail(img);
     img.src = url;
     return img;
   };
@@ -77,33 +116,59 @@ function applyPoster(show, url) {
   });
   if (openShowKey === show.key) {
     const m = $("#mImg");
-    if (m) { m.src = url; m.hidden = false; m.onerror = () => { m.hidden = true; }; }
+    if (m) { m.dataset.fallbacks = (show.posterCandidates || []).join("|"); m.onerror = () => window.posterFail(m); m.src = url; m.hidden = false; }
   }
 }
-async function loadMxPosters() {
-  const targets = SHOWS.filter((s) => s.mxOnly && !s.poster);
-  if (!targets.length) return;
-  let cache = {};
-  try { cache = JSON.parse(localStorage.getItem("atlasPostersV1") || "{}"); } catch { cache = {}; }
-  let changed = false;
-  for (const show of targets) {
-    if (cache[show.key]) { applyPoster(show, cache[show.key]); continue; }
-    const term = ANILIST_SEARCH[show.name] || show.name;
-    try {
-      const r = await fetch("https://graphql.anilist.co", {
-        method: "POST",
-        headers: { "Content-Type": "application/json", "Accept": "application/json" },
-        body: JSON.stringify({ query: "query($s:String){Media(search:$s,type:ANIME){bannerImage,coverImage{extraLarge large}}}", variables: { s: term } }),
-      });
-      if (!r.ok) continue;
-      const j = await r.json();
-      const media = j && j.data && j.data.Media;
-      const url = media && (media.bannerImage || (media.coverImage && (media.coverImage.extraLarge || media.coverImage.large)));
-      if (url) { cache[show.key] = url; changed = true; applyPoster(show, url); }
-    } catch { /* offline/blocked — gradient fallback stays */ }
-    await new Promise((res) => setTimeout(res, 160));
+async function fetchAniList(term, show) {
+  const r = await fetch("https://graphql.anilist.co", {
+    method: "POST",
+    headers: { "Content-Type": "application/json", "Accept": "application/json" },
+    body: JSON.stringify({ query: "query($s:String){Media(search:$s,type:ANIME){bannerImage,coverImage{extraLarge large},title{english romaji}}}", variables: { s: term } }),
+  });
+  if (!r.ok) return null;
+  const j = await r.json();
+  const m = j && j.data && j.data.Media;
+  if (!m) return null;
+  const url = m.bannerImage || (m.coverImage && (m.coverImage.extraLarge || m.coverImage.large));
+  if (!url) return null;
+  if (ANILIST_SEARCH[show.name]) return url;
+  const t = m.title || {};
+  return (titleSimilar(show.name, t.english) || titleSimilar(show.name, t.romaji)) ? url : null;
+}
+async function fetchJikan(term, show) {
+  const r = await fetch(`https://api.jikan.moe/v4/anime?q=${encodeURIComponent(term)}&limit=3&sfw`);
+  if (!r.ok) return null;
+  const j = await r.json();
+  const items = (j && j.data) || [];
+  for (const it of items) {
+    const url = it.images && it.images.jpg && (it.images.jpg.large_image_url || it.images.jpg.image_url);
+    if (!url) continue;
+    if (ANILIST_SEARCH[show.name]) return url;
+    if (titleSimilar(show.name, it.title_english) || titleSimilar(show.name, it.title)) return url;
   }
-  if (changed) { try { localStorage.setItem("atlasPostersV1", JSON.stringify(cache)); } catch { /* ignore */ } }
+  return null;
+}
+async function loadExternalPosters() {
+  let cache = {};
+  try { cache = JSON.parse(localStorage.getItem("atlasPostersV2") || "{}"); } catch { cache = {}; }
+  try {
+    const old = JSON.parse(localStorage.getItem("atlasPostersV1") || "{}");
+    for (const k in old) { if (typeof old[k] === "string" && !cache[k]) cache[k] = old[k]; }
+  } catch { /* ignore */ }
+  let changed = false;
+  for (const show of SHOWS) {
+    if (cache[show.key]) { if (show.poster !== cache[show.key]) applyPoster(show, cache[show.key]); continue; }
+    const term = ANILIST_SEARCH[show.name] || show.name;
+    let url = null;
+    try { url = await fetchAniList(term, show); } catch { /* offline/blocked */ }
+    if (!url) {
+      await new Promise((res) => setTimeout(res, 380));
+      try { url = await fetchJikan(term, show); } catch { /* offline/blocked */ }
+    }
+    if (url) { cache[show.key] = url; changed = true; applyPoster(show, url); }
+    await new Promise((res) => setTimeout(res, 150));
+  }
+  if (changed) { try { localStorage.setItem("atlasPostersV2", JSON.stringify(cache)); } catch { /* ignore */ } }
 }
 
 /* ---------- stats ---------- */
@@ -390,7 +455,9 @@ function openDrawer(key, returnFocusEl) {
   openShowKey = show.key;
   const mImg = $("#mImg");
   if (mImg) {
-    if (show.poster) { mImg.src = show.poster; mImg.hidden = false; mImg.onerror = () => { mImg.hidden = true; }; }
+    mImg.dataset.fallbacks = (show.posterCandidates || []).filter((u) => u !== show.poster).join("|");
+    mImg.onerror = () => window.posterFail(mImg);
+    if (show.poster) { mImg.src = show.poster; mImg.hidden = false; }
     else mImg.hidden = true;
   }
 
@@ -586,7 +653,7 @@ async function init() {
     renderMx();
     renderFeatured();
     renderGrid();
-    loadMxPosters();
+    loadExternalPosters();
   } catch (err) {
     $("#grid").innerHTML = `<div class="empty" style="grid-column:1/-1">
       <div class="empty-glyph" aria-hidden="true">!</div>
