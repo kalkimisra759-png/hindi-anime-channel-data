@@ -415,6 +415,7 @@ function renderMx() {
         <span class="mx-sub">${esc(mxEpsLine(m))}</span>
         <div class="mx-actions">
           <a class="mx-watch" href="${esc(m.url)}" target="_blank" rel="noopener">Watch on MX Player ↗</a>
+          ${m.primeUrl ? `<a class="mx-prime" href="${esc(m.primeUrl)}" target="_blank" rel="noopener">Prime Video ↗</a>` : ""}
           ${m.matchedKey ? `<button type="button" class="mx-yt" data-open-show="${esc(m.matchedKey)}">YouTube episodes ↓</button>` : ""}
         </div>
       </article>`).join("")}
@@ -528,6 +529,7 @@ function openDrawer(key, returnFocusEl) {
       <p>Stream free on Amazon MX Player · ${esc((show.mx && show.mx.freeSeasons) || "")}</p>
       <p class="mx-panel-eps">${esc(mxEpsLine(show.mx))}</p>
       <a class="btn btn-mx" href="${esc(show.mx.url)}" target="_blank" rel="noopener">Watch on MX Player ↗</a>
+      ${show.mx.primeUrl ? `<a class="btn btn-prime" href="${esc(show.mx.primeUrl)}" target="_blank" rel="noopener">Prime Video ↗</a>` : ""}
       <small>Not part of the YouTube dump — no per-episode YouTube links for this title. If the MX Player opens in Japanese/Mandarin audio, tap the player settings (gear icon) → Audio → <strong>Hindi</strong>.</small>
     </div>` : groupedEpisodes(show);
 
@@ -539,6 +541,11 @@ function openDrawer(key, returnFocusEl) {
   extraSec.hidden = !(show.extras && show.extras.length);
   if (show.extras?.length) $("#mExtras").innerHTML = episodeItems(show.extras, () => "✦");
 
+  const primeBtn = $("#mPrime");
+  if (primeBtn) {
+    if (show.mx && show.mx.primeUrl) { primeBtn.href = show.mx.primeUrl; primeBtn.hidden = false; }
+    else { primeBtn.hidden = true; primeBtn.removeAttribute("href"); }
+  }
   const mxBtn = $("#mMx");
   if (show.mx && show.mx.url) { mxBtn.href = show.mx.url; mxBtn.hidden = false; } else { mxBtn.hidden = true; mxBtn.removeAttribute("href"); }
   const srcBtn = $("#mSource");

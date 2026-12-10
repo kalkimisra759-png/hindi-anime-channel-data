@@ -23,12 +23,17 @@ jobs:
       - name: Find Prime Video /detail/ IDs for MX titles
         run: python scripts/fetch_prime_ids.py
 
+      - name: Rebuild site data + Excel
+        run: |
+          pip install --quiet openpyxl
+          python scripts/build_tracker.py
+
       - name: Commit and push data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git remote set-url origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${{ github.repository }}.git"
-          git add data/prime_video.json
+          git add data/prime_video.json data/shows.json output/Hindi_Dubbed_Anime_Tracker.xlsx
           if git diff --cached --quiet; then
             echo "No changes to commit"
           else

@@ -1,3 +1,0 @@
-prime: HTTP 200 final=https://www.primevideo.com/storefront?ref_=av_search_sft20_redirect size=2312453 detailIds=429 titleMentions=0
-bing: HTTP 200 final=https://www.bing.com/search?q=site%3Aprimevideo.com%2Fdetail+%22Demon+Slayer%3A+Kimetsu+no+Yaiba%22 size=128523 detailIds=0 titleMentions=14
-google: HTTP 200 final=https://www.google.com/search?q=site%3Aprimevideo.com%2Fdetail+%22Demon+Slayer%3A+Kimetsu+no+Yaiba%22&gbv=1 size=94618 detailIds=0 titleMentions=0

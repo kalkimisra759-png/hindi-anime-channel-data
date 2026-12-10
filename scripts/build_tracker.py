@@ -23,6 +23,7 @@ RAW = ROOT / "data" / "raw_hindi_dump.json"
 SHOWS_OUT = ROOT / "data" / "shows.json"
 XLSX_OUT = ROOT / "output" / "Hindi_Dubbed_Anime_Tracker.xlsx"
 MX_PATH = ROOT / "data" / "mx_player.json"
+PRIME_PATH = ROOT / "data" / "prime_video.json"
 
 CHANNEL_INFO = {
     "Muse India": ("@MuseIndiaChannel", "UCYYhAzgWuxPauRXdPpLAX3Q"),
@@ -357,13 +358,20 @@ def merge_mx(shows):
             s.setdefault("mx", None); s.setdefault("mxOnly", False)
         return shows, []
     mx = json.loads(MX_PATH.read_text(encoding="utf-8"))
+    prime_map = {}
+    if PRIME_PATH.exists():
+        try:
+            pv = json.loads(PRIME_PATH.read_text(encoding="utf-8"))
+            prime_map = {_norm_mx(e["title"]): e["primeUrl"] for e in pv.get("entries", [])}
+        except Exception:
+            prime_map = {}
     entries = mx.get("entries", []) if isinstance(mx, dict) else mx
     by_norm = {_norm_mx(s["name"]): s for s in shows}
     out = []
     for e in entries:
         key = _norm_mx(e["title"])
         key = MX_ALIASES.get(key, key)
-        info = {"url": e["url"], "freeSeasons": e.get("freeSeasons", ""), "freeSeasonsShort": e.get("freeSeasonsShort", e.get("freeSeasons", "")), "freeEpisodes": e.get("freeEpisodes"), "hindiEpisodes": e.get("hindiEpisodes"), "totalStatus": e.get("totalStatus"), "audioOptions": e.get("audioOptions"), "releaseDate": e.get("releaseDate"), "type": e.get("type", "Anime")}
+        info = {"url": e["url"], "freeSeasons": e.get("freeSeasons", ""), "freeSeasonsShort": e.get("freeSeasonsShort", e.get("freeSeasons", "")), "freeEpisodes": e.get("freeEpisodes"), "hindiEpisodes": e.get("hindiEpisodes"), "totalStatus": e.get("totalStatus"), "audioOptions": e.get("audioOptions"), "releaseDate": e.get("releaseDate"), "primeUrl": prime_map.get(_norm_mx(e["title"])), "type": e.get("type", "Anime")}
         target = by_norm.get(key)
         if target is not None:
             target["mx"] = info; target["mxOnly"] = False
@@ -376,7 +384,7 @@ def merge_mx(shows):
     for e in entries:
         if _norm_mx(e["title"]) in matched_titles:
             continue
-        info = {"url": e["url"], "freeSeasons": e.get("freeSeasons", ""), "freeSeasonsShort": e.get("freeSeasonsShort", e.get("freeSeasons", "")), "freeEpisodes": e.get("freeEpisodes"), "hindiEpisodes": e.get("hindiEpisodes"), "totalStatus": e.get("totalStatus"), "audioOptions": e.get("audioOptions"), "releaseDate": e.get("releaseDate"), "type": e.get("type", "Anime")}
+        info = {"url": e["url"], "freeSeasons": e.get("freeSeasons", ""), "freeSeasonsShort": e.get("freeSeasonsShort", e.get("freeSeasons", "")), "freeEpisodes": e.get("freeEpisodes"), "hindiEpisodes": e.get("hindiEpisodes"), "totalStatus": e.get("totalStatus"), "audioOptions": e.get("audioOptions"), "releaseDate": e.get("releaseDate"), "primeUrl": prime_map.get(_norm_mx(e["title"])), "type": e.get("type", "Anime")}
         shows.append({
             "name": e["title"], "key": _norm_mx(e["title"]),
             "channels": ["Amazon MX Player"],
@@ -531,8 +539,8 @@ def main():
     wsmx = wb.create_sheet("MX Player Links")
     header(wsmx, ["Anime / Show Title", "Type", "Free Seasons / Arcs", "Episodes in Free Seasons",
                   "Hindi-Dubbed Episodes Free", "Total Series Status", "MX Release Date", "Audio Options",
-                  "Amazon MX Player URL", "Also on YouTube Tracker?", "YouTube Unique Episodes"],
-           [44, 12, 44, 20, 20, 30, 44, 30, 60, 22, 22])
+                  "Amazon MX Player URL", "Prime Video URL", "Also on YouTube Tracker?", "YouTube Unique Episodes"],
+           [44, 12, 44, 20, 20, 30, 44, 30, 60, 60, 22, 22])
     yt_by_key = {s["key"]: s for s in shows}
     for m in mx_entries:
         yt = yt_by_key.get(m["matchedKey"]) if m["matchedKey"] else None
@@ -540,11 +548,13 @@ def main():
                      m.get("freeEpisodes") if m.get("freeEpisodes") is not None else "—",
                      m.get("hindiEpisodes") if m.get("hindiEpisodes") is not None else "All available eps",
                      m.get("totalStatus") or "—", m.get("releaseDate") or "—", m.get("audioOptions") or "Hindi dub",
-                     m["url"], "Yes" if yt else "No", yt["episode_unique_count"] if yt else "—"])
+                     m["url"], m.get("primeUrl") or "—", "Yes" if yt else "No", yt["episode_unique_count"] if yt else "—"])
     for row in wsmx.iter_rows(min_row=2):
         for cell in row:
             cell.alignment = Alignment(vertical="top", wrap_text=True)
         row[8].hyperlink = row[8].value; row[8].font = LINK
+        if row[9].value != "—":
+            row[9].hyperlink = row[9].value; row[9].font = LINK
     wsmx.auto_filter.ref = wsmx.dimensions
 
     ws2 = wb.create_sheet("Episode Links")
