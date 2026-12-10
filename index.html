@@ -3,121 +3,184 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Hindi Dubbed Anime Atlas — Intelligence Report</title>
+<title>Hindi Dubbed Anime Atlas — Every Hindi Dub Episode, One Place</title>
+<meta name="description" content="42 Hindi-dubbed anime shows and 1,699 unique episodes from Muse India, Muse Hindi Dub, Ani-One India and Anime Times India — with per-episode links and an Excel tracker. Promos removed." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-<div class="noise"></div>
-<div class="grid-bg"></div>
-<div class="orb orb-1"></div>
-<div class="orb orb-2"></div>
+<a class="skip-link" href="#report">Skip to the report</a>
 
+<!-- ambient background -->
+<div class="bg" aria-hidden="true">
+  <div class="bg-grid"></div>
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+  <div class="noise"></div>
+</div>
+
+<!-- ===== TOP BAR ===== -->
 <header class="topbar">
-  <div class="brand"><span class="brand-mark">HD</span><span>ATLAS</span></div>
-  <nav>
+  <a class="brand" href="#top" aria-label="Hindi Dubbed Anime Atlas — home">
+    <span class="brand-mark" aria-hidden="true">HD</span>
+    <span class="brand-word">ATLAS</span>
+    <span class="brand-hindi" lang="hi">हिंदी डब</span>
+  </a>
+  <nav class="topnav" aria-label="Primary">
     <a href="#report">Report</a>
-    <a href="#sources">Sources</a>
-    <span class="live"><i></i> LIVE DATA</span>
+    <a href="#sources">Channels</a>
+    <a class="nav-excel" href="output/Hindi_Dubbed_Anime_Tracker.xlsx" download>↓ Excel tracker</a>
+    <span class="live-pill"><i aria-hidden="true"></i> LIVE DATA</span>
   </nav>
 </header>
 
-<!-- ===== HERO BANNER (clickable) ===== -->
-<section class="hero" id="hero" role="button" tabindex="0" aria-label="Open the full Hindi dubbed anime intelligence report">
+<!-- ===== HERO ===== -->
+<section class="hero" id="top">
   <div class="hero-inner">
-    <div class="kicker">// INTELLIGENCE DOSSIER · HINDI DUBBED ANIME · 2026</div>
-    <h1 class="title">
-      <span class="title-line">HINDI DUBBED</span>
-      <span class="title-line grad">ANIME ATLAS</span>
-    </h1>
-    <p class="subtitle">Every show. Every season. Every episode. One click from the banner to the complete dubbing report — sourced from the channels that actually publish it.</p>
-    <div class="hero-cta">
-      <span class="cta-btn">OPEN THE FULL REPORT <span class="arrow">↓</span></span>
-      <span class="cta-hint">click anywhere on this banner</span>
+    <div class="hero-copy reveal">
+      <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span> Hindi dubbed anime · 4 YouTube channels · 2026</p>
+      <h1 class="mega-title">
+        <span class="mt-line mt-solid">HINDI DUBBED</span>
+        <span class="mt-line mt-grad">ANIME ATLAS</span>
+      </h1>
+      <p class="hero-sub">Every show with Hindi audio. Every season. Every episode link.
+        Promos, PVs, marathons and shorts — <strong>removed</strong>. Click any poster to open its full episode vault.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#report">Explore the report <span aria-hidden="true">↓</span></a>
+        <a class="btn btn-ghost" href="output/Hindi_Dubbed_Anime_Tracker.xlsx" download>Download Excel tracker</a>
+      </div>
+      <dl class="stats" id="stats" aria-label="Report totals">
+        <div class="stat"><dt>Channels</dt><dd><b data-stat="channels">–</b></dd></div>
+        <div class="stat"><dt>Shows</dt><dd><b data-stat="shows">–</b></dd></div>
+        <div class="stat"><dt>Unique Hindi episodes</dt><dd><b data-stat="episodes">–</b></dd></div>
+        <div class="stat"><dt>Episode videos</dt><dd><b data-stat="videos">–</b></dd></div>
+      </dl>
     </div>
-    <div class="stats" id="stats">
-      <div class="stat"><b data-stat="channels">0</b><span>CHANNELS TRACKED</span></div>
-      <div class="stat"><b data-stat="shows">0</b><span>SHOWS / SEASONS</span></div>
-      <div class="stat"><b data-stat="episodes">0</b><span>UNIQUE HINDI EPISODES</span></div>
-      <div class="stat"><b data-stat="videos">0</b><span>EPISODE VIDEOS</span></div>
+
+    <div class="spotlight reveal" aria-label="Biggest shows in the atlas">
+      <p class="spotlight-label">Biggest vaults <span aria-hidden="true">↗</span></p>
+      <div class="spotlight-stack" id="spotlight">
+        <div class="spot-skeleton" aria-hidden="true"></div>
+      </div>
+      <p class="spotlight-hint">Tap a poster to open its episode list</p>
     </div>
   </div>
-  <div class="hero-edge"></div>
 </section>
 
-<div class="ticker"><div class="ticker-track" id="ticker"></div></div>
+<!-- ===== TICKER ===== -->
+<div class="ticker" aria-hidden="true"><div class="ticker-track" id="ticker"></div></div>
 
 <!-- ===== REPORT ===== -->
 <main class="report" id="report">
-  <div class="section-head">
+  <div class="section-head reveal">
     <div>
-      <div class="kicker">// 01 — COMPLETE REPORT</div>
-      <h2>THE DUBBING INTELLIGENCE</h2>
-      <p class="section-sub">Filter, search and inspect every Hindi-dubbed show. Click any card for its full per-episode link list. Promos, PVs, marathons and clips have been removed.</p>
+      <p class="kicker kicker-teal">// 01 — The Report</p>
+      <h2 class="section-title">Pick a show.<br /><span class="outline-text">Watch in Hindi.</span></h2>
+      <p class="section-sub">Search, filter and sort every Hindi-dubbed show. Open a card for season breakdowns and a clickable link for every episode.</p>
     </div>
-    <div class="channel-bars" id="channelBars"></div>
+    <div class="channel-bars" id="channelBars" aria-label="Episode videos per channel"></div>
   </div>
 
-  <div class="controls">
+  <!-- sticky control deck -->
+  <div class="controls" id="controls">
     <div class="search-wrap">
-      <span class="search-icon">⌕</span>
-      <input id="search" type="text" placeholder="Search shows, seasons, characters…" />
+      <label class="visually-hidden" for="search">Search shows</label>
+      <span class="search-icon" aria-hidden="true">⌕</span>
+      <input id="search" type="search" autocomplete="off" spellcheck="false"
+             placeholder="Search shows, seasons, channels…" aria-describedby="searchHint" />
+      <button class="search-clear" id="searchClear" type="button" hidden aria-label="Clear search">×</button>
+      <kbd class="search-kbd" id="searchHint" aria-hidden="true">/</kbd>
     </div>
-    <div class="chips" id="chips">
-      <button class="chip" data-filter="all">ALL</button>
-      <button class="chip active" data-filter="hindi">HINDI DUBBED</button>
-      <button class="chip" data-filter="complete">COMPLETE SERIES</button>
-      <button class="chip" data-filter="multi">MULTI-SEASON</button>
+    <div class="chips" id="chips" role="group" aria-label="Filter shows">
+      <button class="chip" type="button" data-filter="all">All <span class="chip-count" data-count="all"></span></button>
+      <button class="chip active" type="button" data-filter="hindi" aria-pressed="true">Hindi Dubbed <span class="chip-count" data-count="hindi"></span></button>
+      <button class="chip" type="button" data-filter="complete">Complete Series <span class="chip-count" data-count="complete"></span></button>
+      <button class="chip" type="button" data-filter="multi">Multi-Season <span class="chip-count" data-count="multi"></span></button>
     </div>
-    <select id="channelSelect" aria-label="Filter by channel"></select>
+    <div class="select-row">
+      <label class="visually-hidden" for="channelSelect">Filter by channel</label>
+      <select id="channelSelect"></select>
+      <label class="visually-hidden" for="sortSelect">Sort shows</label>
+      <select id="sortSelect">
+        <option value="az">Sort · A–Z</option>
+        <option value="episodes-desc">Sort · Most episodes</option>
+        <option value="seasons-desc">Sort · Most seasons</option>
+        <option value="episodes-asc">Sort · Fewest episodes</option>
+      </select>
+    </div>
+    <p class="result-count" id="resultCount" role="status" aria-live="polite"></p>
+    <button class="reset-btn" id="resetFilters" type="button" hidden>Reset all filters</button>
   </div>
 
-  <div class="grid" id="grid"></div>
-  <div class="empty" id="empty" hidden>No shows match those filters. Try another search.</div>
+  <div class="grid" id="grid" aria-label="Hindi dubbed shows"></div>
+  <div class="empty" id="empty" hidden>
+    <div class="empty-glyph" aria-hidden="true">∅</div>
+    <h3>No shows match those filters</h3>
+    <p>Try a different search — or clear everything and browse the full atlas.</p>
+    <button class="btn btn-primary" id="emptyReset" type="button">Show all shows</button>
+  </div>
 </main>
 
-<section class="platforms" id="sources">
-  <div class="kicker">// 02 — WHERE IT LIVES</div>
-  <h2>PLATFORM DIRECTORY</h2>
+<!-- ===== CHANNELS ===== -->
+<section class="platforms reveal" id="sources">
+  <p class="kicker kicker-coral">// 02 — Where it lives</p>
+  <h2 class="section-title">The channels</h2>
+  <p class="section-sub">Four free YouTube channels publish this Hindi-dub catalogue. Episode counts below are the videos actually used in this report.</p>
   <div class="platform-grid" id="platformGrid"></div>
-  <p class="provenance">Built from the full raw dump of 2,135 Hindi-dubbed videos across the four channels (1,699 unique episodes across 42 shows; 28 promo/clutter videos excluded). Download the tracker: <a href="output/Hindi_Dubbed_Anime_Tracker.xlsx">Hindi_Dubbed_Anime_Tracker.xlsx</a> · <a href="https://github.com/kalkimisra759-png/hindi-anime-channel-data" target="_blank" rel="noopener">View the repo / rebuild script →</a></p>
+  <p class="provenance">Built from the full raw dump of 2,135 Hindi-dubbed videos across the four channels
+    (1,699 unique episodes · 42 shows · 28 promo/clutter videos excluded).
+    Tracker spreadsheet: <a href="output/Hindi_Dubbed_Anime_Tracker.xlsx" download>Hindi_Dubbed_Anime_Tracker.xlsx</a> ·
+    <a href="https://github.com/kalkimisra759-png/hindi-anime-channel-data" target="_blank" rel="noopener">Repo &amp; rebuild script →</a></p>
 </section>
 
 <footer>
-  <span>HINDI DUBBED ANIME ATLAS</span>
-  <span>Built from channel data · Not affiliated with YouTube or the channels listed</span>
+  <span class="foot-brand">HINDI DUBBED ANIME ATLAS</span>
+  <span>Unofficial fan-made index · Not affiliated with YouTube or the channels listed · All video links open on YouTube</span>
 </footer>
 
-<!-- ===== DETAIL MODAL ===== -->
-<div class="modal" id="modal" hidden>
-  <div class="modal-backdrop" data-close></div>
-  <div class="modal-card">
-    <button class="modal-close" data-close>×</button>
-    <div class="modal-kicker" id="mKicker"></div>
-    <h3 id="mTitle"></h3>
-    <div class="modal-tags" id="mTags"></div>
-    <div class="modal-metrics" id="mMetrics"></div>
-    <div class="modal-section">
-      <h4>SEASONS</h4>
-      <ol id="mSeasons"></ol>
+<!-- ===== EPISODE DRAWER ===== -->
+<div class="drawer-root" id="modal" hidden>
+  <div class="drawer-backdrop" data-close></div>
+  <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="mTitle" id="drawerPanel">
+    <button class="drawer-close" data-close type="button" aria-label="Close episode list">×</button>
+    <div class="drawer-hero" id="mHero">
+      <span class="drawer-mono" id="mMono" aria-hidden="true"></span>
+      <div class="drawer-head">
+        <p class="modal-kicker" id="mKicker"></p>
+        <h3 id="mTitle"></h3>
+        <div class="modal-tags" id="mTags"></div>
+      </div>
     </div>
-    <div class="modal-section">
-      <h4>EPISODE LINKS (HINDI DUB)</h4>
-      <ol id="mEpisodes"></ol>
+    <div class="drawer-body">
+      <div class="modal-metrics" id="mMetrics"></div>
+      <section class="modal-section" aria-labelledby="mSeasonsTitle">
+        <h4 id="mSeasonsTitle">Seasons</h4>
+        <div class="season-chips" id="mSeasons"></div>
+      </section>
+      <section class="modal-section" aria-labelledby="mEpisodesTitle">
+        <h4 id="mEpisodesTitle">Episode links · Hindi dub</h4>
+        <div id="mEpisodes"></div>
+      </section>
+      <section class="modal-section" id="mCompilationsSection" hidden aria-labelledby="mCompTitle">
+        <h4 id="mCompTitle">Complete Series / Arc videos</h4>
+        <div id="mCompilations"></div>
+      </section>
+      <section class="modal-section" id="mExtrasSection" hidden aria-labelledby="mExtrasTitle">
+        <h4 id="mExtrasTitle">OVA / OAD / Movie extras</h4>
+        <div id="mExtras"></div>
+      </section>
     </div>
-    <div class="modal-section" id="mCompilationsSection" hidden>
-      <h4>COMPLETE SERIES / ARC VIDEOS</h4>
-      <ol id="mCompilations"></ol>
+    <div class="drawer-actions">
+      <a id="mSource" class="btn btn-primary" target="_blank" rel="noopener">▶ First episode</a>
+      <a id="mChannel" class="btn btn-ghost" target="_blank" rel="noopener">Visit channel ↗</a>
+      <a class="btn btn-ghost" href="output/Hindi_Dubbed_Anime_Tracker.xlsx" download>Excel ↓</a>
     </div>
-    <div class="modal-section" id="mExtrasSection" hidden>
-      <h4>OVA / OAD / MOVIE EXTRAS</h4>
-      <ol id="mExtras"></ol>
-    </div>
-    <div class="modal-actions">
-      <a id="mSource" class="btn primary" target="_blank" rel="noopener">OPEN FIRST EPISODE ↗</a>
-      <a id="mChannel" class="btn ghost" target="_blank" rel="noopener">VISIT CHANNEL ↗</a>
-    </div>
-  </div>
+  </aside>
 </div>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
 <script src="app.js"></script>
 </body>
