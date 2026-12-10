@@ -1,42 +1,132 @@
 {
- "generated_at": "2026-12-10T20:48:27Z",
- "source": "Prime /detail/<id> extraction (GitHub Actions): Prime search JSON, Bing, DuckDuckGo",
+ "generated_at": "2026-12-10T20:54:04Z",
+ "source": "Prime /detail/<id> extraction (GitHub Actions): Bing ck/a decoding, Prime search JSON, DuckDuckGo",
  "exampleIdBelongsTo": null,
  "entries": [
   {
-   "title": "Assassination Classroom",
+   "title": "Jujutsu Kaisen",
    "type": "Anime",
-   "primeId": "0PUUU38KWGK5RJTKSUO29OE53Q",
-   "primeUrl": "https://www.primevideo.com/detail/0PUUU38KWGK5RJTKSUO29OE53Q",
-   "source": "prime-search",
-   "matchedText": " class=",
+   "primeId": "0JBCA7KSQGO9CC5SRPJLI8RDFX",
+   "primeUrl": "https://www.primevideo.com/detail/0JBCA7KSQGO9CC5SRPJLI8RDFX",
+   "source": "bing",
+   "matchedText": "Prime Video: Jujutsu Kaisen : Season 01",
+   "score": 1.0
+  },
+  {
+   "title": "That Time I Got Reincarnated as a Slime",
+   "type": "Anime",
+   "primeId": "0OD4QN4CRHXLXUNQO2DM6DGEVH",
+   "primeUrl": "https://www.primevideo.com/detail/0OD4QN4CRHXLXUNQO2DM6DGEVH",
+   "source": "bing",
+   "matchedText": "That Time I Got Reincarnated as a Slime - Prime Video",
+   "score": 1.0
+  },
+  {
+   "title": "Re:ZERO -Starting Life in Another World-",
+   "type": "Anime",
+   "primeId": "0JQYPK40U7KUUKMGZE05VSVOJV",
+   "primeUrl": "https://www.primevideo.com/detail/0JQYPK40U7KUUKMGZE05VSVOJV",
+   "source": "bing",
+   "matchedText": "Re:ZERO -Starting Life in Another World - Prime Video",
    "score": 1.0
   },
   {
    "title": "Classroom of the Elite",
    "type": "Anime",
-   "primeId": "0PUUU38KWGK5RJTKSUO29OE53Q",
-   "primeUrl": "https://www.primevideo.com/detail/0PUUU38KWGK5RJTKSUO29OE53Q",
-   "source": "prime-search",
-   "matchedText": " class=",
+   "primeId": "0TYV97SDMU9DLHCBAS92L2LHF0",
+   "primeUrl": "https://www.primevideo.com/detail/0TYV97SDMU9DLHCBAS92L2LHF0",
+   "source": "bing",
+   "matchedText": "Prime Video: Classroom of the Elite - Season 1",
    "score": 1.0
   },
   {
-   "title": "JoJo's Bizarre Adventure",
+   "title": "SPY x FAMILY",
    "type": "Anime",
-   "primeId": "0KNW7EGFPTSTAD0R3T05LT9JVU",
-   "primeUrl": "https://www.primevideo.com/detail/0KNW7EGFPTSTAD0R3T05LT9JVU",
-   "source": "prime-search",
-   "matchedText": "Adventure",
+   "primeId": "0I6EZQPJ2NEZZSCUQGYDYIU4BY",
+   "primeUrl": "https://www.primevideo.com/detail/0I6EZQPJ2NEZZSCUQGYDYIU4BY",
+   "source": "bing",
+   "matchedText": "Prime Video: Spy X Family , Season 1",
+   "score": 1.0
+  },
+  {
+   "title": "One-Punch Man",
+   "type": "Anime",
+   "primeId": "0GBUFZAB9R3FC60Q9MPMW4DN3O",
+   "primeUrl": "https://www.primevideo.com/detail/0GBUFZAB9R3FC60Q9MPMW4DN3O",
+   "source": "bing",
+   "matchedText": "Prime Video: One-Punch Man Season 1",
+   "score": 1.0
+  },
+  {
+   "title": "Gintama",
+   "type": "Anime",
+   "primeId": "0FCDH7ACH0ZNHLGP5E0JCE86XQ",
+   "primeUrl": "https://www.primevideo.com/detail/0FCDH7ACH0ZNHLGP5E0JCE86XQ",
+   "source": "bing",
+   "matchedText": "Gintama - Prime Video",
+   "score": 1.0
+  },
+  {
+   "title": "Ragna Crimson",
+   "type": "Anime",
+   "primeId": "0T1F12SAHNXU6MF4MH8OTRWS72",
+   "primeUrl": "https://www.primevideo.com/detail/0T1F12SAHNXU6MF4MH8OTRWS72",
+   "source": "bing",
+   "matchedText": "Ragna Crimson - Prime Video",
+   "score": 1.0
+  },
+  {
+   "title": "Sword of the Demon Hunter",
+   "type": "Anime",
+   "primeId": "0OS4TH6ANLWJ49K8NQPMSKPIVY",
+   "primeUrl": "https://www.primevideo.com/detail/0OS4TH6ANLWJ49K8NQPMSKPIVY",
+   "source": "bing",
+   "matchedText": "Sword Of The Demon Hunter - Prime Video",
+   "score": 1.0
+  },
+  {
+   "title": "Your Lie in April",
+   "type": "Anime",
+   "primeId": "0UAWAN4I8SNTV5CJE7U3FS1VOP",
+   "primeUrl": "https://www.primevideo.com/detail/0UAWAN4I8SNTV5CJE7U3FS1VOP",
+   "source": "bing",
+   "matchedText": "Your Lie in April - Prime Video",
+   "score": 1.0
+  },
+  {
+   "title": "Mob Psycho 100",
+   "type": "Anime",
+   "primeId": "0LVZLK7SDFC4K3C0IPOD20YBNP",
+   "primeUrl": "https://www.primevideo.com/detail/0LVZLK7SDFC4K3C0IPOD20YBNP",
+   "source": "bing",
+   "matchedText": "Mob Psycho 100 - Prime Video",
+   "score": 1.0
+  },
+  {
+   "title": "Heaven Official's Blessing",
+   "type": "Donghua",
+   "primeId": "0JE7VFCVCFISEXJFL6G9HVD38W",
+   "primeUrl": "https://www.primevideo.com/detail/0JE7VFCVCFISEXJFL6G9HVD38W",
+   "source": "bing",
+   "matchedText": "Heaven Official's Blessing Season 2 - Prime Video",
+   "score": 1.0
+  },
+  {
+   "title": "Cinderella Chef",
+   "type": "Donghua",
+   "primeId": "0QPQM538AKGTK1B7AF6VXEH68X",
+   "primeUrl": "https://www.primevideo.com/detail/0QPQM538AKGTK1B7AF6VXEH68X",
+   "source": "bing",
+   "matchedText": "Cinderella Chef Season 1 - Prime Video",
    "score": 1.0
   },
   {
    "title": "Kuroko's Basketball",
    "type": "Anime",
-   "primeId": "0HII4XXCALGLTUVDLTZUBIK5UE",
-   "primeUrl": "https://www.primevideo.com/detail/0HII4XXCALGLTUVDLTZUBIK5UE",
-   "source": "prime-search",
-   "matchedText": "ALL",
+   "primeId": "0IG44R9A0Q2FX1M7VCKW6BNC5F",
+   "primeUrl": "https://www.primevideo.com/detail/0IG44R9A0Q2FX1M7VCKW6BNC5F",
+   "source": "bing",
+   "matchedText": "Kuroko's Basketball - Prime Video",
    "score": 1.0
   }
  ],
@@ -44,313 +134,284 @@
   {
    "title": "Demon Slayer: Kimetsu no Yaiba",
    "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
-   }
-  },
-  {
-   "title": "Jujutsu Kaisen",
-   "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
+    "bing": [],
+    "bing2": [],
+    "prime": [],
+    "ddg": []
    }
   },
   {
    "title": "Bleach",
    "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
+    "bing": [],
+    "bing2": [],
+    "prime": [],
+    "ddg": []
    }
   },
   {
    "title": "Bleach: Thousand-Year Blood War",
    "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
+    "bing": [],
+    "bing2": [],
+    "prime": [],
+    "ddg": []
    }
   },
   {
    "title": "My Hero Academia",
    "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
+    "bing": [],
+    "bing2": [],
+    "prime": [],
+    "ddg": []
    }
   },
   {
    "title": "Hunter x Hunter (2011)",
    "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
-   }
-  },
-  {
-   "title": "That Time I Got Reincarnated as a Slime",
-   "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
-   }
-  },
-  {
-   "title": "Re:ZERO -Starting Life in Another World-",
-   "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
+    "bing": [],
+    "bing2": [],
+    "prime": [],
+    "ddg": []
    }
   },
   {
    "title": "Sword Art Online",
    "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
+    "bing": [],
+    "bing2": [],
+    "prime": [],
+    "ddg": []
    }
   },
   {
-   "title": "SPY x FAMILY",
+   "title": "Assassination Classroom",
    "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
+    "bing": [],
+    "bing2": [],
+    "prime": [],
+    "ddg": []
    }
   },
   {
    "title": "Dr. Stone",
    "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
+    "bing": [],
+    "bing2": [],
+    "prime": [],
+    "ddg": []
    }
   },
   {
    "title": "Overlord",
    "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
-   }
-  },
-  {
-   "title": "One-Punch Man",
-   "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
+    "bing": [],
+    "bing2": [],
+    "prime": [],
+    "ddg": []
    }
   },
   {
    "title": "Dan Da Dan",
    "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
+    "bing": [],
+    "bing2": [],
+    "prime": [],
+    "ddg": []
    }
   },
   {
    "title": "I'm Standing on a Million Lives",
    "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
+    "bing": [],
+    "bing2": [],
+    "prime": [],
+    "ddg": []
    }
   },
   {
    "title": "Campfire Cooking in Another World",
    "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
+    "bing": [],
+    "bing2": [],
+    "prime": [],
+    "ddg": []
    }
   },
   {
-   "title": "Gintama",
+   "title": "JoJo's Bizarre Adventure",
    "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
+    "bing": [],
+    "bing2": [],
+    "prime": [],
+    "ddg": []
    }
   },
   {
    "title": "Haikyu!!",
    "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
+    "bing": [],
+    "bing2": [],
+    "prime": [],
+    "ddg": []
    }
   },
   {
    "title": "Blue Lock",
    "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
+    "bing": [],
+    "bing2": [],
+    "prime": [],
+    "ddg": []
    }
   },
   {
    "title": "Food Wars!: Shokugeki no Soma",
    "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
-   }
-  },
-  {
-   "title": "Ragna Crimson",
-   "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
-   }
-  },
-  {
-   "title": "Sword of the Demon Hunter",
-   "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
+    "bing": [],
+    "bing2": [],
+    "prime": [],
+    "ddg": []
    }
   },
   {
    "title": "Welcome to Demon School! Iruma-kun",
    "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
-   }
-  },
-  {
-   "title": "Your Lie in April",
-   "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
+    "bing": [],
+    "bing2": [],
+    "prime": [],
+    "ddg": []
    }
   },
   {
    "title": "Chainsaw Man",
    "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
-   }
-  },
-  {
-   "title": "Mob Psycho 100",
-   "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
+    "bing": [],
+    "bing2": [],
+    "prime": [],
+    "ddg": []
    }
   },
   {
    "title": "Kaguya-sama: Love Is War",
    "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
+    "bing": [],
+    "bing2": [],
+    "prime": [],
+    "ddg": []
    }
   },
   {
    "title": "Goblin Slayer",
    "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
+    "bing": [],
+    "bing2": [
+     [
+      "0LLETLX69T6YKAFYLRBEJKCBZW",
+      "Goblin : The Lonely and great god - Prime Video"
+     ]
+    ],
+    "prime": [],
+    "ddg": []
    }
   },
   {
    "title": "Rent-a-Girlfriend",
    "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
+    "bing": [
+     [
+      "0S4GR78PVDKU6P1J2VLP06IYO7",
+      "Prime Video: Season 1"
+     ],
+     [
+      "0S4GR78PVDKU6P1J2VLP06IYO7",
+      "Read more"
+     ],
+     [
+      "0SZ4KZ41QHCX11SFC9FQ8DMTC6",
+      "Prime Video: Season 5"
+     ],
+     [
+      "0SZ4KZ41QHCX11SFC9FQ8DMTC6",
+      "Read more"
+     ]
+    ],
+    "bing2": [],
+    "prime": [],
+    "ddg": []
    }
   },
   {
    "title": "Zom 100: Bucket List of the Dead",
    "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
+    "bing": [],
+    "bing2": [],
+    "prime": [],
+    "ddg": []
    }
   },
   {
    "title": "Re:Monster",
    "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
+    "bing": [],
+    "bing2": [],
+    "prime": [],
+    "ddg": []
    }
   },
   {
    "title": "My Unique Skill Makes Me OP Even at Level 1",
    "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
+    "bing": [],
+    "bing2": [],
+    "prime": [],
+    "ddg": []
    }
   },
   {
    "title": "Oshi no Ko",
    "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
-   }
-  },
-  {
-   "title": "Heaven Official's Blessing",
-   "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
-   }
-  },
-  {
-   "title": "Cinderella Chef",
-   "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
+    "bing": [],
+    "bing2": [],
+    "prime": [],
+    "ddg": []
    }
   },
   {
    "title": "A Mortal's Journey",
    "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
+    "bing": [],
+    "bing2": [],
+    "prime": [],
+    "ddg": []
    }
   },
   {
    "title": "The First Order",
    "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
+    "bing": [],
+    "bing2": [],
+    "prime": [],
+    "ddg": []
    }
   },
   {
    "title": "First Dragon",
    "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
+    "bing": [],
+    "bing2": [],
+    "prime": [],
+    "ddg": []
    }
   },
   {
    "title": "Legend of Exorcism",
    "candidates": {
-    "primeExact": {},
-    "bing": {},
-    "ddg": {}
+    "bing": [],
+    "bing2": [],
+    "prime": [],
+    "ddg": []
    }
   }
  ],
