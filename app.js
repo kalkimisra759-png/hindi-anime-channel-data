@@ -100,7 +100,7 @@ function chipCounts() {
     hindi: SHOWS.length,
     complete: SHOWS.filter((s) => s.compilation_count > 0).length,
     multi: SHOWS.filter((s) => isMulti(s)).length,
-    donghua: SHOWS.filter((s) => s.mx && s.mx.type === "Donghua").length,
+    donghua: SHOWS.filter((s) => s.isDonghua || (s.mx && s.mx.type === "Donghua")).length,
   };
 }
 function activeFilter() {
@@ -137,7 +137,7 @@ function renderGrid() {
     if (q && !`${show.name} ${show.channels.join(" ")} ${seasonLabels(show).join(" ")}`.toLowerCase().includes(q)) return false;
     if (filter === "complete") return show.compilation_count > 0;
     if (filter === "multi") return isMulti(show);
-    if (filter === "donghua") return !!(show.mx && show.mx.type === "Donghua");
+    if (filter === "donghua") return !!(show.isDonghua || (show.mx && show.mx.type === "Donghua"));
     return true; // "all" and default "hindi" — every show here is Hindi dubbed, promo-free
   });
   list = applySort(list);
@@ -158,7 +158,7 @@ function renderGrid() {
     const seasonTags = seasons.slice(0, 3).map((s) => `<span class="tag season">${esc(s.toUpperCase())}</span>`).join("") +
       (seasons.length > 3 ? `<span class="tag season">+${seasons.length - 3} MORE</span>` : "");
     const extraTags =
-      (show.mx && show.mx.type === "Donghua" ? `<span class="tag donghua">DONGHUA</span>` : "") +
+      ((show.isDonghua || (show.mx && show.mx.type === "Donghua")) ? `<span class="tag donghua">DONGHUA</span>` : "") +
       (show.compilation_count ? `<span class="tag complete">COMPLETE SERIES</span>` : "") +
       (show.extra_count ? `<span class="tag extra">OVA / EXTRA</span>` : "") +
       (show.channels.length > 1 ? `<span class="tag">${show.channels.length} CHANNELS</span>` : "");

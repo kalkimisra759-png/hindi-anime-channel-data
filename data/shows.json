@@ -120,7 +120,8 @@
     "audioOptions": "Hindi Dub + Mandarin (Eng Sub)",
     "type": "Donghua"
    },
-   "mxOnly": true
+   "mxOnly": true,
+   "isDonghua": true
   },
   {
    "name": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World",
@@ -284,7 +285,8 @@
    "extras": [],
    "first_url": "https://www.youtube.com/watch?v=dPuwXjxeShs",
    "mx": null,
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "Assassination Classroom",
@@ -853,7 +855,8 @@
     "audioOptions": null,
     "type": "Anime"
    },
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "Attack on Titan",
@@ -3019,7 +3022,8 @@
    "extras": [],
    "first_url": "https://www.youtube.com/watch?v=tKkHaK8MozI",
    "mx": null,
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "Bleach",
@@ -3058,7 +3062,8 @@
     "audioOptions": null,
     "type": "Anime"
    },
-   "mxOnly": true
+   "mxOnly": true,
+   "isDonghua": false
   },
   {
    "name": "Bleach: Thousand-Year Blood War",
@@ -3097,7 +3102,8 @@
     "audioOptions": null,
     "type": "Anime"
    },
-   "mxOnly": true
+   "mxOnly": true,
+   "isDonghua": false
   },
   {
    "name": "BLUE LOCK",
@@ -3567,7 +3573,8 @@
     "audioOptions": null,
     "type": "Anime"
    },
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "BOFURI: I Don’t Want to Get Hurt, so I’ll Max Out My Defense",
@@ -3898,7 +3905,8 @@
    "extras": [],
    "first_url": "https://www.youtube.com/watch?v=6sTzkSjiUBQ",
    "mx": null,
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "Campfire Cooking in Another World with My Absurd Skill",
@@ -4227,7 +4235,8 @@
     "audioOptions": null,
     "type": "Anime"
    },
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "Cells at Work!",
@@ -4413,7 +4422,8 @@
    ],
    "first_url": "https://www.youtube.com/watch?v=pQP8SjxORVA",
    "mx": null,
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "Chainsaw Man",
@@ -4452,7 +4462,8 @@
     "audioOptions": null,
     "type": "Anime"
    },
-   "mxOnly": true
+   "mxOnly": true,
+   "isDonghua": false
   },
   {
    "name": "Cinderella Chef",
@@ -4491,7 +4502,8 @@
     "audioOptions": "Hindi Dub + Mandarin (Eng Sub)",
     "type": "Donghua"
    },
-   "mxOnly": true
+   "mxOnly": true,
+   "isDonghua": true
   },
   {
    "name": "Classroom of the Elite",
@@ -5093,7 +5105,8 @@
     "audioOptions": null,
     "type": "Anime"
    },
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "DAN DA DAN",
@@ -5398,7 +5411,8 @@
     "audioOptions": null,
     "type": "Anime"
    },
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "Dekin no Mogura: The Earthbound Mole",
@@ -5441,7 +5455,8 @@
    "extras": [],
    "first_url": "https://www.youtube.com/watch?v=1Fax_OXhqx0",
    "mx": null,
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "Demon Slayer: Kimetsu no Yaiba",
@@ -5480,7 +5495,8 @@
     "audioOptions": null,
     "type": "Anime"
    },
-   "mxOnly": true
+   "mxOnly": true,
+   "isDonghua": false
   },
   {
    "name": "Dr. Stone",
@@ -5519,7 +5535,8 @@
     "audioOptions": null,
     "type": "Anime"
    },
-   "mxOnly": true
+   "mxOnly": true,
+   "isDonghua": false
   },
   {
    "name": "Easygoing Territory Defense by the Optimistic Lord",
@@ -5683,7 +5700,8 @@
    "extras": [],
    "first_url": "https://www.youtube.com/watch?v=HYtpisixpfg",
    "mx": null,
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "Even Given the Worthless \"Appraiser\" Class, I'm Actually the Strongest",
@@ -5858,7 +5876,8 @@
    "extras": [],
    "first_url": "https://www.youtube.com/watch?v=_IzPlFJmqUo",
    "mx": null,
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "Fairy Tail",
@@ -9014,7 +9033,8 @@
    "extras": [],
    "first_url": "https://www.youtube.com/watch?v=zs-jXgEm8HI",
    "mx": null,
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "FAIRY TAIL 100 YEARS QUEST",
@@ -9057,7 +9077,8 @@
    "extras": [],
    "first_url": "https://www.youtube.com/watch?v=zBoaZKkDgmg",
    "mx": null,
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "First Dragon",
@@ -9096,7 +9117,8 @@
     "audioOptions": "Hindi Dub + Mandarin (Eng Sub)",
     "type": "Donghua"
    },
-   "mxOnly": true
+   "mxOnly": true,
+   "isDonghua": true
   },
   {
    "name": "Food Wars!: Shokugeki no Soma",
@@ -9135,7 +9157,8 @@
     "audioOptions": null,
     "type": "Anime"
    },
-   "mxOnly": true
+   "mxOnly": true,
+   "isDonghua": false
   },
   {
    "name": "Gintama",
@@ -9174,7 +9197,8 @@
     "audioOptions": null,
     "type": "Anime"
    },
-   "mxOnly": true
+   "mxOnly": true,
+   "isDonghua": false
   },
   {
    "name": "Goblin Slayer",
@@ -9213,7 +9237,8 @@
     "audioOptions": null,
     "type": "Anime"
    },
-   "mxOnly": true
+   "mxOnly": true,
+   "isDonghua": false
   },
   {
    "name": "Haikyu!!",
@@ -9252,7 +9277,8 @@
     "audioOptions": null,
     "type": "Anime"
    },
-   "mxOnly": true
+   "mxOnly": true,
+   "isDonghua": false
   },
   {
    "name": "Heaven Official's Blessing",
@@ -9291,7 +9317,8 @@
     "audioOptions": "Hindi Dub + Mandarin (Eng Sub)",
     "type": "Donghua"
    },
-   "mxOnly": true
+   "mxOnly": true,
+   "isDonghua": true
   },
   {
    "name": "HUNTER×HUNTER",
@@ -12022,7 +12049,8 @@
     "audioOptions": null,
     "type": "Anime"
    },
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "I PARRY EVERYTHING",
@@ -12197,7 +12225,8 @@
    "extras": [],
    "first_url": "https://www.youtube.com/watch?v=y7g4yMSLlbc",
    "mx": null,
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "I Was Reincarnated as the 7th Prince",
@@ -12528,7 +12557,8 @@
    "extras": [],
    "first_url": "https://www.youtube.com/watch?v=4k1YC2z5VOw",
    "mx": null,
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "I'm Standing on a Million Lives",
@@ -12567,7 +12597,8 @@
     "audioOptions": null,
     "type": "Anime"
    },
-   "mxOnly": true
+   "mxOnly": true,
+   "isDonghua": false
   },
   {
    "name": "JoJo's Bizarre Adventure",
@@ -14326,7 +14357,8 @@
     "audioOptions": null,
     "type": "Anime"
    },
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "JUJUTSU KAISEN",
@@ -14884,7 +14916,8 @@
     "audioOptions": null,
     "type": "Anime"
    },
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "Junji Ito Collection",
@@ -15059,7 +15092,8 @@
    ],
    "first_url": "https://www.youtube.com/watch?v=tC0N80cMdJA",
    "mx": null,
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "Kaguya-sama: Love Is War",
@@ -15098,7 +15132,8 @@
     "audioOptions": null,
     "type": "Anime"
    },
-   "mxOnly": true
+   "mxOnly": true,
+   "isDonghua": false
   },
   {
    "name": "Love Unseen Beneath the Clear Night Sky",
@@ -15152,7 +15187,8 @@
    "extras": [],
    "first_url": "https://www.youtube.com/watch?v=70dmdht7zco",
    "mx": null,
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "Mob Psycho 100",
@@ -15633,7 +15669,8 @@
     "audioOptions": null,
     "type": "Anime"
    },
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "Mushoku Tensei: Jobless Reincarnation",
@@ -16730,7 +16767,8 @@
    ],
    "first_url": "https://www.youtube.com/watch?v=_eP2RM7FGK0",
    "mx": null,
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "MY HERO ACADEMIA",
@@ -17464,7 +17502,8 @@
     "audioOptions": null,
     "type": "Anime"
    },
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "My Unique Skill Makes Me OP Even at Level 1",
@@ -17615,7 +17654,8 @@
     "audioOptions": null,
     "type": "Anime"
    },
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "One-Punch Man",
@@ -18074,7 +18114,8 @@
     "audioOptions": null,
     "type": "Anime"
    },
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "Oshi no Ko",
@@ -18113,7 +18154,8 @@
     "audioOptions": null,
     "type": "Anime"
    },
-   "mxOnly": true
+   "mxOnly": true,
+   "isDonghua": false
   },
   {
    "name": "OVERLORD",
@@ -18759,7 +18801,8 @@
     "audioOptions": null,
     "type": "Anime"
    },
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "Ragna Crimson",
@@ -19064,7 +19107,8 @@
     "audioOptions": null,
     "type": "Anime"
    },
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "Re:Monster",
@@ -19103,7 +19147,8 @@
     "audioOptions": null,
     "type": "Anime"
    },
-   "mxOnly": true
+   "mxOnly": true,
+   "isDonghua": false
   },
   {
    "name": "Re:ZERO -Starting Life in Another World",
@@ -20032,7 +20077,8 @@
     "audioOptions": null,
     "type": "Anime"
    },
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "Reborn to Master the Blade",
@@ -20196,7 +20242,8 @@
    "extras": [],
    "first_url": "https://www.youtube.com/watch?v=eoMJ-UVWrf8",
    "mx": null,
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "Rent-a-Girlfriend",
@@ -20235,7 +20282,8 @@
     "audioOptions": null,
     "type": "Anime"
    },
-   "mxOnly": true
+   "mxOnly": true,
+   "isDonghua": false
   },
   {
    "name": "Skeleton Knight in Another World",
@@ -20399,7 +20447,8 @@
    "extras": [],
    "first_url": "https://www.youtube.com/watch?v=XoAKeIR2bdE",
    "mx": null,
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "SPY×FAMILY",
@@ -21428,7 +21477,8 @@
     "audioOptions": null,
     "type": "Anime"
    },
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "Sword Art Online",
@@ -21467,7 +21517,8 @@
     "audioOptions": null,
     "type": "Anime"
    },
-   "mxOnly": true
+   "mxOnly": true,
+   "isDonghua": false
   },
   {
    "name": "Sword of the Demon Hunter",
@@ -21506,7 +21557,8 @@
     "audioOptions": null,
     "type": "Anime"
    },
-   "mxOnly": true
+   "mxOnly": true,
+   "isDonghua": false
   },
   {
    "name": "Takopi's Original Sin",
@@ -21604,7 +21656,8 @@
    "extras": [],
    "first_url": "https://www.youtube.com/watch?v=tAryFRAwaiI",
    "mx": null,
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "Tamon's B-Side",
@@ -21779,7 +21832,8 @@
    "extras": [],
    "first_url": "https://www.youtube.com/watch?v=ahSGip8YENA",
    "mx": null,
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "That Time I Got Reincarnated as a Slime",
@@ -22844,7 +22898,8 @@
     "audioOptions": null,
     "type": "Anime"
    },
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "The First Order",
@@ -22883,7 +22938,8 @@
     "audioOptions": "Hindi Dub + Mandarin (Eng Sub)",
     "type": "Donghua"
    },
-   "mxOnly": true
+   "mxOnly": true,
+   "isDonghua": true
   },
   {
    "name": "THE GOD OF HIGH SCHOOL",
@@ -23058,7 +23114,8 @@
    "extras": [],
    "first_url": "https://www.youtube.com/watch?v=jSeXcj5y3Ao",
    "mx": null,
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "The World's Finest Assassin Gets Reincarnated in Another World",
@@ -23233,7 +23290,8 @@
    "extras": [],
    "first_url": "https://www.youtube.com/watch?v=_9HuJ5QRpSw",
    "mx": null,
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "Tokyo Revengers",
@@ -23781,7 +23839,8 @@
    "extras": [],
    "first_url": "https://www.youtube.com/watch?v=Td2EU01WGgs",
    "mx": null,
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "Welcome To Demon School! Iruma-kun",
@@ -25040,7 +25099,8 @@
     "audioOptions": null,
     "type": "Anime"
    },
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "Welcome to the Outcast's Restaurant!",
@@ -25204,7 +25264,8 @@
    "extras": [],
    "first_url": "https://www.youtube.com/watch?v=ivW-8sLUmuw",
    "mx": null,
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "Your Lie in April",
@@ -25243,7 +25304,8 @@
     "audioOptions": null,
     "type": "Anime"
    },
-   "mxOnly": true
+   "mxOnly": true,
+   "isDonghua": false
   },
   {
    "name": "Yowayowa Sensei",
@@ -25407,7 +25469,8 @@
    "extras": [],
    "first_url": "https://www.youtube.com/watch?v=e4WOAnLDSu0",
    "mx": null,
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   },
   {
    "name": "Zom 100: Bucket List of the Dead",
@@ -25701,7 +25764,8 @@
     "audioOptions": null,
     "type": "Anime"
    },
-   "mxOnly": false
+   "mxOnly": false,
+   "isDonghua": false
   }
  ],
  "excluded": [

@@ -370,7 +370,7 @@ def merge_mx(shows):
             out.append({**info, "title": e["title"], "matchedKey": None, "matchedName": None})
     matched_titles = {_norm_mx(o["title"]) for o in out if o["matchedKey"]}
     for s in shows:
-        s.setdefault("mx", None); s.setdefault("mxOnly", False)
+        s.setdefault("mx", None); s.setdefault("mxOnly", False); s.setdefault("isDonghua", False)
     for e in entries:
         if _norm_mx(e["title"]) in matched_titles:
             continue
@@ -383,7 +383,7 @@ def merge_mx(shows):
             "seasons": [{"season": None, "season_num": None, "count_unique": 0, "videos": 0,
                          "min": None, "max": None, "numbers": [], "complete_via_compilation": False}],
             "comp_seasons": [], "episodes": [], "compilations": [], "extras": [],
-            "first_url": e["url"], "mx": info, "mxOnly": True,
+            "first_url": e["url"], "mx": info, "mxOnly": True, "isDonghua": info.get("type") == "Donghua",
         })
     shows.sort(key=lambda s: norm_key(s["name"]))
     return shows, out
