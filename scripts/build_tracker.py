@@ -361,7 +361,7 @@ def merge_mx(shows):
     for e in entries:
         key = _norm_mx(e["title"])
         key = MX_ALIASES.get(key, key)
-        info = {"url": e["url"], "freeSeasons": e.get("freeSeasons", ""), "freeSeasonsShort": e.get("freeSeasonsShort", e.get("freeSeasons", "")), "freeEpisodes": e.get("freeEpisodes"), "hindiEpisodes": e.get("hindiEpisodes"), "totalStatus": e.get("totalStatus"), "audioOptions": e.get("audioOptions"), "type": e.get("type", "Anime")}
+        info = {"url": e["url"], "freeSeasons": e.get("freeSeasons", ""), "freeSeasonsShort": e.get("freeSeasonsShort", e.get("freeSeasons", "")), "freeEpisodes": e.get("freeEpisodes"), "hindiEpisodes": e.get("hindiEpisodes"), "totalStatus": e.get("totalStatus"), "audioOptions": e.get("audioOptions"), "releaseDate": e.get("releaseDate"), "type": e.get("type", "Anime")}
         target = by_norm.get(key)
         if target is not None:
             target["mx"] = info; target["mxOnly"] = False
@@ -374,7 +374,7 @@ def merge_mx(shows):
     for e in entries:
         if _norm_mx(e["title"]) in matched_titles:
             continue
-        info = {"url": e["url"], "freeSeasons": e.get("freeSeasons", ""), "freeSeasonsShort": e.get("freeSeasonsShort", e.get("freeSeasons", "")), "freeEpisodes": e.get("freeEpisodes"), "hindiEpisodes": e.get("hindiEpisodes"), "totalStatus": e.get("totalStatus"), "audioOptions": e.get("audioOptions"), "type": e.get("type", "Anime")}
+        info = {"url": e["url"], "freeSeasons": e.get("freeSeasons", ""), "freeSeasonsShort": e.get("freeSeasonsShort", e.get("freeSeasons", "")), "freeEpisodes": e.get("freeEpisodes"), "hindiEpisodes": e.get("hindiEpisodes"), "totalStatus": e.get("totalStatus"), "audioOptions": e.get("audioOptions"), "releaseDate": e.get("releaseDate"), "type": e.get("type", "Anime")}
         shows.append({
             "name": e["title"], "key": _norm_mx(e["title"]),
             "channels": ["Amazon MX Player"],
@@ -488,6 +488,8 @@ def main():
                      f"Series status: {mx.get('totalStatus') or '—'}."]
             if mx.get("audioOptions"):
                 notes.append(f"Audio: {mx['audioOptions']}.")
+            if mx.get("releaseDate"):
+                notes.append(f"MX release: {mx['releaseDate']}.")
             if hindi_eps is None and mx.get("freeEpisodes") is not None:
                 notes.append("Exact free Hindi-episode count not specified in source list — check the MX title page.")
             notes.append("Switch audio to Hindi in the MX player settings if needed.")
@@ -526,21 +528,21 @@ def main():
 
     wsmx = wb.create_sheet("MX Player Links")
     header(wsmx, ["Anime / Show Title", "Type", "Free Seasons / Arcs", "Episodes in Free Seasons",
-                  "Hindi-Dubbed Episodes Free", "Total Series Status", "Audio Options",
+                  "Hindi-Dubbed Episodes Free", "Total Series Status", "MX Release Date", "Audio Options",
                   "Amazon MX Player URL", "Also on YouTube Tracker?", "YouTube Unique Episodes"],
-           [44, 12, 44, 20, 20, 30, 30, 60, 22, 22])
+           [44, 12, 44, 20, 20, 30, 44, 30, 60, 22, 22])
     yt_by_key = {s["key"]: s for s in shows}
     for m in mx_entries:
         yt = yt_by_key.get(m["matchedKey"]) if m["matchedKey"] else None
         wsmx.append([m["title"], m["type"], m["freeSeasons"],
                      m.get("freeEpisodes") if m.get("freeEpisodes") is not None else "—",
                      m.get("hindiEpisodes") if m.get("hindiEpisodes") is not None else "All available eps",
-                     m.get("totalStatus") or "—", m.get("audioOptions") or "Hindi dub",
+                     m.get("totalStatus") or "—", m.get("releaseDate") or "—", m.get("audioOptions") or "Hindi dub",
                      m["url"], "Yes" if yt else "No", yt["episode_unique_count"] if yt else "—"])
     for row in wsmx.iter_rows(min_row=2):
         for cell in row:
             cell.alignment = Alignment(vertical="top", wrap_text=True)
-        row[7].hyperlink = row[7].value; row[7].font = LINK
+        row[8].hyperlink = row[8].value; row[8].font = LINK
     wsmx.auto_filter.ref = wsmx.dimensions
 
     ws2 = wb.create_sheet("Episode Links")

@@ -1,50 +1,54 @@
 {
- "source": "Amazon MX Player direct links + free-season episode counts provided by user (36 anime + 5 donghua). Counts updated from user's episode tables.",
+ "source": "Amazon MX Player master list provided by user (43 titles: 37 anime + 6 donghua) with release dates and free-episode counts.",
  "note": "Free Hindi-dubbed seasons/arcs per MX Player listing. Jujutsu Kaisen S3 and Bleach: TYBW exact free counts were not specified in the source list (shown as '47 (S1-S2) + S3' / '13+') — verify on the MX title page. If audio defaults to non-Hindi, switch audio track to Hindi in player settings.",
  "entries": [
   {
    "title": "Demon Slayer: Kimetsu no Yaiba",
    "type": "Anime",
-   "freeSeasons": "Seasons 1–4 (Unwavering Resolve, Mugen Train, Entertainment District, Swordsmith Village, Hashira Training)",
+   "freeSeasons": "Seasons 1–4",
    "url": "https://www.mxplayer.in/show/watch-demon-slayer-series-online-8f245ff90a4f7d0e11c2dd48b3de733d",
    "freeEpisodes": 63,
    "hindiEpisodes": 63,
    "hindiEpisodesText": "63",
    "totalStatus": "4 Seasons (63 eps)",
-   "freeSeasonsShort": "Seasons 1–4"
+   "freeSeasonsShort": "Seasons 1–4",
+   "releaseDate": "S1: May 2, 2025 · S2: Sep 11, 2025 · S3: Sep 17, 2025 · S4: Mar 26, 2026"
   },
   {
    "title": "Jujutsu Kaisen",
    "type": "Anime",
-   "freeSeasons": "Seasons 1–3 (S3 uses Sony YAY! dub)",
+   "freeSeasons": "Seasons 1–3",
    "url": "https://www.mxplayer.in/show/watch-jujutsu-kaisen-series-online-c871a0719e229551978c6c6603aaeb11",
    "freeEpisodes": "47 (S1–S2) + S3",
    "hindiEpisodes": null,
-   "hindiEpisodesText": "All available eps",
+   "hindiEpisodesText": "47 (S1–S2) + S3",
    "totalStatus": "3 Seasons",
-   "freeSeasonsShort": "Seasons 1–3"
+   "freeSeasonsShort": "Seasons 1–3",
+   "releaseDate": "S1–S2: Nov 20, 2025 · S3: Jun 19, 2026"
   },
   {
    "title": "Bleach",
    "type": "Anime",
-   "freeSeasons": "Episodes 1–109 (Released in two batches: Ep 1–51 & Ep 52–109)",
+   "freeSeasons": "Episodes 1–109",
    "url": "https://www.mxplayer.in/show/watch-bleach-series-online-4905a4a74ffaf1e8cd575a376cc3c627",
    "freeEpisodes": 109,
    "hindiEpisodes": 109,
    "hindiEpisodesText": "109",
    "totalStatus": "366 eps total",
-   "freeSeasonsShort": "Episodes 1–109"
+   "freeSeasonsShort": "Episodes 1–109",
+   "releaseDate": "Ep 1–51: Jan 14, 2026 · Ep 52–109: Oct 16, 2026"
   },
   {
    "title": "Bleach: Thousand-Year Blood War",
    "type": "Anime",
-   "freeSeasons": "Cour 1+ (Jio-Dub)",
+   "freeSeasons": "Cour 1+",
    "url": "https://www.mxplayer.in/show/watch-bleach-thousandyear-blood-war-series-online-6fd6d7113128dd85ede1d6c0a9b9ced9",
    "freeEpisodes": "13+",
    "hindiEpisodes": null,
-   "hindiEpisodesText": "All available eps",
+   "hindiEpisodesText": "13+",
    "totalStatus": "4 Parts",
-   "freeSeasonsShort": "Cour 1+"
+   "freeSeasonsShort": "Cour 1+",
+   "releaseDate": "Nov 24, 2025"
   },
   {
    "title": "My Hero Academia",
@@ -55,7 +59,8 @@
    "hindiEpisodes": 88,
    "hindiEpisodesText": "88",
    "totalStatus": "8 Seasons",
-   "freeSeasonsShort": "Seasons 1–4"
+   "freeSeasonsShort": "Seasons 1–4",
+   "releaseDate": "S1–S2: Feb 4, 2026 · S3–S4: Apr 2, 2026"
   },
   {
    "title": "Hunter x Hunter (2011)",
@@ -66,7 +71,8 @@
    "hindiEpisodes": 100,
    "hindiEpisodesText": "100",
    "totalStatus": "148 eps total",
-   "freeSeasonsShort": "Episodes 1–100"
+   "freeSeasonsShort": "Episodes 1–100",
+   "releaseDate": "Ep 1–50: May 7, 2025 · Ep 51–75: Oct 1, 2025 · Ep 76–100: May 20, 2026"
   },
   {
    "title": "That Time I Got Reincarnated as a Slime",
@@ -77,29 +83,32 @@
    "hindiEpisodes": 72,
    "hindiEpisodesText": "72",
    "totalStatus": "4 Seasons",
-   "freeSeasonsShort": "Seasons 1–3"
+   "freeSeasonsShort": "Seasons 1–3",
+   "releaseDate": "Mar 30, 2026"
   },
   {
    "title": "Re:ZERO -Starting Life in Another World-",
    "type": "Anime",
-   "freeSeasons": "Seasons 1–3",
+   "freeSeasons": "Seasons 1–3 (S1 is 13-ep Director's Cut)",
    "url": "https://www.mxplayer.in/show/watch-rezero-starting-life-in-another-world-series-online-1421e25cae193ff678e0337ecf974b71",
-   "freeEpisodes": 66,
-   "hindiEpisodes": 66,
-   "hindiEpisodesText": "66",
+   "freeEpisodes": "54 (66 std)",
+   "hindiEpisodes": 54,
+   "hindiEpisodesText": "54 (66 std)",
    "totalStatus": "4 Seasons",
-   "freeSeasonsShort": "Seasons 1–3"
+   "freeSeasonsShort": "Seasons 1–3",
+   "releaseDate": "S1: May 2, 2025 · S2: Sep 24, 2025 · S3: Apr 17, 2026"
   },
   {
    "title": "Sword Art Online",
    "type": "Anime",
-   "freeSeasons": "Seasons 1–2 (SAO & SAO II)",
+   "freeSeasons": "Seasons 1–2",
    "url": "https://www.mxplayer.in/show/watch-sword-art-online-series-online-d41785a923e556c3d8150ffdeb96093d",
    "freeEpisodes": 49,
    "hindiEpisodes": 49,
    "hindiEpisodesText": "49",
    "totalStatus": "3+ Seasons",
-   "freeSeasonsShort": "Seasons 1–2"
+   "freeSeasonsShort": "Seasons 1–2",
+   "releaseDate": "S1: Oct 27, 2025 · S2: Apr 6, 2026"
   },
   {
    "title": "Assassination Classroom",
@@ -110,7 +119,8 @@
    "hindiEpisodes": 47,
    "hindiEpisodesText": "47",
    "totalStatus": "Complete (2 Seasons, 47 eps)",
-   "freeSeasonsShort": "Seasons 1–2"
+   "freeSeasonsShort": "Seasons 1–2",
+   "releaseDate": "S1: May 2, 2025 · S2: Oct 14, 2025"
   },
   {
    "title": "Classroom of the Elite",
@@ -121,7 +131,8 @@
    "hindiEpisodes": 38,
    "hindiEpisodesText": "38",
    "totalStatus": "3 Seasons (38 eps)",
-   "freeSeasonsShort": "Seasons 1–3"
+   "freeSeasonsShort": "Seasons 1–3",
+   "releaseDate": "S1: May 7, 2025 · S2: Oct 20, 2025 · S3: Mar 19, 2026"
   },
   {
    "title": "SPY x FAMILY",
@@ -132,18 +143,20 @@
    "hindiEpisodes": 37,
    "hindiEpisodesText": "37",
    "totalStatus": "2+ Seasons",
-   "freeSeasonsShort": "Seasons 1–2"
+   "freeSeasonsShort": "Seasons 1–2",
+   "releaseDate": "May 2, 2025"
   },
   {
    "title": "Dr. Stone",
    "type": "Anime",
-   "freeSeasons": "Seasons 1–2 (S1 + Stone Wars)",
+   "freeSeasons": "Seasons 1–3 (Incl. New World)",
    "url": "https://www.mxplayer.in/show/watch-dr-stone-series-online-6c0c4877501892a89d1cc51f37d35c25",
-   "freeEpisodes": 35,
-   "hindiEpisodes": 35,
-   "hindiEpisodesText": "35",
+   "freeEpisodes": 57,
+   "hindiEpisodes": 57,
+   "hindiEpisodesText": "57",
    "totalStatus": "4 Seasons",
-   "freeSeasonsShort": "Seasons 1–2"
+   "freeSeasonsShort": "Seasons 1–3",
+   "releaseDate": "S1: Dec 15, 2025 · S2: Apr 23, 2026 · S3: Jun 29, 2026"
   },
   {
    "title": "Overlord",
@@ -154,7 +167,8 @@
    "hindiEpisodes": 26,
    "hindiEpisodesText": "26",
    "totalStatus": "4 Seasons",
-   "freeSeasonsShort": "Seasons 1–2"
+   "freeSeasonsShort": "Seasons 1–2",
+   "releaseDate": "Apr 3, 2026"
   },
   {
    "title": "One-Punch Man",
@@ -165,7 +179,8 @@
    "hindiEpisodes": 24,
    "hindiEpisodesText": "24",
    "totalStatus": "2+ Seasons",
-   "freeSeasonsShort": "Seasons 1–2"
+   "freeSeasonsShort": "Seasons 1–2",
+   "releaseDate": "S1: May 2, 2025 · S2: May 30, 2026"
   },
   {
    "title": "Dan Da Dan",
@@ -176,7 +191,8 @@
    "hindiEpisodes": 24,
    "hindiEpisodesText": "24",
    "totalStatus": "2 Seasons (24 eps)",
-   "freeSeasonsShort": "Seasons 1–2"
+   "freeSeasonsShort": "Seasons 1–2",
+   "releaseDate": "S1: Oct 8, 2025 · S2: Nov 17, 2025"
   },
   {
    "title": "I'm Standing on a Million Lives",
@@ -187,7 +203,8 @@
    "hindiEpisodes": 24,
    "hindiEpisodesText": "24",
    "totalStatus": "2 Seasons (24 eps)",
-   "freeSeasonsShort": "Seasons 1–2"
+   "freeSeasonsShort": "Seasons 1–2",
+   "releaseDate": "Feb 12, 2026"
   },
   {
    "title": "Campfire Cooking in Another World",
@@ -198,7 +215,8 @@
    "hindiEpisodes": 24,
    "hindiEpisodesText": "24",
    "totalStatus": "2 Seasons",
-   "freeSeasonsShort": "Seasons 1–2"
+   "freeSeasonsShort": "Seasons 1–2",
+   "releaseDate": "May 8, 2026"
   },
   {
    "title": "Gintama",
@@ -209,18 +227,20 @@
    "hindiEpisodes": 49,
    "hindiEpisodesText": "49",
    "totalStatus": "367 eps total",
-   "freeSeasonsShort": "Season 1"
+   "freeSeasonsShort": "Season 1",
+   "releaseDate": "Mar 9, 2026"
   },
   {
    "title": "JoJo's Bizarre Adventure",
    "type": "Anime",
-   "freeSeasons": "Season 1 (Phantom Blood & Battle Tendency)",
+   "freeSeasons": "Season 1",
    "url": "https://www.mxplayer.in/show/watch-jojos-bizarre-adventure/seasons/season-1-05b50cf14cf7f6c15e90cea81e615db7",
    "freeEpisodes": 26,
    "hindiEpisodes": 26,
    "hindiEpisodesText": "26",
    "totalStatus": "6 Parts",
-   "freeSeasonsShort": "Season 1"
+   "freeSeasonsShort": "Season 1",
+   "releaseDate": "May 2, 2025"
   },
   {
    "title": "Haikyu!!",
@@ -231,7 +251,8 @@
    "hindiEpisodes": 25,
    "hindiEpisodesText": "25",
    "totalStatus": "4 Seasons (85 eps)",
-   "freeSeasonsShort": "Season 1"
+   "freeSeasonsShort": "Season 1",
+   "releaseDate": "May 25, 2026"
   },
   {
    "title": "Blue Lock",
@@ -242,7 +263,8 @@
    "hindiEpisodes": 24,
    "hindiEpisodesText": "24",
    "totalStatus": "2 Seasons",
-   "freeSeasonsShort": "Season 1"
+   "freeSeasonsShort": "Season 1",
+   "releaseDate": "Apr 10, 2026"
   },
   {
    "title": "Food Wars!: Shokugeki no Soma",
@@ -253,7 +275,8 @@
    "hindiEpisodes": 24,
    "hindiEpisodesText": "24",
    "totalStatus": "5 Seasons",
-   "freeSeasonsShort": "Season 1"
+   "freeSeasonsShort": "Season 1",
+   "releaseDate": "May 5, 2026"
   },
   {
    "title": "Ragna Crimson",
@@ -264,7 +287,8 @@
    "hindiEpisodes": 24,
    "hindiEpisodesText": "24",
    "totalStatus": "Complete (24 eps)",
-   "freeSeasonsShort": "Season 1"
+   "freeSeasonsShort": "Season 1",
+   "releaseDate": "Nov 10, 2025"
   },
   {
    "title": "Sword of the Demon Hunter",
@@ -275,7 +299,8 @@
    "hindiEpisodes": 24,
    "hindiEpisodesText": "24",
    "totalStatus": "1 Season",
-   "freeSeasonsShort": "Season 1"
+   "freeSeasonsShort": "Season 1",
+   "releaseDate": "Jul 23, 2026"
   },
   {
    "title": "Welcome to Demon School! Iruma-kun",
@@ -286,18 +311,20 @@
    "hindiEpisodes": 23,
    "hindiEpisodesText": "23",
    "totalStatus": "3 Seasons",
-   "freeSeasonsShort": "Season 1"
+   "freeSeasonsShort": "Season 1",
+   "releaseDate": "May 15, 2025"
   },
   {
    "title": "Your Lie in April",
    "type": "Anime",
-   "freeSeasons": "Complete Series (Season 1)",
+   "freeSeasons": "Season 1 (Complete)",
    "url": "https://www.mxplayer.in/show/watch-your-lie-in-april-series-online-76e3bde8e584e842dafcad7d75035e47",
    "freeEpisodes": 22,
    "hindiEpisodes": 22,
    "hindiEpisodesText": "22",
    "totalStatus": "Complete (22 eps)",
-   "freeSeasonsShort": "Complete Series"
+   "freeSeasonsShort": "Season 1",
+   "releaseDate": "Dec 29, 2025"
   },
   {
    "title": "Chainsaw Man",
@@ -308,7 +335,8 @@
    "hindiEpisodes": 12,
    "hindiEpisodesText": "12",
    "totalStatus": "1 Season (12 eps)",
-   "freeSeasonsShort": "Season 1"
+   "freeSeasonsShort": "Season 1",
+   "releaseDate": "Dec 22, 2025"
   },
   {
    "title": "Mob Psycho 100",
@@ -319,7 +347,8 @@
    "hindiEpisodes": 12,
    "hindiEpisodesText": "12",
    "totalStatus": "3 Seasons (37 eps)",
-   "freeSeasonsShort": "Season 1"
+   "freeSeasonsShort": "Season 1",
+   "releaseDate": "May 7, 2025"
   },
   {
    "title": "Kaguya-sama: Love Is War",
@@ -330,7 +359,8 @@
    "hindiEpisodes": 12,
    "hindiEpisodesText": "12",
    "totalStatus": "3 Seasons (37 eps)",
-   "freeSeasonsShort": "Season 1"
+   "freeSeasonsShort": "Season 1",
+   "releaseDate": "May 7, 2025"
   },
   {
    "title": "Goblin Slayer",
@@ -341,7 +371,8 @@
    "hindiEpisodes": 12,
    "hindiEpisodesText": "12",
    "totalStatus": "2 Seasons",
-   "freeSeasonsShort": "Season 1"
+   "freeSeasonsShort": "Season 1",
+   "releaseDate": "May 26, 2025"
   },
   {
    "title": "Rent-a-Girlfriend",
@@ -352,18 +383,20 @@
    "hindiEpisodes": 12,
    "hindiEpisodesText": "12",
    "totalStatus": "3+ Seasons",
-   "freeSeasonsShort": "Season 1"
+   "freeSeasonsShort": "Season 1",
+   "releaseDate": "May 15, 2025"
   },
   {
    "title": "Zom 100: Bucket List of the Dead",
    "type": "Anime",
-   "freeSeasons": "Season 1 (Muse Dub)",
+   "freeSeasons": "Season 1",
    "url": "https://www.mxplayer.in/show/watch-zom-100-bucket-list-of-the-dead-series-online-abaed00c204a09dd59d30f0f687737d7",
    "freeEpisodes": 12,
    "hindiEpisodes": 12,
    "hindiEpisodesText": "12",
    "totalStatus": "1 Season (12 eps)",
-   "freeSeasonsShort": "Season 1"
+   "freeSeasonsShort": "Season 1",
+   "releaseDate": "Dec 8, 2025"
   },
   {
    "title": "Re:Monster",
@@ -374,7 +407,8 @@
    "hindiEpisodes": 12,
    "hindiEpisodesText": "12",
    "totalStatus": "1 Season (12 eps)",
-   "freeSeasonsShort": "Season 1"
+   "freeSeasonsShort": "Season 1",
+   "releaseDate": "Nov 3, 2025"
   },
   {
    "title": "My Unique Skill Makes Me OP Even at Level 1",
@@ -385,7 +419,8 @@
    "hindiEpisodes": 12,
    "hindiEpisodesText": "12",
    "totalStatus": "1 Season (12 eps)",
-   "freeSeasonsShort": "Season 1"
+   "freeSeasonsShort": "Season 1",
+   "releaseDate": "May 15, 2025"
   },
   {
    "title": "Oshi no Ko",
@@ -396,7 +431,8 @@
    "hindiEpisodes": 11,
    "hindiEpisodesText": "11",
    "totalStatus": "2+ Seasons",
-   "freeSeasonsShort": "Season 1"
+   "freeSeasonsShort": "Season 1",
+   "releaseDate": "Jun 11, 2026"
   },
   {
    "title": "Heaven Official's Blessing",
@@ -404,10 +440,12 @@
    "freeSeasons": "Season 1",
    "url": "https://www.mxplayer.in/show/watch-heaven-officials-blessing/seasons/season-1-6dfb6d4bdd0200de448e815156cd2fc7",
    "audioOptions": "Hindi Dub + Mandarin (Eng Sub)",
-   "freeEpisodes": null,
-   "hindiEpisodes": null,
+   "freeEpisodes": 11,
+   "hindiEpisodes": 11,
    "totalStatus": null,
-   "freeSeasonsShort": "Season 1"
+   "freeSeasonsShort": "Season 1",
+   "hindiEpisodesText": "11",
+   "releaseDate": "Jul 2026"
   },
   {
    "title": "Cinderella Chef",
@@ -415,10 +453,12 @@
    "freeSeasons": "Seasons 1–3",
    "url": "https://www.mxplayer.in/show/watch-cinderella-chef-series-online-6cb5eb24aa416dbcbca94104d01498f8",
    "audioOptions": "Hindi Dub + Mandarin (Eng Sub)",
-   "freeEpisodes": null,
-   "hindiEpisodes": null,
+   "freeEpisodes": 36,
+   "hindiEpisodes": 36,
    "totalStatus": null,
-   "freeSeasonsShort": "Seasons 1–3"
+   "freeSeasonsShort": "Seasons 1–3",
+   "hindiEpisodesText": "36",
+   "releaseDate": "Jul 2026"
   },
   {
    "title": "A Mortal's Journey",
@@ -426,10 +466,12 @@
    "freeSeasons": "Season 1",
    "url": "https://www.mxplayer.in/show/watch-a-mortals-journey-series-online-321323aa9931f3a84c978537175b2e5b",
    "audioOptions": "Hindi Dub + Mandarin (Eng Sub)",
-   "freeEpisodes": null,
-   "hindiEpisodes": null,
+   "freeEpisodes": 21,
+   "hindiEpisodes": 21,
    "totalStatus": null,
-   "freeSeasonsShort": "Season 1"
+   "freeSeasonsShort": "Season 1",
+   "hindiEpisodesText": "21",
+   "releaseDate": "Jul 2026"
   },
   {
    "title": "The First Order",
@@ -437,10 +479,12 @@
    "freeSeasons": "Season 1",
    "url": "https://www.mxplayer.in/show/watch-the-first-order-series-online-49fb822fdb5acb8a459c51e8596889d2",
    "audioOptions": "Hindi Dub + Mandarin (Eng Sub)",
-   "freeEpisodes": null,
-   "hindiEpisodes": null,
+   "freeEpisodes": 16,
+   "hindiEpisodes": 16,
    "totalStatus": null,
-   "freeSeasonsShort": "Season 1"
+   "freeSeasonsShort": "Season 1",
+   "hindiEpisodesText": "16",
+   "releaseDate": "Jul 2026"
   },
   {
    "title": "First Dragon",
@@ -448,10 +492,37 @@
    "freeSeasons": "Season 1",
    "url": "https://www.mxplayer.in/show/watch-first-dragon-series-online-dc02be2d67ec50f6225ad0b37c24b6cf",
    "audioOptions": "Hindi Dub + Mandarin (Eng Sub)",
-   "freeEpisodes": null,
-   "hindiEpisodes": null,
+   "freeEpisodes": 16,
+   "hindiEpisodes": 16,
    "totalStatus": null,
-   "freeSeasonsShort": "Season 1"
+   "freeSeasonsShort": "Season 1",
+   "hindiEpisodesText": "16",
+   "releaseDate": "Jul 2026"
+  },
+  {
+   "title": "Kuroko's Basketball",
+   "type": "Anime",
+   "freeSeasons": "Seasons 1–3",
+   "url": "https://www.mxplayer.in/show/watch-kurokos-basketball-series-online-f3e15f9d015f1023adf9f245633210d1",
+   "freeEpisodes": 75,
+   "hindiEpisodes": 75,
+   "hindiEpisodesText": "75",
+   "totalStatus": null,
+   "releaseDate": "Jul 14, 2026",
+   "freeSeasonsShort": "Seasons 1–3"
+  },
+  {
+   "title": "Legend of Exorcism",
+   "type": "Donghua",
+   "freeSeasons": "Season 1",
+   "url": "https://www.mxplayer.in/show/watch-legend-of-exorcism-series-online-0e4152f9ed66391cb7ece886a7dd8213",
+   "freeEpisodes": 13,
+   "hindiEpisodes": 13,
+   "hindiEpisodesText": "13",
+   "totalStatus": null,
+   "releaseDate": "Sep 18, 2026",
+   "freeSeasonsShort": "Season 1",
+   "audioOptions": null
   }
  ]
 }

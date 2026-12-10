@@ -244,7 +244,7 @@ function renderPlatforms() {
       <div class="handle">${esc(c.handle)}</div>
       ${c.name === "Amazon MX Player" ? `
       <p><span class="p-count">${(c.episode_videos || 0).toLocaleString()}</span><br />
-      Hindi-dubbed episodes free across ${(c.raw_videos || 0).toLocaleString()} titles (36 anime + 5 donghua) — ad-supported, no subscription, no Prime needed.<br />
+      Hindi-dubbed episodes free across ${(c.raw_videos || 0).toLocaleString()} titles (${MX.filter((m) => m.type === "Anime").length} anime + ${MX.filter((m) => m.type === "Donghua").length} donghua) — ad-supported, no subscription, no Prime needed.<br />
       <code>${esc(c.channel_id)}</code></p>` : `
       <p><span class="p-count">${(c.episode_videos || 0).toLocaleString()}</span><br />
       Hindi-dubbed episode videos in this report (${(c.raw_videos || 0).toLocaleString()} in the raw dump) on YouTube.<br />
@@ -288,6 +288,7 @@ function mxEpsLine(mx) {
   else parts.push("All available Hindi episodes free");
   if (mx.totalStatus) parts.push(`Series status: ${mx.totalStatus}`);
   if (mx.audioOptions) parts.push(`Audio: ${mx.audioOptions}`);
+  if (mx.releaseDate) parts.push(`MX release: ${mx.releaseDate}`);
   return parts.join(" · ");
 }
 
