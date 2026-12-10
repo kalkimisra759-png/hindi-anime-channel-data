@@ -148,3 +148,12 @@ footer{position:relative;z-index:1;border-top:1px solid var(--line);padding:30px
   .modal-card{padding:24px}
   .modal-metrics{grid-template-columns:1fr 1fr}
 }
+
+/* episode link lists (modal) */
+.modal-section ol{list-style:none;padding-left:0}
+.ep-link{display:flex;gap:10px;align-items:baseline;padding:4px 6px;border-radius:8px}
+.ep-link:hover{background:rgba(255,255,255,.05)}
+.ep-no{flex:0 0 auto;font-size:10px;letter-spacing:.1em;color:var(--orange);font-weight:700;white-space:nowrap}
+.ep-title{flex:1 1 auto;color:#c9c9d8}
+.ep-ch{flex:0 0 auto;font-size:10px;color:var(--muted);white-space:nowrap}
+.modal-section li::marker{content:""}

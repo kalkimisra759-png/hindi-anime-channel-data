@@ -1,82 +1,14 @@
-/* Hindi Dubbed Anime Atlas — interactive report logic */
-const HINDI = /hindi|dub|हिंदी|डब|urdu/i;
-const TELUGU = /telugu|తెలుగు/i;
-const COMPLETE = /complete series|full series|all episodes|complete/i;
-const SEASON = /season\s*(\d+)|[sS](\d+)\b/i;
-const PROMO = /\bpv\b|announc|upcoming|reveal|teaser|预告/i;
-const EPISODE = /ep(?:isode)?[\s\-:]*\d+/i;
-
-let ITEMS = [];
+/* Hindi Dubbed Anime Atlas — show-card report logic.
+   Data: data/shows.json (grouped by show; built by scripts/build_tracker.py
+   from data/raw_hindi_dump.json). Every show here is Hindi dubbed and all
+   promo/PV/clutter videos have been removed (listed in the Excel sheet). */
+let SHOWS = [];
 let CHANNELS = [];
+let TOTALS = {};
 let filtered = [];
 
 const $ = (s) => document.querySelector(s);
-const clean = (t) => (t || "").replace(/\s*【[^】]*】\s*/g, " ").trim();
-const seasonOf = (t) => {
-  const m = SEASON.exec(t || "");
-  return m ? `Season ${m[1] || m[2]}` : "";
-};
-
-function dubStatus(title, channel) {
-  if (TELUGU.test(title)) return { label: "Telugu Dub", cls: "telugu" };
-  if (HINDI.test(title)) return { label: "Hindi Dubbed", cls: "hindi" };
-  if (/Muse Hindi Dub/.test(channel)) return { label: "Hindi Dubbed", cls: "hindi" };
-  if (/Muse India/.test(channel)) return { label: "Likely Hindi", cls: "hindi" };
-  return { label: "Unknown", cls: "other" };
-}
-
-function buildItems(data) {
-  CHANNELS = data.channels || [];
-  const items = [];
-  CHANNELS.forEach((ch, ci) => {
-    (ch.playlists || []).forEach((p) => {
-      const title = clean(p.title);
-      const s = dubStatus(p.title, ch.name);
-      items.push({
-        key: `${ci}-p-${p.id}`,
-        raw: p.title,
-        title,
-        channel: ch.name,
-        handle: ch.handle,
-        channelId: ch.channel_id,
-        type: "Playlist",
-        episodes: p.video_count ?? 0,
-        episodesKnown: p.video_count != null,
-        episodeTitles: p.video_titles || [],
-        url: p.url,
-        dub: s,
-        season: seasonOf(p.title),
-        complete: COMPLETE.test(p.title),
-        promo: PROMO.test(p.title),
-        telugu: TELUGU.test(p.title),
-      });
-    });
-    (ch.videos || []).forEach((v) => {
-      const title = clean(v.title);
-      if (!HINDI.test(v.title) && !EPISODE.test(v.title) && !PROMO.test(v.title)) return;
-      const s = dubStatus(v.title, ch.name);
-      items.push({
-        key: `${ci}-v-${v.id}`,
-        raw: v.title,
-        title,
-        channel: ch.name,
-        handle: ch.handle,
-        channelId: ch.channel_id,
-        type: "Video",
-        episodes: 0,
-        episodesKnown: false,
-        episodeTitles: [],
-        url: v.url,
-        dub: s,
-        season: seasonOf(v.title),
-        complete: COMPLETE.test(v.title),
-        promo: PROMO.test(v.title),
-        telugu: TELUGU.test(v.title),
-      });
-    });
-  });
-  return items;
-}
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
 function animateNumber(el, to) {
   let n = 0;
@@ -88,96 +20,135 @@ function animateNumber(el, to) {
   }, 24);
 }
 
-function renderStats() {
-  const episodes = ITEMS.reduce((a, x) => a + (x.episodes || 0), 0);
-  const dubbed = ITEMS.filter((x) => x.dub.cls === "hindi").length;
-  const vals = { channels: CHANNELS.length, shows: ITEMS.length, episodes, dubbed };
-  document.querySelectorAll("[data-stat]").forEach((el) => animateNumber(el, vals[el.dataset.stat] || 0));
-  const tickerWords = ITEMS.slice(0, 24).map((x) => `<span><b>◆</b> ${x.title}</span>`).join("");
-  $("#ticker").innerHTML = tickerWords + tickerWords;
+function seasonsText(show) {
+  return (show.seasons || []).map((s) => s.season || "Sequential").join(" · ") || "—";
+}
 
-  const max = Math.max(1, ...CHANNELS.map((c) => (c.playlists || []).length + (c.videos || []).length));
-  $("#channelBars").innerHTML = CHANNELS.map((c) => {
-    const count = (c.playlists || []).length + (c.videos || []).length;
-    return `<div class="bar-row"><span>${c.name}</span><div class="bar-track"><div class="bar-fill" style="width:${(count / max) * 100}%"></div></div><b>${count}</b></div>`;
-  }).join("");
+function tagsFor(show) {
+  const tags = [`<span class="tag">HINDI AUDIO</span>`];
+  (show.seasons || []).forEach((s) => {
+    if (s.season) tags.push(`<span class="tag season">${esc(s.season.toUpperCase())}</span>`);
+  });
+  if (show.compilation_count > 0) tags.push(`<span class="tag complete">COMPLETE SERIES VIDEO</span>`);
+  if (show.extra_count > 0) tags.push(`<span class="tag">OVA / MOVIE EXTRA</span>`);
+  if (show.channels.length > 1) tags.push(`<span class="tag">${show.channels.length} CHANNELS</span>`);
+  return tags.join("");
+}
+
+function renderStats() {
+  const vals = {
+    channels: CHANNELS.length,
+    shows: SHOWS.length,
+    episodes: TOTALS.unique_episodes || 0,
+    videos: TOTALS.episode_videos || 0,
+  };
+  document.querySelectorAll("[data-stat]").forEach((el) => animateNumber(el, vals[el.dataset.stat] || 0));
+  const words = SHOWS.slice(0, 32).map((s) => `<span><b>◆</b> ${esc(s.name)}</span>`).join("");
+  $("#ticker").innerHTML = words + words;
+
+  const max = Math.max(1, ...CHANNELS.map((c) => c.episode_videos || 0));
+  $("#channelBars").innerHTML = CHANNELS.map((c) => `
+    <div class="bar-row"><span>${esc(c.name)}</span><div class="bar-track"><div class="bar-fill" style="width:${((c.episode_videos || 0) / max) * 100}%"></div></div><b>${(c.episode_videos || 0).toLocaleString()}</b></div>`).join("");
 }
 
 function renderPlatforms() {
   $("#platformGrid").innerHTML = CHANNELS.map((c) => `
     <article class="platform">
       <div class="p-mark">▶</div>
-      <h4>${c.name}</h4>
-      <div class="handle">${c.handle}</div>
-      <p>Primary publication platform: <strong>YouTube</strong>. Publishes anime episodes, playlists and season bundles. Channel ID <code>${c.channel_id}</code>.</p>
-      <a href="https://www.youtube.com${c.handle.startsWith("@") ? "/@" + c.handle.slice(1) : "/" + c.handle}/videos" target="_blank" rel="noopener">OPEN CHANNEL ↗</a>
+      <h4>${esc(c.name)}</h4>
+      <div class="handle">${esc(c.handle)}</div>
+      <p>Primary publication platform: <strong>YouTube</strong>. ${(c.episode_videos || 0).toLocaleString()} Hindi-dubbed episode videos used in this report (${(c.raw_videos || 0).toLocaleString()} in the raw dump). Channel ID <code>${esc(c.channel_id)}</code>.</p>
+      <a href="${esc(c.url)}" target="_blank" rel="noopener">OPEN CHANNEL ↗</a>
     </article>`).join("");
-}
-
-function tagsFor(it) {
-  const tags = [];
-  if (it.dub.cls === "hindi") tags.push(`<span class="tag">HINDI AUDIO</span>`);
-  if (it.telugu) tags.push(`<span class="tag">TELUGU</span>`);
-  if (it.season) tags.push(`<span class="tag season">${it.season.toUpperCase()}</span>`);
-  if (it.complete) tags.push(`<span class="tag complete">COMPLETE SERIES</span>`);
-  if (it.promo) tags.push(`<span class="tag promo">PV / ANNOUNCEMENT</span>`);
-  tags.push(`<span class="tag">${it.type.toUpperCase()}</span>`);
-  return tags.join("");
 }
 
 function renderGrid() {
   const grid = $("#grid");
   const q = $("#search").value.trim().toLowerCase();
-  const filter = document.querySelector(".chip.active").dataset.filter;
+  const filter = document.querySelector(".chip.active")?.dataset.filter || "hindi";
   const ch = $("#channelSelect").value;
+  const maxEps = Math.max(1, ...SHOWS.map((s) => s.episode_unique_count || 0));
 
-  filtered = ITEMS.filter((it) => {
-    if (ch !== "all" && it.channel !== ch) return false;
-    if (q && !`${it.title} ${it.channel} ${it.season}`.toLowerCase().includes(q)) return false;
-    if (filter === "hindi" && !(it.dub.label === "Hindi Dubbed" && !it.promo)) return false;
-    if (filter === "telugu" && !it.telugu) return false;
-    if (filter === "season" && !it.season) return false;
-    if (filter === "complete" && !it.complete) return false;
-    if (filter === "promo" && !it.promo) return false;
+  filtered = SHOWS.filter((show) => {
+    // Default "HINDI DUBBED" chip: every show in shows.json is Hindi dubbed
+    // and promo-free (promos were removed at build time).
+    if (ch !== "all" && !show.channels.includes(ch)) return false;
+    if (q && !`${show.name} ${show.channels.join(" ")} ${seasonsText(show)}`.toLowerCase().includes(q)) return false;
+    if (filter === "hindi") return true;
+    if (filter === "complete") return show.compilation_count > 0;
+    if (filter === "multi") return (show.seasons || []).filter((s) => s.season).length > 1;
     return true;
   });
 
   $("#empty").hidden = filtered.length > 0;
-  grid.innerHTML = filtered.map((it, i) => `
-    <article class="card" data-key="${it.key}" style="animation-delay:${Math.min(i * 25, 500)}ms">
+  grid.innerHTML = filtered.map((show, i) => `
+    <article class="card" data-key="${esc(show.key)}" style="animation-delay:${Math.min(i * 25, 500)}ms">
       <div class="card-top">
         <span class="card-idx">#${String(i + 1).padStart(3, "0")}</span>
-        <span class="badge ${it.dub.cls}">${it.dub.label.toUpperCase()}</span>
+        <span class="badge hindi">HINDI DUBBED</span>
       </div>
-      <h3>${it.title}</h3>
-      <div class="tags">${tagsFor(it)}</div>
+      <h3>${esc(show.name)}</h3>
+      <div class="tags">${tagsFor(show)}</div>
       <div class="metrics">
-        <div class="metric"><span>EPISODES</span><b>${it.episodesKnown ? it.episodes : "—"}<small> ${it.episodesKnown ? "videos" : "unknown"}</small></b></div>
-        <div class="metric"><span>SEASON</span><b style="font-size:1rem">${it.season || "—"}</b></div>
+        <div class="metric"><span>EPISODES IN HINDI</span><b>${show.episode_unique_count}<small> unique · ${show.episode_video_count} videos</small></b></div>
+        <div class="metric"><span>SEASONS</span><b style="font-size:1rem">${esc(seasonsText(show))}</b></div>
       </div>
-      <div class="progress"><i style="width:${it.episodesKnown ? Math.min(100, 12 + it.episodes / 3) : 6}%"></i></div>
-      <div class="card-foot"><span>${it.channel.toUpperCase()}</span><span>${it.type.toUpperCase()} ↗</span></div>
+      <div class="progress"><i style="width:${Math.max(4, Math.min(100, (show.episode_unique_count / maxEps) * 100))}%"></i></div>
+      <div class="card-foot"><span>${esc(show.channels.join(" · ").toUpperCase())}</span><span>${show.episode_video_count} EPISODE LINK${show.episode_video_count === 1 ? "" : "S"} ↗</span></div>
     </article>`).join("");
 
   grid.querySelectorAll(".card").forEach((el) => el.addEventListener("click", () => openModal(el.dataset.key)));
 }
 
+function epLabel(e) {
+  const num = e.ep_in_season ?? e.ep_global;
+  const season = e.season ? `S${e.season} ` : "";
+  return `${season}Episode ${num ?? "—"}`;
+}
+
+function linkList(items, labelFn) {
+  return items.map((e) => `
+    <li><a class="ep-link" href="${esc(e.url)}" target="_blank" rel="noopener">
+      <span class="ep-no">${esc(labelFn(e))}</span><span class="ep-title">${esc(e.title)}</span><span class="ep-ch">${esc(e.channel)}</span>
+    </a></li>`).join("");
+}
+
 function openModal(key) {
-  const it = ITEMS.find((x) => x.key === key);
-  if (!it) return;
-  $("#mKicker").textContent = `// ${it.channel.toUpperCase()} · ${it.type.toUpperCase()} DOSSIER`;
-  $("#mTitle").textContent = it.title;
-  $("#mTags").innerHTML = tagsFor(it);
+  const show = SHOWS.find((s) => s.key === key);
+  if (!show) return;
+  $("#mKicker").textContent = `// ${show.channels.join(" · ").toUpperCase()} · HINDI DUBBED DOSSIER`;
+  $("#mTitle").textContent = show.name;
+  $("#mTags").innerHTML = tagsFor(show);
   $("#mMetrics").innerHTML = `
-    <div><span>HINDI DUB</span><b>${it.dub.label}</b></div>
-    <div><span>EPISODES</span><b>${it.episodesKnown ? it.episodes : "Unknown"}</b></div>
-    <div><span>SEASON</span><b>${it.season || "Unspecified"}</b></div>`;
-  const list = it.episodeTitles.length
-    ? it.episodeTitles.map((t) => `<li>${t}</li>`).join("")
-    : `<li>${it.type === "Video" ? "Single video entry — no playlist breakdown" : "Episode map not available"}</li>`;
-  $("#mEpisodes").innerHTML = list;
-  $("#mSource").href = it.url;
-  $("#mChannel").href = `https://www.youtube.com/${it.handle}/videos`;
+    <div><span>HINDI DUB</span><b>Yes</b></div>
+    <div><span>EPISODES IN HINDI</span><b>${show.episode_unique_count}</b></div>
+    <div><span>EPISODE VIDEOS</span><b>${show.episode_video_count}</b></div>`;
+
+  const seasonsEl = $("#mSeasons");
+  if (seasonsEl) {
+    seasonsEl.innerHTML = (show.seasons || []).map((s) => {
+      const lab = s.season || "Sequential episodes";
+      const comp = s.complete_via_compilation ? " — complete (Complete Series video)" : "";
+      return `<li>${esc(lab)}: Episodes ${s.min}–${s.max} found (${s.count_unique} unique)${comp}</li>`;
+    }).join("") || "<li>No season breakdown available</li>";
+  }
+  $("#mEpisodes").innerHTML = show.episodes.length
+    ? linkList(show.episodes, (e) => epLabel(e))
+    : `<li>No individual episode videos — see Complete Series videos below.</li>`;
+
+  const compSection = $("#mCompilationsSection");
+  if (compSection) {
+    compSection.hidden = !(show.compilations && show.compilations.length);
+    if (show.compilations?.length) $("#mCompilations").innerHTML = linkList(show.compilations, () => "FULL SEASON");
+  }
+  const extraSection = $("#mExtrasSection");
+  if (extraSection) {
+    extraSection.hidden = !(show.extras && show.extras.length);
+    if (show.extras?.length) $("#mExtras").innerHTML = linkList(show.extras, () => "EXTRA");
+  }
+  $("#mSource").href = show.first_url || "#";
+  const chMeta = CHANNELS.find((c) => c.name === show.channels[0]);
+  $("#mChannel").href = chMeta ? chMeta.url : "#";
   $("#modal").hidden = false;
 }
 
@@ -199,22 +170,20 @@ function bindEvents() {
 
 async function init() {
   bindEvents();
-  let data = null;
   try {
-    const res = await fetch("data/channels.json", { cache: "no-store" });
-    if (res.ok) data = await res.json();
-  } catch (e) { /* fall back to embedded data */ }
-  if (!data && window.__DATA__) data = window.__DATA__;
-  try {
-    if (!data) throw new Error("no data");
-    ITEMS = buildItems(data);
+    const res = await fetch("data/shows.json", { cache: "no-store" });
+    if (!res.ok) throw new Error(`HTTP ${res.status} loading data/shows.json`);
+    const data = await res.json();
+    SHOWS = data.shows || [];
+    CHANNELS = data.channels || [];
+    TOTALS = data.totals || {};
     $("#channelSelect").innerHTML = `<option value="all">ALL CHANNELS</option>` +
-      CHANNELS.map((c) => `<option value="${c.name}">${c.name}</option>`).join("");
+      CHANNELS.map((c) => `<option value="${esc(c.name)}">${esc(c.name.toUpperCase())}</option>`).join("");
     renderStats();
     renderPlatforms();
     renderGrid();
   } catch (err) {
-    $("#grid").innerHTML = `<div class="empty">Could not load channel data (${err.message}). Run the GitHub Actions workflow first.</div>`;
+    $("#grid").innerHTML = `<div class="empty">Could not load show data (${esc(err.message)}). Open this site through GitHub Pages (https://kalkimisra759-png.github.io/hindi-anime-channel-data/) so data/shows.json loads.</div>`;
   }
 }
 
