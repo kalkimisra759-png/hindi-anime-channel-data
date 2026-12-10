@@ -20,7 +20,8 @@ const seasonOf = (t) => {
 function dubStatus(title, channel) {
   if (TELUGU.test(title)) return { label: "Telugu Dub", cls: "telugu" };
   if (HINDI.test(title)) return { label: "Hindi Dubbed", cls: "hindi" };
-  if (/Muse Hindi Dub|Muse India/.test(channel)) return { label: "Likely Hindi", cls: "hindi" };
+  if (/Muse Hindi Dub/.test(channel)) return { label: "Hindi Dubbed", cls: "hindi" };
+  if (/Muse India/.test(channel)) return { label: "Likely Hindi", cls: "hindi" };
   return { label: "Unknown", cls: "other" };
 }
 
@@ -133,7 +134,7 @@ function renderGrid() {
   filtered = ITEMS.filter((it) => {
     if (ch !== "all" && it.channel !== ch) return false;
     if (q && !`${it.title} ${it.channel} ${it.season}`.toLowerCase().includes(q)) return false;
-    if (filter === "hindi" && it.dub.cls !== "hindi") return false;
+    if (filter === "hindi" && !(it.dub.cls === "hindi" && !it.promo)) return false;
     if (filter === "telugu" && !it.telugu) return false;
     if (filter === "season" && !it.season) return false;
     if (filter === "complete" && !it.complete) return false;
