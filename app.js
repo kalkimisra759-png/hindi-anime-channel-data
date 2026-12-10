@@ -54,7 +54,7 @@ function animateNumber(el, to) {
 }
 function renderStats() {
   const vals = {
-    channels: CHANNELS.length,
+    channels: CHANNELS.filter((c) => c.name !== "Amazon MX Player").length,
     shows: SHOWS.length,
     episodes: TOTALS.unique_episodes || 0,
     videos: TOTALS.episode_videos || 0,
@@ -63,8 +63,9 @@ function renderStats() {
   const words = SHOWS.map((s) => `<span><b>◆</b> ${esc(s.name)}</span>`).join("");
   $("#ticker").innerHTML = words + words;
 
-  const max = Math.max(1, ...CHANNELS.map((c) => c.episode_videos || 0));
-  $("#channelBars").innerHTML = CHANNELS.map((c) => `
+  const ytChannels = CHANNELS.filter((c) => c.name !== "Amazon MX Player");
+  const max = Math.max(1, ...ytChannels.map((c) => c.episode_videos || 0));
+  $("#channelBars").innerHTML = ytChannels.map((c) => `
     <div class="bar-row"><span>${esc(c.name)}</span><div class="bar-track"><div class="bar-fill" style="width:${((c.episode_videos || 0) / max) * 100}%"></div></div><b>${(c.episode_videos || 0).toLocaleString()}</b></div>`).join("");
 }
 
@@ -99,6 +100,7 @@ function chipCounts() {
     hindi: SHOWS.length,
     complete: SHOWS.filter((s) => s.compilation_count > 0).length,
     multi: SHOWS.filter((s) => isMulti(s)).length,
+    donghua: SHOWS.filter((s) => s.mx && s.mx.type === "Donghua").length,
   };
 }
 function activeFilter() {
@@ -128,10 +130,14 @@ function renderGrid() {
   const maxEps = Math.max(1, ...SHOWS.map((s) => s.episode_unique_count || 0));
 
   let list = SHOWS.filter((show) => {
-    if (ch !== "all" && !show.channels.includes(ch)) return false;
+    if (ch !== "all") {
+      if (ch === "Amazon MX Player") { if (!show.mx) return false; }
+      else if (!show.channels.includes(ch)) return false;
+    }
     if (q && !`${show.name} ${show.channels.join(" ")} ${seasonLabels(show).join(" ")}`.toLowerCase().includes(q)) return false;
     if (filter === "complete") return show.compilation_count > 0;
     if (filter === "multi") return isMulti(show);
+    if (filter === "donghua") return !!(show.mx && show.mx.type === "Donghua");
     return true; // "all" and default "hindi" — every show here is Hindi dubbed, promo-free
   });
   list = applySort(list);
@@ -152,6 +158,7 @@ function renderGrid() {
     const seasonTags = seasons.slice(0, 3).map((s) => `<span class="tag season">${esc(s.toUpperCase())}</span>`).join("") +
       (seasons.length > 3 ? `<span class="tag season">+${seasons.length - 3} MORE</span>` : "");
     const extraTags =
+      (show.mx && show.mx.type === "Donghua" ? `<span class="tag donghua">DONGHUA</span>` : "") +
       (show.compilation_count ? `<span class="tag complete">COMPLETE SERIES</span>` : "") +
       (show.extra_count ? `<span class="tag extra">OVA / EXTRA</span>` : "") +
       (show.channels.length > 1 ? `<span class="tag">${show.channels.length} CHANNELS</span>` : "");
@@ -235,9 +242,13 @@ function renderPlatforms() {
       <div class="p-mark" aria-hidden="true">${esc(monogram(c.name))}</div>
       <h4>${esc(c.name)}</h4>
       <div class="handle">${esc(c.handle)}</div>
+      ${c.name === "Amazon MX Player" ? `
+      <p><span class="p-count">${(c.episode_videos || 0).toLocaleString()}</span><br />
+      Hindi-dubbed episodes free across ${(c.raw_videos || 0).toLocaleString()} titles (36 anime + 5 donghua) — ad-supported, no subscription, no Prime needed.<br />
+      <code>${esc(c.channel_id)}</code></p>` : `
       <p><span class="p-count">${(c.episode_videos || 0).toLocaleString()}</span><br />
       Hindi-dubbed episode videos in this report (${(c.raw_videos || 0).toLocaleString()} in the raw dump) on YouTube.<br />
-      <code>${esc(c.channel_id)}</code></p>
+      <code>${esc(c.channel_id)}</code></p>`}
       <a href="${esc(c.url)}" target="_blank" rel="noopener">Open channel ↗</a>
     </article>`).join("");
 }

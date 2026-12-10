@@ -46,6 +46,14 @@
    "url": "https://www.youtube.com/@animetimes-india/videos",
    "raw_videos": 26,
    "episode_videos": 26
+  },
+  {
+   "name": "Amazon MX Player",
+   "handle": "mxplayer.in",
+   "channel_id": "Amazon MX Player (app · web · Prime Video free tab)",
+   "url": "https://www.mxplayer.in",
+   "raw_videos": 41,
+   "episode_videos": 1174
   }
  ],
  "summary": [

@@ -325,3 +325,4 @@ footer{border-top:1px solid var(--line);padding:34px 5vw;display:flex;justify-co
 .mx-tips strong{color:var(--txt)}
 .mx-sub{font-size:12px;color:var(--muted);line-height:1.55}
 .mx-panel-eps{font-size:13px;color:#7dd3fc;margin:4px 0 14px!important}
+.tag.donghua{background:rgba(46,230,168,.14);color:#5eead4;border-color:rgba(46,230,168,.4)}

@@ -438,7 +438,12 @@ def main():
              "raw_videos": per_channel_vids.get(n, 0),
              "episode_videos": per_channel_eps.get(n, 0)}
             for n, (h, cid) in CHANNEL_INFO.items()
-        ],
+        ] + ([{"name": "Amazon MX Player", "handle": "mxplayer.in",
+               "channel_id": "Amazon MX Player (app · web · Prime Video free tab)",
+               "url": "https://www.mxplayer.in",
+               "raw_videos": len(mx_entries),
+               "episode_videos": sum(m["hindiEpisodes"] for m in mx_entries if isinstance(m.get("hindiEpisodes"), int))}]
+              if mx_entries else []),
         "summary": raw.get("summary", []),
         "shows": shows,
         "excluded": excluded,
@@ -580,6 +585,8 @@ def main():
     ws5 = wb.create_sheet("Sources")
     header(ws5, ["Channel", "Handle", "Channel ID", "Channel URL", "Raw Videos in Dump", "Episode Videos Used"], [24, 24, 32, 52, 20, 20])
     for ch in data["channels"]:
+        if ch["name"] == "Amazon MX Player":
+            continue  # covered by the MX Player Links sheet
         ws5.append([ch["name"], ch["handle"], ch["channel_id"], ch["url"], ch["raw_videos"], ch["episode_videos"]])
     for row in ws5.iter_rows(min_row=2):
         for cell in row:
