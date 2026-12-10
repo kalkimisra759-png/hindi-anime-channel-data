@@ -216,3 +216,5 @@ async function init() {
     $("#grid").innerHTML = `<div class="empty">Could not load channel data (${err.message}). Run the GitHub Actions workflow first.</div>`;
   }
 }
+
+init();
