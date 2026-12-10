@@ -1,8 +1,17 @@
 {
- "generated_at": "2026-12-10T20:54:04Z",
+ "generated_at": "2026-12-10T20:58:09Z",
  "source": "Prime /detail/<id> extraction (GitHub Actions): Bing ck/a decoding, Prime search JSON, DuckDuckGo",
  "exampleIdBelongsTo": null,
  "entries": [
+  {
+   "title": "Demon Slayer: Kimetsu no Yaiba",
+   "type": "Anime",
+   "primeId": "0SJWRMEX7E9V2W3XFP5T8079Y8",
+   "primeUrl": "https://www.primevideo.com/detail/0SJWRMEX7E9V2W3XFP5T8079Y8",
+   "source": "override",
+   "matchedText": "(manual override)",
+   "score": 1.0
+  },
   {
    "title": "Jujutsu Kaisen",
    "type": "Anime",
@@ -131,15 +140,6 @@
   }
  ],
  "missing": [
-  {
-   "title": "Demon Slayer: Kimetsu no Yaiba",
-   "candidates": {
-    "bing": [],
-    "bing2": [],
-    "prime": [],
-    "ddg": []
-   }
-  },
   {
    "title": "Bleach",
    "candidates": {
@@ -310,6 +310,10 @@
      [
       "0LLETLX69T6YKAFYLRBEJKCBZW",
       "Goblin : The Lonely and great god - Prime Video"
+     ],
+     [
+      "0LLETLX69T6YKAFYLRBEJKCBZW",
+      "Read more"
      ]
     ],
     "prime": [],
