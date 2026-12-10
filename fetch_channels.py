@@ -33,21 +33,36 @@ YDL_OPTS = {
 }
 
 
-def fetch_tab(handle: str, tab: str) -> list[dict]:
-    url = f"https://www.youtube.com/{handle}/{tab}"
-    with yt_dlp.YoutubeDL(YDL_OPTS) as ydl:
-        info = ydl.extract_info(url, download=False)
+def to_entries(info, kind: str) -> list[dict]:
     entries = []
     for item in (info.get("entries") or []) if info else []:
         if not item:
             continue
+        vid = item.get("id") or ""
+        url = (f"https://www.youtube.com/playlist?list={vid}" if kind == "playlist"
+               else f"https://www.youtube.com/watch?v={vid}")
         entries.append({
-            "id": item.get("id"),
+            "id": vid,
             "title": item.get("title") or "",
-            "url": f"https://www.youtube.com/watch?v={item.get('id')}",
+            "url": url,
             "duration": item.get("duration"),
         })
     return entries
+
+
+def fetch_tab(handle: str, tab: str) -> list[dict]:
+    url = f"https://www.youtube.com/{handle}/{tab}"
+    with yt_dlp.YoutubeDL(YDL_OPTS) as ydl:
+        info = ydl.extract_info(url, download=False)
+    return to_entries(info, "video")
+
+
+def fetch_playlist(playlist_id: str) -> list[dict]:
+    url = f"https://www.youtube.com/playlist?list={playlist_id}"
+    opts = {**YDL_OPTS, "playlistend": 500}
+    with yt_dlp.YoutubeDL(opts) as ydl:
+        info = ydl.extract_info(url, download=False)
+    return to_entries(info, "video")
 
 
 def main():
@@ -72,6 +87,15 @@ def main():
             except Exception as exc:
                 record["errors"].append(f"{tab}: {exc}")
                 print(f"{name} {label} FAILED: {exc}")
+        for playlist in record["playlists"]:
+            try:
+                videos = fetch_playlist(playlist["id"])
+                playlist["video_count"] = len(videos)
+                playlist["video_titles"] = [v["title"] for v in videos[:30]]
+                print(f"  playlist {playlist['title'][:40]}: {len(videos)} videos")
+            except Exception as exc:
+                playlist["video_count"] = None
+                record["errors"].append(f"playlist {playlist['id']}: {exc}")
         result["channels"].append(record)
 
     out = Path("data/channels.json")
