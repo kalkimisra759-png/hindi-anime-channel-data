@@ -198,10 +198,14 @@ function bindEvents() {
 
 async function init() {
   bindEvents();
+  let data = null;
   try {
     const res = await fetch("data/channels.json", { cache: "no-store" });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const data = await res.json();
+    if (res.ok) data = await res.json();
+  } catch (e) { /* fall back to embedded data */ }
+  if (!data && window.__DATA__) data = window.__DATA__;
+  try {
+    if (!data) throw new Error("no data");
     ITEMS = buildItems(data);
     $("#channelSelect").innerHTML = `<option value="all">ALL CHANNELS</option>` +
       CHANNELS.map((c) => `<option value="${c.name}">${c.name}</option>`).join("");
@@ -212,5 +216,3 @@ async function init() {
     $("#grid").innerHTML = `<div class="empty">Could not load channel data (${err.message}). Run the GitHub Actions workflow first.</div>`;
   }
 }
-
-init();
