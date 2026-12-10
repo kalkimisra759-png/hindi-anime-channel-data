@@ -1,1039 +1,356 @@
 {
- "generated_at": "2026-12-10T20:43:19Z",
- "source": "Prime Video /detail/<id> extraction (GitHub Actions): prime-search, Bing, DuckDuckGo",
+ "generated_at": "2026-12-10T20:48:27Z",
+ "source": "Prime /detail/<id> extraction (GitHub Actions): Prime search JSON, Bing, DuckDuckGo",
  "exampleIdBelongsTo": null,
- "entries": [],
+ "entries": [
+  {
+   "title": "Assassination Classroom",
+   "type": "Anime",
+   "primeId": "0PUUU38KWGK5RJTKSUO29OE53Q",
+   "primeUrl": "https://www.primevideo.com/detail/0PUUU38KWGK5RJTKSUO29OE53Q",
+   "source": "prime-search",
+   "matchedText": " class=",
+   "score": 1.0
+  },
+  {
+   "title": "Classroom of the Elite",
+   "type": "Anime",
+   "primeId": "0PUUU38KWGK5RJTKSUO29OE53Q",
+   "primeUrl": "https://www.primevideo.com/detail/0PUUU38KWGK5RJTKSUO29OE53Q",
+   "source": "prime-search",
+   "matchedText": " class=",
+   "score": 1.0
+  },
+  {
+   "title": "JoJo's Bizarre Adventure",
+   "type": "Anime",
+   "primeId": "0KNW7EGFPTSTAD0R3T05LT9JVU",
+   "primeUrl": "https://www.primevideo.com/detail/0KNW7EGFPTSTAD0R3T05LT9JVU",
+   "source": "prime-search",
+   "matchedText": "Adventure",
+   "score": 1.0
+  },
+  {
+   "title": "Kuroko's Basketball",
+   "type": "Anime",
+   "primeId": "0HII4XXCALGLTUVDLTZUBIK5UE",
+   "primeUrl": "https://www.primevideo.com/detail/0HII4XXCALGLTUVDLTZUBIK5UE",
+   "source": "prime-search",
+   "matchedText": "ALL",
+   "score": 1.0
+  }
+ ],
  "missing": [
   {
    "title": "Demon Slayer: Kimetsu no Yaiba",
    "candidates": {
-    "prime": [
-     [
-      0.0,
-      "B0HTGZ7FSZ",
-      "Season 1"
-     ],
-     [
-      0.0,
-      "B0HRQVG5QL",
-      "Lil Kev - Season 2"
-     ],
-     [
-      0.0,
-      "B0HKV3935R",
-      "Movies"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "Jujutsu Kaisen",
    "candidates": {
-    "prime": [
-     [
-      0.0,
-      "B0HTGZ7FSZ",
-      "Season 1"
-     ],
-     [
-      0.0,
-      "B0HRQVG5QL",
-      "Lil Kev - Season 2"
-     ],
-     [
-      0.0,
-      "B0HKV3935R",
-      "Movies"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "Bleach",
    "candidates": {
-    "prime": [
-     [
-      0.0,
-      "B0HTGZ7FSZ",
-      "Season 1"
-     ],
-     [
-      0.0,
-      "B0HRQVG5QL",
-      "Lil Kev - Season 2"
-     ],
-     [
-      0.0,
-      "B0HKV3935R",
-      "Movies"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "Bleach: Thousand-Year Blood War",
    "candidates": {
-    "prime": [
-     [
-      0.0,
-      "B0HTGZ7FSZ",
-      "Season 1"
-     ],
-     [
-      0.0,
-      "B0HRQVG5QL",
-      "Lil Kev - Season 2"
-     ],
-     [
-      0.0,
-      "B0HKV3935R",
-      "Movies"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "My Hero Academia",
    "candidates": {
-    "prime": [
-     [
-      0.33,
-      "0TZ2KUG66Q3QX8Q8ZHY2O6UYMZ",
-      "My Little Pony"
-     ],
-     [
-      0.33,
-      "0OZTRGZACSW52GCDVVQJVXLQ34",
-      "Not Without My Daughter"
-     ],
-     [
-      0.33,
-      "0KRZSH5LX8WVNPZG34J43WFTNS",
-      "My Other Half"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "Hunter x Hunter (2011)",
    "candidates": {
-    "prime": [
-     [
-      0.0,
-      "B0HTGZ7FSZ",
-      "Season 1"
-     ],
-     [
-      0.0,
-      "B0HRQVG5QL",
-      "Lil Kev - Season 2"
-     ],
-     [
-      0.0,
-      "B0HKV3935R",
-      "Movies"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "That Time I Got Reincarnated as a Slime",
    "candidates": {
-    "prime": [
-     [
-      0.33,
-      "0S6PA3BJPHS0GUL69Z6TFNIFZT",
-      "Mother May I"
-     ],
-     [
-      0.2,
-      "0SK3CGMRO9Q7II2AHO32OHJEM3",
-      "Hot Tub Time Machine 2"
-     ],
-     [
-      0.2,
-      "0RQIMJGXQRO3TJ5YMC2X1Y0UJ9",
-      "Ali G: Who Iz I?"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "Re:ZERO -Starting Life in Another World-",
    "candidates": {
-    "prime": [
-     [
-      0.33,
-      "0PUS6IC8K8HO8QPFEBP8XN2KYN",
-      "Return to the Lost World"
-     ],
-     [
-      0.33,
-      "0KPC57ZN2X5FZ3AZPTD3IX7OPU",
-      "Christmas In The Wilds"
-     ],
-     [
-      0.25,
-      "0R8XWDN8YRC4KJLQESLJ4NQYYM",
-      "Love Trapped in the Web"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "Sword Art Online",
    "candidates": {
-    "prime": [
-     [
-      0.0,
-      "B0HTGZ7FSZ",
-      "Season 1"
-     ],
-     [
-      0.0,
-      "B0HRQVG5QL",
-      "Lil Kev - Season 2"
-     ],
-     [
-      0.0,
-      "B0HMNRZS94",
-      "Wildwood"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
-   }
-  },
-  {
-   "title": "Assassination Classroom",
-   "candidates": {
-    "prime": [
-     [
-      0.0,
-      "B0HTGZ7FSZ",
-      "Season 1"
-     ],
-     [
-      0.0,
-      "B0HRQVG5QL",
-      "Lil Kev - Season 2"
-     ],
-     [
-      0.0,
-      "B0HMNRZS94",
-      "Wildwood"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
-   }
-  },
-  {
-   "title": "Classroom of the Elite",
-   "candidates": {
-    "prime": [
-     [
-      0.0,
-      "B0HTGZ7FSZ",
-      "Season 1"
-     ],
-     [
-      0.0,
-      "B0HRQVG5QL",
-      "Lil Kev - Season 2"
-     ],
-     [
-      0.0,
-      "B0HMNRZS94",
-      "Wildwood"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "SPY x FAMILY",
    "candidates": {
-    "prime": [
-     [
-      0.0,
-      "B0HTGZ7FSZ",
-      "Season 1"
-     ],
-     [
-      0.0,
-      "B0HRQVG5QL",
-      "Lil Kev - Season 2"
-     ],
-     [
-      0.0,
-      "B0HMNRZS94",
-      "Wildwood"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "Dr. Stone",
    "candidates": {
-    "prime": [
-     [
-      0.0,
-      "B0HTGZ7FSZ",
-      "Season 1"
-     ],
-     [
-      0.0,
-      "B0HRQVG5QL",
-      "Lil Kev - Season 2"
-     ],
-     [
-      0.0,
-      "B0HKV3935R",
-      "Movies"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "Overlord",
    "candidates": {
-    "prime": [
-     [
-      0.0,
-      "B0HTGZ7FSZ",
-      "Season 1"
-     ],
-     [
-      0.0,
-      "B0HRQVG5QL",
-      "Lil Kev - Season 2"
-     ],
-     [
-      0.0,
-      "B0HKV3935R",
-      "Movies"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "One-Punch Man",
    "candidates": {
-    "prime": [
-     [
-      0.5,
-      "0TTX50M9TZP1PZD4N4OX99GR2X",
-      "A Working Man"
-     ],
-     [
-      0.5,
-      "0TENG3VF7POGT64908GQGZZU39",
-      "The Invisible Man"
-     ],
-     [
-      0.5,
-      "0RNA7FGRLKHSV1BNM01TY8Q33T",
-      "Red One"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "Dan Da Dan",
    "candidates": {
-    "prime": [
-     [
-      0.0,
-      "B0HTGZ7FSZ",
-      "Season 1"
-     ],
-     [
-      0.0,
-      "B0HRQVG5QL",
-      "Lil Kev - Season 2"
-     ],
-     [
-      0.0,
-      "B0HKV3935R",
-      "Movies"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "I'm Standing on a Million Lives",
    "candidates": {
-    "prime": [
-     [
-      0.33,
-      "0S6PA3BJPHS0GUL69Z6TFNIFZT",
-      "Mother May I"
-     ],
-     [
-      0.33,
-      "0QBCQN3WYEC96AG9CGAMPXHHGY",
-      "Aliens on the Moon"
-     ],
-     [
-      0.33,
-      "0PUUU38KWGK5RJTKSUO29OE53Q",
-      "Spotlight on Christmas"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "Campfire Cooking in Another World",
    "candidates": {
-    "prime": [
-     [
-      0.33,
-      "0PUS6IC8K8HO8QPFEBP8XN2KYN",
-      "Return to the Lost World"
-     ],
-     [
-      0.33,
-      "0KPC57ZN2X5FZ3AZPTD3IX7OPU",
-      "Christmas In The Wilds"
-     ],
-     [
-      0.25,
-      "0R8XWDN8YRC4KJLQESLJ4NQYYM",
-      "Love Trapped in the Web"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "Gintama",
    "candidates": {
-    "prime": [
-     [
-      0.0,
-      "B0HTGZ7FSZ",
-      "Season 1"
-     ],
-     [
-      0.0,
-      "B0HRQVG5QL",
-      "Lil Kev - Season 2"
-     ],
-     [
-      0.0,
-      "B0HKV3935R",
-      "Movies"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
-   }
-  },
-  {
-   "title": "JoJo's Bizarre Adventure",
-   "candidates": {
-    "prime": [
-     [
-      0.25,
-      "0T55LHHR58IXGTULM6CDHOYV7E",
-      "Donnie Darko DIRECTOR&#39;S CUT"
-     ],
-     [
-      0.25,
-      "0NDR5GGLIOFDOP1LCI1IXQC3UA",
-      "The Devil&#39;s Hour - Season 3"
-     ],
-     [
-      0.25,
-      "0MSZUQC9PI1F0IRPDTFK1Z65IR",
-      "Lee Cronin&#39;s The Mummy"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "Haikyu!!",
    "candidates": {
-    "prime": [
-     [
-      0.0,
-      "B0HTGZ7FSZ",
-      "Season 1"
-     ],
-     [
-      0.0,
-      "B0HRQVG5QL",
-      "Lil Kev - Season 2"
-     ],
-     [
-      0.0,
-      "B0HKV3935R",
-      "Movies"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "Blue Lock",
    "candidates": {
-    "prime": [
-     [
-      0.0,
-      "B0HTGZ7FSZ",
-      "Season 1"
-     ],
-     [
-      0.0,
-      "B0HRQVG5QL",
-      "Lil Kev - Season 2"
-     ],
-     [
-      0.0,
-      "B0HKV3935R",
-      "Movies"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "Food Wars!: Shokugeki no Soma",
    "candidates": {
-    "prime": [
-     [
-      0.0,
-      "B0HTGZ7FSZ",
-      "Season 1"
-     ],
-     [
-      0.0,
-      "B0HRQVG5QL",
-      "Lil Kev - Season 2"
-     ],
-     [
-      0.0,
-      "B0HKV3935R",
-      "Movies"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "Ragna Crimson",
    "candidates": {
-    "prime": [
-     [
-      0.0,
-      "B0HTGZ7FSZ",
-      "Season 1"
-     ],
-     [
-      0.0,
-      "B0HRQVG5QL",
-      "Lil Kev - Season 2"
-     ],
-     [
-      0.0,
-      "B0HMNRZS94",
-      "Wildwood"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "Sword of the Demon Hunter",
    "candidates": {
-    "prime": [
-     [
-      0.0,
-      "B0HTGZ7FSZ",
-      "Season 1"
-     ],
-     [
-      0.0,
-      "B0HRQVG5QL",
-      "Lil Kev - Season 2"
-     ],
-     [
-      0.0,
-      "B0HKV3935R",
-      "Movies"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "Welcome to Demon School! Iruma-kun",
    "candidates": {
-    "prime": [
-     [
-      0.0,
-      "B0HTGZ7FSZ",
-      "Season 1"
-     ],
-     [
-      0.0,
-      "B0HRQVG5QL",
-      "Lil Kev - Season 2"
-     ],
-     [
-      0.0,
-      "B0HKV3935R",
-      "Movies"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "Your Lie in April",
    "candidates": {
-    "prime": [
-     [
-      0.33,
-      "0KPC57ZN2X5FZ3AZPTD3IX7OPU",
-      "Christmas In The Wilds"
-     ],
-     [
-      0.25,
-      "0RSLN43H8PSNITGZXG1VRA7BJJ",
-      "Tyler Perry&#39;s Divorce in the Black"
-     ],
-     [
-      0.25,
-      "0R8XWDN8YRC4KJLQESLJ4NQYYM",
-      "Love Trapped in the Web"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "Chainsaw Man",
    "candidates": {
-    "prime": [
-     [
-      0.5,
-      "0TTX50M9TZP1PZD4N4OX99GR2X",
-      "A Working Man"
-     ],
-     [
-      0.5,
-      "0TENG3VF7POGT64908GQGZZU39",
-      "The Invisible Man"
-     ],
-     [
-      0.5,
-      "0MIN86QA8YWO47JNMTNH1NYTKE",
-      "Dog Man"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "Mob Psycho 100",
    "candidates": {
-    "prime": [
-     [
-      0.0,
-      "B0HTGZ7FSZ",
-      "Season 1"
-     ],
-     [
-      0.0,
-      "B0HRQVG5QL",
-      "Lil Kev - Season 2"
-     ],
-     [
-      0.0,
-      "B0HKV3935R",
-      "Movies"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "Kaguya-sama: Love Is War",
    "candidates": {
-    "prime": [
-     [
-      0.25,
-      "0R8XWDN8YRC4KJLQESLJ4NQYYM",
-      "Love Trapped in the Web"
-     ],
-     [
-      0.0,
-      "B0HTGZ7FSZ",
-      "Season 1"
-     ],
-     [
-      0.0,
-      "B0HRQVG5QL",
-      "Lil Kev - Season 2"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "Goblin Slayer",
    "candidates": {
-    "prime": [
-     [
-      0.0,
-      "B0HTGZ7FSZ",
-      "Season 1"
-     ],
-     [
-      0.0,
-      "B0HRQVG5QL",
-      "Lil Kev - Season 2"
-     ],
-     [
-      0.0,
-      "B0HMNRZS94",
-      "Wildwood"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "Rent-a-Girlfriend",
    "candidates": {
-    "prime": [
-     [
-      0.0,
-      "B0HTGZ7FSZ",
-      "Season 1"
-     ],
-     [
-      0.0,
-      "B0HRQVG5QL",
-      "Lil Kev - Season 2"
-     ],
-     [
-      0.0,
-      "B0HMNRZS94",
-      "Wildwood"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "Zom 100: Bucket List of the Dead",
    "candidates": {
-    "prime": [
-     [
-      0.33,
-      "0QKBN93CFJLZ6NVLL547TH8HMD",
-      "The Quick and the Dead (1987)"
-     ],
-     [
-      0.0,
-      "B0HTGZ7FSZ",
-      "Season 1"
-     ],
-     [
-      0.0,
-      "B0HRQVG5QL",
-      "Lil Kev - Season 2"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "Re:Monster",
    "candidates": {
-    "prime": [
-     [
-      0.0,
-      "B0HTGZ7FSZ",
-      "Season 1"
-     ],
-     [
-      0.0,
-      "B0HRQVG5QL",
-      "Lil Kev - Season 2"
-     ],
-     [
-      0.0,
-      "B0HKV3935R",
-      "Movies"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "My Unique Skill Makes Me OP Even at Level 1",
    "candidates": {
-    "prime": [
-     [
-      0.5,
-      "B0HTGZ7FSZ",
-      "Season 1"
-     ],
-     [
-      0.33,
-      "0U31BBIA71TA65ZK2NR5PAHH0V",
-      "Even After Everything"
-     ],
-     [
-      0.33,
-      "0TZ2KUG66Q3QX8Q8ZHY2O6UYMZ",
-      "My Little Pony"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "Oshi no Ko",
    "candidates": {
-    "prime": [
-     [
-      0.0,
-      "B0HTGZ7FSZ",
-      "Season 1"
-     ],
-     [
-      0.0,
-      "B0HRQVG5QL",
-      "Lil Kev - Season 2"
-     ],
-     [
-      0.0,
-      "B0HKV3935R",
-      "Movies"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "Heaven Official's Blessing",
    "candidates": {
-    "prime": [
-     [
-      0.25,
-      "0T55LHHR58IXGTULM6CDHOYV7E",
-      "Donnie Darko DIRECTOR&#39;S CUT"
-     ],
-     [
-      0.25,
-      "0NDR5GGLIOFDOP1LCI1IXQC3UA",
-      "The Devil&#39;s Hour - Season 3"
-     ],
-     [
-      0.25,
-      "0MSZUQC9PI1F0IRPDTFK1Z65IR",
-      "Lee Cronin&#39;s The Mummy"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "Cinderella Chef",
    "candidates": {
-    "prime": [
-     [
-      0.5,
-      "0KPCA7JOAMK8HDNO523T6IU43O",
-      "A Cinderella Christmas"
-     ],
-     [
-      0.0,
-      "B0HTGZ7FSZ",
-      "Season 1"
-     ],
-     [
-      0.0,
-      "B0HRQVG5QL",
-      "Lil Kev - Season 2"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "A Mortal's Journey",
    "candidates": {
-    "prime": [
-     [
-      0.33,
-      "0STZE8PTP4X3KY6LTBU93B8OE1",
-      "The Devil&#39;s Mouth"
-     ],
-     [
-      0.33,
-      "0RSLN43H8PSNITGZXG1VRA7BJJ",
-      "Tyler Perry&#39;s Divorce in the Black"
-     ],
-     [
-      0.33,
-      "0NDR5GGLIOFDOP1LCI1IXQC3UA",
-      "The Devil&#39;s Hour - Season 3"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "The First Order",
    "candidates": {
-    "prime": [
-     [
-      0.0,
-      "B0HTGZ7FSZ",
-      "Season 1"
-     ],
-     [
-      0.0,
-      "B0HRQVG5QL",
-      "Lil Kev - Season 2"
-     ],
-     [
-      0.0,
-      "B0HMNRZS94",
-      "Wildwood"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "First Dragon",
    "candidates": {
-    "prime": [
-     [
-      0.0,
-      "B0HTGZ7FSZ",
-      "Season 1"
-     ],
-     [
-      0.0,
-      "B0HRQVG5QL",
-      "Lil Kev - Season 2"
-     ],
-     [
-      0.0,
-      "B0HKV3935R",
-      "Movies"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
-   }
-  },
-  {
-   "title": "Kuroko's Basketball",
-   "candidates": {
-    "prime": [
-     [
-      0.33,
-      "0STZE8PTP4X3KY6LTBU93B8OE1",
-      "The Devil&#39;s Mouth"
-     ],
-     [
-      0.33,
-      "0RSLN43H8PSNITGZXG1VRA7BJJ",
-      "Tyler Perry&#39;s Divorce in the Black"
-     ],
-     [
-      0.33,
-      "0NDR5GGLIOFDOP1LCI1IXQC3UA",
-      "The Devil&#39;s Hour - Season 3"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   },
   {
    "title": "Legend of Exorcism",
    "candidates": {
-    "prime": [
-     [
-      0.5,
-      "0KIGMC6N9VCRTOSEGV2PS25N0K",
-      "The Legend Of Longwood"
-     ],
-     [
-      0.0,
-      "B0HTGZ7FSZ",
-      "Season 1"
-     ],
-     [
-      0.0,
-      "B0HRQVG5QL",
-      "Lil Kev - Season 2"
-     ]
-    ],
-    "bing": [],
-    "ddg": []
+    "primeExact": {},
+    "bing": {},
+    "ddg": {}
    }
   }
  ],
