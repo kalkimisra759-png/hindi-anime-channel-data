@@ -156,7 +156,8 @@ function renderGrid() {
       (show.extra_count ? `<span class="tag extra">OVA / EXTRA</span>` : "") +
       (show.channels.length > 1 ? `<span class="tag">${show.channels.length} CHANNELS</span>` : "");
     const seasonCount = seasons.length || (show.seasons && show.seasons.length ? 1 : 0);
-    const mxPill = show.mx ? `<a class="mx-pill" href="${esc(show.mx.url)}" target="_blank" rel="noopener" aria-label="Watch ${esc(show.name)} on Amazon MX Player">MX PLAYER ↗</a>` : "";
+    const mxEps = show.mx && show.mx.hindiEpisodes != null ? ` · ${show.mx.hindiEpisodes} EPS` : "";
+    const mxPill = show.mx ? `<a class="mx-pill" href="${esc(show.mx.url)}" target="_blank" rel="noopener" aria-label="Watch ${esc(show.name)} on Amazon MX Player">MX PLAYER${mxEps} ↗</a>` : "";
     return `
     <article class="card" tabindex="0" role="button" aria-haspopup="dialog"
              aria-label="Open episode list for ${esc(show.name)}"
@@ -173,9 +174,9 @@ function renderGrid() {
         <div class="card-tags">${seasonTags}${extraTags}${mxPill}</div>
         ${show.mxOnly ? `
         <div class="card-metrics">
-          <div class="metric"><span>Episodes</span><b>—<small> MX only</small></b></div>
+          <div class="metric"><span>Hindi eps free</span><b>${esc(String((show.mx && (show.mx.hindiEpisodes ?? show.mx.freeEpisodes)) ?? "—"))}<small> on MX</small></b></div>
           <div class="metric"><span>Platform</span><b style="font-size:1rem">MX Player</b></div>
-          <div class="metric"><span>Free arcs</span><b style="font-size:.82rem;line-height:1.3">${esc((show.mx && show.mx.freeSeasons) || "—")}</b></div>
+          <div class="metric"><span>Free arcs</span><b style="font-size:.82rem;line-height:1.3">${esc((show.mx && show.mx.freeSeasonsShort) || (show.mx && show.mx.freeSeasons) || "—")}</b></div>
         </div>` : `
         <div class="card-metrics">
           <div class="metric"><span>Episodes</span><b>${show.episode_unique_count}<small> unique</small></b></div>
@@ -215,7 +216,8 @@ function renderMx() {
       ${items.map((m) => `
       <article class="mx-row">
         <h4>${esc(m.title)}</h4>
-        <span class="mx-free">FREE · ${esc(m.freeSeasons)}</span>
+        <span class="mx-free">FREE · ${esc(m.freeSeasonsShort || m.freeSeasons)}</span>
+        <span class="mx-sub">${esc(mxEpsLine(m))}</span>
         <div class="mx-actions">
           <a class="mx-watch" href="${esc(m.url)}" target="_blank" rel="noopener">Watch on MX Player ↗</a>
           ${m.matchedKey ? `<button type="button" class="mx-yt" data-open-show="${esc(m.matchedKey)}">YouTube episodes ↓</button>` : ""}
@@ -267,6 +269,17 @@ function groupedEpisodes(show) {
     ${episodeItems(items, (e) => epNumber(e) ?? "–")}`).join("");
 }
 
+function mxEpsLine(mx) {
+  if (!mx) return "";
+  const parts = [];
+  if (mx.hindiEpisodes != null) parts.push(`${mx.hindiEpisodes} Hindi-dubbed episodes free`);
+  else if (mx.freeEpisodes != null) parts.push(`Episodes in free seasons: ${mx.freeEpisodes}`);
+  else parts.push("All available Hindi episodes free");
+  if (mx.totalStatus) parts.push(`Series status: ${mx.totalStatus}`);
+  if (mx.audioOptions) parts.push(`Audio: ${mx.audioOptions}`);
+  return parts.join(" · ");
+}
+
 function openDrawer(key, returnFocusEl) {
   const show = SHOWS.find((s) => s.key === key);
   if (!show) return;
@@ -289,13 +302,13 @@ function openDrawer(key, returnFocusEl) {
   $("#mMetrics").innerHTML = show.mxOnly ? `
     <div><span>Hindi dub</span><b>Yes ●</b></div>
     <div><span>Platform</span><b style="font-size:1.05rem">Amazon MX Player</b></div>
-    <div><span>Free seasons / arcs</span><b style="font-size:1.05rem">${esc((show.mx && show.mx.freeSeasons) || "—")}</b></div>` : `
+    <div><span>Hindi episodes free</span><b style="font-size:1.05rem">${esc(String((show.mx && (show.mx.hindiEpisodes ?? show.mx.freeEpisodes)) ?? "All available"))}</b></div>` : `
     <div><span>Hindi dub</span><b>Yes ●</b></div>
     <div><span>Unique episodes</span><b>${show.episode_unique_count}</b></div>
     <div><span>Episode videos</span><b>${show.episode_video_count}</b></div>`;
 
   $("#mSeasons").innerHTML = show.mxOnly
-    ? `<span class="season-chip is-complete">Free on Amazon MX Player<small>${esc((show.mx && show.mx.freeSeasons) || "")} · Hindi audio track available in player</small></span>`
+    ? `<span class="season-chip is-complete">Free on Amazon MX Player<small>${esc((show.mx && show.mx.freeSeasons) || "")} · Series: ${esc((show.mx && show.mx.totalStatus) || (show.mx && show.mx.audioOptions) || "Hindi audio in player")}</small></span>`
     : (show.seasons || []).map((s) => {
     const lab = s.season || "Sequential";
     const comp = s.complete_via_compilation;
@@ -305,6 +318,7 @@ function openDrawer(key, returnFocusEl) {
   $("#mEpisodes").innerHTML = show.mxOnly ? `
     <div class="mx-panel">
       <p>Stream free on Amazon MX Player · ${esc((show.mx && show.mx.freeSeasons) || "")}</p>
+      <p class="mx-panel-eps">${esc(mxEpsLine(show.mx))}</p>
       <a class="btn btn-mx" href="${esc(show.mx.url)}" target="_blank" rel="noopener">Watch on MX Player ↗</a>
       <small>Not part of the YouTube dump — no per-episode YouTube links for this title. If the MX Player opens in Japanese/Mandarin audio, tap the player settings (gear icon) → Audio → <strong>Hindi</strong>.</small>
     </div>` : groupedEpisodes(show);

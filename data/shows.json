@@ -105,6 +105,11 @@
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-a-mortals-journey-series-online-321323aa9931f3a84c978537175b2e5b",
     "freeSeasons": "Season 1",
+    "freeSeasonsShort": "Season 1",
+    "freeEpisodes": null,
+    "hindiEpisodes": null,
+    "totalStatus": null,
+    "audioOptions": "Hindi Dub + Mandarin (Eng Sub)",
     "type": "Donghua"
    },
    "mxOnly": true
@@ -833,6 +838,11 @@
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-assassination-classroom-series-online-24c01032195025fe0b090e1bfd37ab98",
     "freeSeasons": "Seasons 1–2",
+    "freeSeasonsShort": "Seasons 1–2",
+    "freeEpisodes": 47,
+    "hindiEpisodes": 47,
+    "totalStatus": "Complete (2 Seasons, 47 eps)",
+    "audioOptions": null,
     "type": "Anime"
    },
    "mxOnly": false
@@ -3032,7 +3042,12 @@
    "first_url": "https://www.mxplayer.in/show/watch-bleach-series-online-4905a4a74ffaf1e8cd575a376cc3c627",
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-bleach-series-online-4905a4a74ffaf1e8cd575a376cc3c627",
-    "freeSeasons": "Episodes 1–109",
+    "freeSeasons": "Episodes 1–109 (Released in two batches: Ep 1–51 & Ep 52–109)",
+    "freeSeasonsShort": "Episodes 1–109",
+    "freeEpisodes": 109,
+    "hindiEpisodes": 109,
+    "totalStatus": "366 eps total",
+    "audioOptions": null,
     "type": "Anime"
    },
    "mxOnly": true
@@ -3066,7 +3081,12 @@
    "first_url": "https://www.mxplayer.in/show/watch-bleach-thousandyear-blood-war-series-online-6fd6d7113128dd85ede1d6c0a9b9ced9",
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-bleach-thousandyear-blood-war-series-online-6fd6d7113128dd85ede1d6c0a9b9ced9",
-    "freeSeasons": "Cour 1+",
+    "freeSeasons": "Cour 1+ (Jio-Dub)",
+    "freeSeasonsShort": "Cour 1+",
+    "freeEpisodes": "13+",
+    "hindiEpisodes": null,
+    "totalStatus": "4 Parts",
+    "audioOptions": null,
     "type": "Anime"
    },
    "mxOnly": true
@@ -3532,6 +3552,11 @@
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-blue-lock-series-online-c541b5f2c29114f0874520dce27d9c90",
     "freeSeasons": "Season 1",
+    "freeSeasonsShort": "Season 1",
+    "freeEpisodes": 24,
+    "hindiEpisodes": 24,
+    "totalStatus": "2 Seasons",
+    "audioOptions": null,
     "type": "Anime"
    },
    "mxOnly": false
@@ -4187,6 +4212,11 @@
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-campfire-cooking-in-another-world-with-my-absurd-skill/seasons/season-1-11cbc4683273ffb421088bf6cd489d6e",
     "freeSeasons": "Seasons 1–2",
+    "freeSeasonsShort": "Seasons 1–2",
+    "freeEpisodes": 24,
+    "hindiEpisodes": 24,
+    "totalStatus": "2 Seasons",
+    "audioOptions": null,
     "type": "Anime"
    },
    "mxOnly": false
@@ -4407,6 +4437,11 @@
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-chainsaw-man-series-online-eba58cd2ac23a9744072fb877555b31d",
     "freeSeasons": "Season 1",
+    "freeSeasonsShort": "Season 1",
+    "freeEpisodes": 12,
+    "hindiEpisodes": 12,
+    "totalStatus": "1 Season (12 eps)",
+    "audioOptions": null,
     "type": "Anime"
    },
    "mxOnly": true
@@ -4441,6 +4476,11 @@
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-cinderella-chef-series-online-6cb5eb24aa416dbcbca94104d01498f8",
     "freeSeasons": "Seasons 1–3",
+    "freeSeasonsShort": "Seasons 1–3",
+    "freeEpisodes": null,
+    "hindiEpisodes": null,
+    "totalStatus": null,
+    "audioOptions": "Hindi Dub + Mandarin (Eng Sub)",
     "type": "Donghua"
    },
    "mxOnly": true
@@ -5038,6 +5078,11 @@
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-classroom-of-the-elite/season-1/classroom-of-the-elite-ep-1-online-a4aca4501e7fc0ea22b4eb7fd3d2ef4a",
     "freeSeasons": "Seasons 1–3",
+    "freeSeasonsShort": "Seasons 1–3",
+    "freeEpisodes": 38,
+    "hindiEpisodes": 38,
+    "totalStatus": "3 Seasons (38 eps)",
+    "audioOptions": null,
     "type": "Anime"
    },
    "mxOnly": false
@@ -5338,6 +5383,11 @@
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-dan-da-dan/season-1/thats-how-love-starts-ya-know-online-f7040374f786542e8e8589a5318da677",
     "freeSeasons": "Seasons 1–2",
+    "freeSeasonsShort": "Seasons 1–2",
+    "freeEpisodes": 24,
+    "hindiEpisodes": 24,
+    "totalStatus": "2 Seasons (24 eps)",
+    "audioOptions": null,
     "type": "Anime"
    },
    "mxOnly": false
@@ -5414,7 +5464,12 @@
    "first_url": "https://www.mxplayer.in/show/watch-demon-slayer-series-online-8f245ff90a4f7d0e11c2dd48b3de733d",
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-demon-slayer-series-online-8f245ff90a4f7d0e11c2dd48b3de733d",
-    "freeSeasons": "Seasons 1–4",
+    "freeSeasons": "Seasons 1–4 (Unwavering Resolve, Mugen Train, Entertainment District, Swordsmith Village, Hashira Training)",
+    "freeSeasonsShort": "Seasons 1–4",
+    "freeEpisodes": 63,
+    "hindiEpisodes": 63,
+    "totalStatus": "4 Seasons (63 eps)",
+    "audioOptions": null,
     "type": "Anime"
    },
    "mxOnly": true
@@ -5448,7 +5503,12 @@
    "first_url": "https://www.mxplayer.in/show/watch-dr-stone-series-online-6c0c4877501892a89d1cc51f37d35c25",
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-dr-stone-series-online-6c0c4877501892a89d1cc51f37d35c25",
-    "freeSeasons": "Seasons 1–2",
+    "freeSeasons": "Seasons 1–2 (S1 + Stone Wars)",
+    "freeSeasonsShort": "Seasons 1–2",
+    "freeEpisodes": 35,
+    "hindiEpisodes": 35,
+    "totalStatus": "4 Seasons",
+    "audioOptions": null,
     "type": "Anime"
    },
    "mxOnly": true
@@ -9021,6 +9081,11 @@
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-first-dragon-series-online-dc02be2d67ec50f6225ad0b37c24b6cf",
     "freeSeasons": "Season 1",
+    "freeSeasonsShort": "Season 1",
+    "freeEpisodes": null,
+    "hindiEpisodes": null,
+    "totalStatus": null,
+    "audioOptions": "Hindi Dub + Mandarin (Eng Sub)",
     "type": "Donghua"
    },
    "mxOnly": true
@@ -9055,6 +9120,11 @@
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-food-wars-shokugeki-no-soma-series-online-8e939136429abba2d37b2895ba101397",
     "freeSeasons": "Season 1",
+    "freeSeasonsShort": "Season 1",
+    "freeEpisodes": 24,
+    "hindiEpisodes": 24,
+    "totalStatus": "5 Seasons",
+    "audioOptions": null,
     "type": "Anime"
    },
    "mxOnly": true
@@ -9089,6 +9159,11 @@
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-gintama-series-online-ef58803dbcbf79c90fb59ebf2a8653d8",
     "freeSeasons": "Season 1",
+    "freeSeasonsShort": "Season 1",
+    "freeEpisodes": 49,
+    "hindiEpisodes": 49,
+    "totalStatus": "367 eps total",
+    "audioOptions": null,
     "type": "Anime"
    },
    "mxOnly": true
@@ -9123,6 +9198,11 @@
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-goblin-slayer-series-online-7753cf0b1b369a4e09dfa40022b20bf2",
     "freeSeasons": "Season 1",
+    "freeSeasonsShort": "Season 1",
+    "freeEpisodes": 12,
+    "hindiEpisodes": 12,
+    "totalStatus": "2 Seasons",
+    "audioOptions": null,
     "type": "Anime"
    },
    "mxOnly": true
@@ -9157,6 +9237,11 @@
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-haikyu-series-online-ab1b3301b2cc06f2c5a7b4c6efc0bf06",
     "freeSeasons": "Season 1",
+    "freeSeasonsShort": "Season 1",
+    "freeEpisodes": 25,
+    "hindiEpisodes": 25,
+    "totalStatus": "4 Seasons (85 eps)",
+    "audioOptions": null,
     "type": "Anime"
    },
    "mxOnly": true
@@ -9191,6 +9276,11 @@
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-heaven-officials-blessing/seasons/season-1-6dfb6d4bdd0200de448e815156cd2fc7",
     "freeSeasons": "Season 1",
+    "freeSeasonsShort": "Season 1",
+    "freeEpisodes": null,
+    "hindiEpisodes": null,
+    "totalStatus": null,
+    "audioOptions": "Hindi Dub + Mandarin (Eng Sub)",
     "type": "Donghua"
    },
    "mxOnly": true
@@ -11917,6 +12007,11 @@
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-hunter-x-hunter-series-online-686472fb4dfad577bea35ddb10949d1a",
     "freeSeasons": "Episodes 1–100",
+    "freeSeasonsShort": "Episodes 1–100",
+    "freeEpisodes": 100,
+    "hindiEpisodes": 100,
+    "totalStatus": "148 eps total",
+    "audioOptions": null,
     "type": "Anime"
    },
    "mxOnly": false
@@ -12457,6 +12552,11 @@
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-im-standing-on-a-million-lives-series-online-1fce4484cabcffb14c0fbff8082bc259",
     "freeSeasons": "Seasons 1–2",
+    "freeSeasonsShort": "Seasons 1–2",
+    "freeEpisodes": 24,
+    "hindiEpisodes": 24,
+    "totalStatus": "2 Seasons (24 eps)",
+    "audioOptions": null,
     "type": "Anime"
    },
    "mxOnly": true
@@ -14210,7 +14310,12 @@
    "first_url": "https://www.youtube.com/watch?v=QLFA1MkDkww",
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-jojos-bizarre-adventure/seasons/season-1-05b50cf14cf7f6c15e90cea81e615db7",
-    "freeSeasons": "Season 1",
+    "freeSeasons": "Season 1 (Phantom Blood & Battle Tendency)",
+    "freeSeasonsShort": "Season 1",
+    "freeEpisodes": 26,
+    "hindiEpisodes": 26,
+    "totalStatus": "6 Parts",
+    "audioOptions": null,
     "type": "Anime"
    },
    "mxOnly": false
@@ -14763,7 +14868,12 @@
    "first_url": "https://www.youtube.com/watch?v=1Id_f3GDlus",
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-jujutsu-kaisen-series-online-c871a0719e229551978c6c6603aaeb11",
-    "freeSeasons": "Seasons 1–3",
+    "freeSeasons": "Seasons 1–3 (S3 uses Sony YAY! dub)",
+    "freeSeasonsShort": "Seasons 1–3",
+    "freeEpisodes": "47 (S1–S2) + S3",
+    "hindiEpisodes": null,
+    "totalStatus": "3 Seasons",
+    "audioOptions": null,
     "type": "Anime"
    },
    "mxOnly": false
@@ -14973,6 +15083,11 @@
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-kaguyasama-love-is-war/season-1/kaguyasama-love-is-war-ep-1-online-ba634d6cea97104ade9db8e3223bfdf9",
     "freeSeasons": "Season 1",
+    "freeSeasonsShort": "Season 1",
+    "freeEpisodes": 12,
+    "hindiEpisodes": 12,
+    "totalStatus": "3 Seasons (37 eps)",
+    "audioOptions": null,
     "type": "Anime"
    },
    "mxOnly": true
@@ -15503,6 +15618,11 @@
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-mob-psycho-100-series-online-f4882bd59f9569a33171a160bc4bc75f",
     "freeSeasons": "Season 1",
+    "freeSeasonsShort": "Season 1",
+    "freeEpisodes": 12,
+    "hindiEpisodes": 12,
+    "totalStatus": "3 Seasons (37 eps)",
+    "audioOptions": null,
     "type": "Anime"
    },
    "mxOnly": false
@@ -17329,6 +17449,11 @@
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-my-hero-academia-series-online-e7c68fb3951e61986af073a719c2ee4f",
     "freeSeasons": "Seasons 1–4",
+    "freeSeasonsShort": "Seasons 1–4",
+    "freeEpisodes": 88,
+    "hindiEpisodes": 88,
+    "totalStatus": "8 Seasons",
+    "audioOptions": null,
     "type": "Anime"
    },
    "mxOnly": false
@@ -17475,6 +17600,11 @@
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-my-unique-skill-makes-me-op-even-at-level-1-series-online-504163a38f19140e15ab2fa55723a78d",
     "freeSeasons": "Season 1",
+    "freeSeasonsShort": "Season 1",
+    "freeEpisodes": 12,
+    "hindiEpisodes": 12,
+    "totalStatus": "1 Season (12 eps)",
+    "audioOptions": null,
     "type": "Anime"
    },
    "mxOnly": false
@@ -17929,6 +18059,11 @@
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-one-punch-man/season-2/return-of-the-hero-online-09a3b1d53aeba90e176ebf5f0bbfca5c",
     "freeSeasons": "Seasons 1–2",
+    "freeSeasonsShort": "Seasons 1–2",
+    "freeEpisodes": 24,
+    "hindiEpisodes": 24,
+    "totalStatus": "2+ Seasons",
+    "audioOptions": null,
     "type": "Anime"
    },
    "mxOnly": false
@@ -17963,6 +18098,11 @@
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-oshi-no-ko-series-online-f52ff527a81312af24ebd472a9e251da",
     "freeSeasons": "Season 1",
+    "freeSeasonsShort": "Season 1",
+    "freeEpisodes": 11,
+    "hindiEpisodes": 11,
+    "totalStatus": "2+ Seasons",
+    "audioOptions": null,
     "type": "Anime"
    },
    "mxOnly": true
@@ -18604,6 +18744,11 @@
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-overlord/seasons/season-1-9cc3d8525b12cd65fe4c8bae8dcb0506",
     "freeSeasons": "Seasons 1–2",
+    "freeSeasonsShort": "Seasons 1–2",
+    "freeEpisodes": 26,
+    "hindiEpisodes": 26,
+    "totalStatus": "4 Seasons",
+    "audioOptions": null,
     "type": "Anime"
    },
    "mxOnly": false
@@ -18904,6 +19049,11 @@
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-ragna-crimson-series-online-a89b083372aa6a4c2302cac83c7c90e8",
     "freeSeasons": "Season 1",
+    "freeSeasonsShort": "Season 1",
+    "freeEpisodes": 24,
+    "hindiEpisodes": 24,
+    "totalStatus": "Complete (24 eps)",
+    "audioOptions": null,
     "type": "Anime"
    },
    "mxOnly": false
@@ -18938,6 +19088,11 @@
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-re-monster/seasons/season-1-fc41c1ba606fac932d9a4cef956a8bfa",
     "freeSeasons": "Season 1",
+    "freeSeasonsShort": "Season 1",
+    "freeEpisodes": 12,
+    "hindiEpisodes": 12,
+    "totalStatus": "1 Season (12 eps)",
+    "audioOptions": null,
     "type": "Anime"
    },
    "mxOnly": true
@@ -19862,6 +20017,11 @@
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-rezero-starting-life-in-another-world-series-online-1421e25cae193ff678e0337ecf974b71",
     "freeSeasons": "Seasons 1–3",
+    "freeSeasonsShort": "Seasons 1–3",
+    "freeEpisodes": 66,
+    "hindiEpisodes": 66,
+    "totalStatus": "4 Seasons",
+    "audioOptions": null,
     "type": "Anime"
    },
    "mxOnly": false
@@ -20060,6 +20220,11 @@
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-rentagirlfriend-series-online-10efc2ce3e6bd68748be48a3b3d39904",
     "freeSeasons": "Season 1",
+    "freeSeasonsShort": "Season 1",
+    "freeEpisodes": 12,
+    "hindiEpisodes": 12,
+    "totalStatus": "3+ Seasons",
+    "audioOptions": null,
     "type": "Anime"
    },
    "mxOnly": true
@@ -21248,6 +21413,11 @@
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-spy-family/season-1/spy-family-ep-1-online-f4c7456c6ea47d89fe6e7018c1170748",
     "freeSeasons": "Seasons 1–2",
+    "freeSeasonsShort": "Seasons 1–2",
+    "freeEpisodes": 37,
+    "hindiEpisodes": 37,
+    "totalStatus": "2+ Seasons",
+    "audioOptions": null,
     "type": "Anime"
    },
    "mxOnly": false
@@ -21281,7 +21451,12 @@
    "first_url": "https://www.mxplayer.in/show/watch-sword-art-online-series-online-d41785a923e556c3d8150ffdeb96093d",
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-sword-art-online-series-online-d41785a923e556c3d8150ffdeb96093d",
-    "freeSeasons": "Seasons 1–2",
+    "freeSeasons": "Seasons 1–2 (SAO & SAO II)",
+    "freeSeasonsShort": "Seasons 1–2",
+    "freeEpisodes": 49,
+    "hindiEpisodes": 49,
+    "totalStatus": "3+ Seasons",
+    "audioOptions": null,
     "type": "Anime"
    },
    "mxOnly": true
@@ -21316,6 +21491,11 @@
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-sword-of-the-demon-hunter-series-online-9f3c7a16d645d39bb75741fc8137f51f",
     "freeSeasons": "Season 1",
+    "freeSeasonsShort": "Season 1",
+    "freeEpisodes": 24,
+    "hindiEpisodes": 24,
+    "totalStatus": "1 Season",
+    "audioOptions": null,
     "type": "Anime"
    },
    "mxOnly": true
@@ -22649,6 +22829,11 @@
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-that-time-i-got-reincarnated-as-a-slime-series-online-1f77222f5c62b8e954fbbfad9e80b155",
     "freeSeasons": "Seasons 1–3",
+    "freeSeasonsShort": "Seasons 1–3",
+    "freeEpisodes": 72,
+    "hindiEpisodes": 72,
+    "totalStatus": "4 Seasons",
+    "audioOptions": null,
     "type": "Anime"
    },
    "mxOnly": false
@@ -22683,6 +22868,11 @@
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-the-first-order-series-online-49fb822fdb5acb8a459c51e8596889d2",
     "freeSeasons": "Season 1",
+    "freeSeasonsShort": "Season 1",
+    "freeEpisodes": null,
+    "hindiEpisodes": null,
+    "totalStatus": null,
+    "audioOptions": "Hindi Dub + Mandarin (Eng Sub)",
     "type": "Donghua"
    },
    "mxOnly": true
@@ -24835,6 +25025,11 @@
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-welcome-to-demon-school-iruma-kun/season-1/welcome-to-demon-school-iruma-kun-ep-1-online-283231204ea01b1d6e848a07cc239e6d",
     "freeSeasons": "Season 1",
+    "freeSeasonsShort": "Season 1",
+    "freeEpisodes": 23,
+    "hindiEpisodes": 23,
+    "totalStatus": "3 Seasons",
+    "audioOptions": null,
     "type": "Anime"
    },
    "mxOnly": false
@@ -25032,7 +25227,12 @@
    "first_url": "https://www.mxplayer.in/show/watch-your-lie-in-april-series-online-76e3bde8e584e842dafcad7d75035e47",
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-your-lie-in-april-series-online-76e3bde8e584e842dafcad7d75035e47",
-    "freeSeasons": "Complete Series",
+    "freeSeasons": "Complete Series (Season 1)",
+    "freeSeasonsShort": "Complete Series",
+    "freeEpisodes": 22,
+    "hindiEpisodes": 22,
+    "totalStatus": "Complete (22 eps)",
+    "audioOptions": null,
     "type": "Anime"
    },
    "mxOnly": true
@@ -25485,7 +25685,12 @@
    "first_url": "https://www.youtube.com/watch?v=ISfN8977sAk",
    "mx": {
     "url": "https://www.mxplayer.in/show/watch-zom-100-bucket-list-of-the-dead-series-online-abaed00c204a09dd59d30f0f687737d7",
-    "freeSeasons": "Season 1",
+    "freeSeasons": "Season 1 (Muse Dub)",
+    "freeSeasonsShort": "Season 1",
+    "freeEpisodes": 12,
+    "hindiEpisodes": 12,
+    "totalStatus": "1 Season (12 eps)",
+    "audioOptions": null,
     "type": "Anime"
    },
    "mxOnly": false
@@ -25692,7 +25897,12 @@
  "mxPlayer": [
   {
    "url": "https://www.mxplayer.in/show/watch-demon-slayer-series-online-8f245ff90a4f7d0e11c2dd48b3de733d",
-   "freeSeasons": "Seasons 1–4",
+   "freeSeasons": "Seasons 1–4 (Unwavering Resolve, Mugen Train, Entertainment District, Swordsmith Village, Hashira Training)",
+   "freeSeasonsShort": "Seasons 1–4",
+   "freeEpisodes": 63,
+   "hindiEpisodes": 63,
+   "totalStatus": "4 Seasons (63 eps)",
+   "audioOptions": null,
    "type": "Anime",
    "title": "Demon Slayer: Kimetsu no Yaiba",
    "matchedKey": null,
@@ -25700,7 +25910,12 @@
   },
   {
    "url": "https://www.mxplayer.in/show/watch-jujutsu-kaisen-series-online-c871a0719e229551978c6c6603aaeb11",
-   "freeSeasons": "Seasons 1–3",
+   "freeSeasons": "Seasons 1–3 (S3 uses Sony YAY! dub)",
+   "freeSeasonsShort": "Seasons 1–3",
+   "freeEpisodes": "47 (S1–S2) + S3",
+   "hindiEpisodes": null,
+   "totalStatus": "3 Seasons",
+   "audioOptions": null,
    "type": "Anime",
    "title": "Jujutsu Kaisen",
    "matchedKey": "jujutsu kaisen",
@@ -25708,7 +25923,12 @@
   },
   {
    "url": "https://www.mxplayer.in/show/watch-bleach-series-online-4905a4a74ffaf1e8cd575a376cc3c627",
-   "freeSeasons": "Episodes 1–109",
+   "freeSeasons": "Episodes 1–109 (Released in two batches: Ep 1–51 & Ep 52–109)",
+   "freeSeasonsShort": "Episodes 1–109",
+   "freeEpisodes": 109,
+   "hindiEpisodes": 109,
+   "totalStatus": "366 eps total",
+   "audioOptions": null,
    "type": "Anime",
    "title": "Bleach",
    "matchedKey": null,
@@ -25716,7 +25936,12 @@
   },
   {
    "url": "https://www.mxplayer.in/show/watch-bleach-thousandyear-blood-war-series-online-6fd6d7113128dd85ede1d6c0a9b9ced9",
-   "freeSeasons": "Cour 1+",
+   "freeSeasons": "Cour 1+ (Jio-Dub)",
+   "freeSeasonsShort": "Cour 1+",
+   "freeEpisodes": "13+",
+   "hindiEpisodes": null,
+   "totalStatus": "4 Parts",
+   "audioOptions": null,
    "type": "Anime",
    "title": "Bleach: Thousand-Year Blood War",
    "matchedKey": null,
@@ -25725,6 +25950,11 @@
   {
    "url": "https://www.mxplayer.in/show/watch-my-hero-academia-series-online-e7c68fb3951e61986af073a719c2ee4f",
    "freeSeasons": "Seasons 1–4",
+   "freeSeasonsShort": "Seasons 1–4",
+   "freeEpisodes": 88,
+   "hindiEpisodes": 88,
+   "totalStatus": "8 Seasons",
+   "audioOptions": null,
    "type": "Anime",
    "title": "My Hero Academia",
    "matchedKey": "my hero academia",
@@ -25733,6 +25963,11 @@
   {
    "url": "https://www.mxplayer.in/show/watch-hunter-x-hunter-series-online-686472fb4dfad577bea35ddb10949d1a",
    "freeSeasons": "Episodes 1–100",
+   "freeSeasonsShort": "Episodes 1–100",
+   "freeEpisodes": 100,
+   "hindiEpisodes": 100,
+   "totalStatus": "148 eps total",
+   "audioOptions": null,
    "type": "Anime",
    "title": "Hunter x Hunter (2011)",
    "matchedKey": "hunterxhunter",
@@ -25741,6 +25976,11 @@
   {
    "url": "https://www.mxplayer.in/show/watch-that-time-i-got-reincarnated-as-a-slime-series-online-1f77222f5c62b8e954fbbfad9e80b155",
    "freeSeasons": "Seasons 1–3",
+   "freeSeasonsShort": "Seasons 1–3",
+   "freeEpisodes": 72,
+   "hindiEpisodes": 72,
+   "totalStatus": "4 Seasons",
+   "audioOptions": null,
    "type": "Anime",
    "title": "That Time I Got Reincarnated as a Slime",
    "matchedKey": "that time i got reincarnated as a slime",
@@ -25749,6 +25989,11 @@
   {
    "url": "https://www.mxplayer.in/show/watch-rezero-starting-life-in-another-world-series-online-1421e25cae193ff678e0337ecf974b71",
    "freeSeasons": "Seasons 1–3",
+   "freeSeasonsShort": "Seasons 1–3",
+   "freeEpisodes": 66,
+   "hindiEpisodes": 66,
+   "totalStatus": "4 Seasons",
+   "audioOptions": null,
    "type": "Anime",
    "title": "Re:ZERO -Starting Life in Another World-",
    "matchedKey": "re:zero -starting life in another world",
@@ -25756,7 +26001,12 @@
   },
   {
    "url": "https://www.mxplayer.in/show/watch-sword-art-online-series-online-d41785a923e556c3d8150ffdeb96093d",
-   "freeSeasons": "Seasons 1–2",
+   "freeSeasons": "Seasons 1–2 (SAO & SAO II)",
+   "freeSeasonsShort": "Seasons 1–2",
+   "freeEpisodes": 49,
+   "hindiEpisodes": 49,
+   "totalStatus": "3+ Seasons",
+   "audioOptions": null,
    "type": "Anime",
    "title": "Sword Art Online",
    "matchedKey": null,
@@ -25765,6 +26015,11 @@
   {
    "url": "https://www.mxplayer.in/show/watch-assassination-classroom-series-online-24c01032195025fe0b090e1bfd37ab98",
    "freeSeasons": "Seasons 1–2",
+   "freeSeasonsShort": "Seasons 1–2",
+   "freeEpisodes": 47,
+   "hindiEpisodes": 47,
+   "totalStatus": "Complete (2 Seasons, 47 eps)",
+   "audioOptions": null,
    "type": "Anime",
    "title": "Assassination Classroom",
    "matchedKey": "assassination classroom",
@@ -25773,6 +26028,11 @@
   {
    "url": "https://www.mxplayer.in/show/watch-classroom-of-the-elite/season-1/classroom-of-the-elite-ep-1-online-a4aca4501e7fc0ea22b4eb7fd3d2ef4a",
    "freeSeasons": "Seasons 1–3",
+   "freeSeasonsShort": "Seasons 1–3",
+   "freeEpisodes": 38,
+   "hindiEpisodes": 38,
+   "totalStatus": "3 Seasons (38 eps)",
+   "audioOptions": null,
    "type": "Anime",
    "title": "Classroom of the Elite",
    "matchedKey": "classroom of the elite",
@@ -25781,6 +26041,11 @@
   {
    "url": "https://www.mxplayer.in/show/watch-spy-family/season-1/spy-family-ep-1-online-f4c7456c6ea47d89fe6e7018c1170748",
    "freeSeasons": "Seasons 1–2",
+   "freeSeasonsShort": "Seasons 1–2",
+   "freeEpisodes": 37,
+   "hindiEpisodes": 37,
+   "totalStatus": "2+ Seasons",
+   "audioOptions": null,
    "type": "Anime",
    "title": "SPY x FAMILY",
    "matchedKey": "spyxfamily",
@@ -25788,7 +26053,12 @@
   },
   {
    "url": "https://www.mxplayer.in/show/watch-dr-stone-series-online-6c0c4877501892a89d1cc51f37d35c25",
-   "freeSeasons": "Seasons 1–2",
+   "freeSeasons": "Seasons 1–2 (S1 + Stone Wars)",
+   "freeSeasonsShort": "Seasons 1–2",
+   "freeEpisodes": 35,
+   "hindiEpisodes": 35,
+   "totalStatus": "4 Seasons",
+   "audioOptions": null,
    "type": "Anime",
    "title": "Dr. Stone",
    "matchedKey": null,
@@ -25797,6 +26067,11 @@
   {
    "url": "https://www.mxplayer.in/show/watch-overlord/seasons/season-1-9cc3d8525b12cd65fe4c8bae8dcb0506",
    "freeSeasons": "Seasons 1–2",
+   "freeSeasonsShort": "Seasons 1–2",
+   "freeEpisodes": 26,
+   "hindiEpisodes": 26,
+   "totalStatus": "4 Seasons",
+   "audioOptions": null,
    "type": "Anime",
    "title": "Overlord",
    "matchedKey": "overlord",
@@ -25805,6 +26080,11 @@
   {
    "url": "https://www.mxplayer.in/show/watch-one-punch-man/season-2/return-of-the-hero-online-09a3b1d53aeba90e176ebf5f0bbfca5c",
    "freeSeasons": "Seasons 1–2",
+   "freeSeasonsShort": "Seasons 1–2",
+   "freeEpisodes": 24,
+   "hindiEpisodes": 24,
+   "totalStatus": "2+ Seasons",
+   "audioOptions": null,
    "type": "Anime",
    "title": "One-Punch Man",
    "matchedKey": "one-punch man",
@@ -25813,6 +26093,11 @@
   {
    "url": "https://www.mxplayer.in/show/watch-dan-da-dan/season-1/thats-how-love-starts-ya-know-online-f7040374f786542e8e8589a5318da677",
    "freeSeasons": "Seasons 1–2",
+   "freeSeasonsShort": "Seasons 1–2",
+   "freeEpisodes": 24,
+   "hindiEpisodes": 24,
+   "totalStatus": "2 Seasons (24 eps)",
+   "audioOptions": null,
    "type": "Anime",
    "title": "Dan Da Dan",
    "matchedKey": "dan da dan",
@@ -25821,6 +26106,11 @@
   {
    "url": "https://www.mxplayer.in/show/watch-im-standing-on-a-million-lives-series-online-1fce4484cabcffb14c0fbff8082bc259",
    "freeSeasons": "Seasons 1–2",
+   "freeSeasonsShort": "Seasons 1–2",
+   "freeEpisodes": 24,
+   "hindiEpisodes": 24,
+   "totalStatus": "2 Seasons (24 eps)",
+   "audioOptions": null,
    "type": "Anime",
    "title": "I'm Standing on a Million Lives",
    "matchedKey": null,
@@ -25829,6 +26119,11 @@
   {
    "url": "https://www.mxplayer.in/show/watch-campfire-cooking-in-another-world-with-my-absurd-skill/seasons/season-1-11cbc4683273ffb421088bf6cd489d6e",
    "freeSeasons": "Seasons 1–2",
+   "freeSeasonsShort": "Seasons 1–2",
+   "freeEpisodes": 24,
+   "hindiEpisodes": 24,
+   "totalStatus": "2 Seasons",
+   "audioOptions": null,
    "type": "Anime",
    "title": "Campfire Cooking in Another World",
    "matchedKey": "campfire cooking in another world with my absurd skill",
@@ -25837,6 +26132,11 @@
   {
    "url": "https://www.mxplayer.in/show/watch-gintama-series-online-ef58803dbcbf79c90fb59ebf2a8653d8",
    "freeSeasons": "Season 1",
+   "freeSeasonsShort": "Season 1",
+   "freeEpisodes": 49,
+   "hindiEpisodes": 49,
+   "totalStatus": "367 eps total",
+   "audioOptions": null,
    "type": "Anime",
    "title": "Gintama",
    "matchedKey": null,
@@ -25844,7 +26144,12 @@
   },
   {
    "url": "https://www.mxplayer.in/show/watch-jojos-bizarre-adventure/seasons/season-1-05b50cf14cf7f6c15e90cea81e615db7",
-   "freeSeasons": "Season 1",
+   "freeSeasons": "Season 1 (Phantom Blood & Battle Tendency)",
+   "freeSeasonsShort": "Season 1",
+   "freeEpisodes": 26,
+   "hindiEpisodes": 26,
+   "totalStatus": "6 Parts",
+   "audioOptions": null,
    "type": "Anime",
    "title": "JoJo's Bizarre Adventure",
    "matchedKey": "jojo's bizarre adventure",
@@ -25853,6 +26158,11 @@
   {
    "url": "https://www.mxplayer.in/show/watch-haikyu-series-online-ab1b3301b2cc06f2c5a7b4c6efc0bf06",
    "freeSeasons": "Season 1",
+   "freeSeasonsShort": "Season 1",
+   "freeEpisodes": 25,
+   "hindiEpisodes": 25,
+   "totalStatus": "4 Seasons (85 eps)",
+   "audioOptions": null,
    "type": "Anime",
    "title": "Haikyu!!",
    "matchedKey": null,
@@ -25861,6 +26171,11 @@
   {
    "url": "https://www.mxplayer.in/show/watch-blue-lock-series-online-c541b5f2c29114f0874520dce27d9c90",
    "freeSeasons": "Season 1",
+   "freeSeasonsShort": "Season 1",
+   "freeEpisodes": 24,
+   "hindiEpisodes": 24,
+   "totalStatus": "2 Seasons",
+   "audioOptions": null,
    "type": "Anime",
    "title": "Blue Lock",
    "matchedKey": "blue lock",
@@ -25869,6 +26184,11 @@
   {
    "url": "https://www.mxplayer.in/show/watch-food-wars-shokugeki-no-soma-series-online-8e939136429abba2d37b2895ba101397",
    "freeSeasons": "Season 1",
+   "freeSeasonsShort": "Season 1",
+   "freeEpisodes": 24,
+   "hindiEpisodes": 24,
+   "totalStatus": "5 Seasons",
+   "audioOptions": null,
    "type": "Anime",
    "title": "Food Wars!: Shokugeki no Soma",
    "matchedKey": null,
@@ -25877,6 +26197,11 @@
   {
    "url": "https://www.mxplayer.in/show/watch-ragna-crimson-series-online-a89b083372aa6a4c2302cac83c7c90e8",
    "freeSeasons": "Season 1",
+   "freeSeasonsShort": "Season 1",
+   "freeEpisodes": 24,
+   "hindiEpisodes": 24,
+   "totalStatus": "Complete (24 eps)",
+   "audioOptions": null,
    "type": "Anime",
    "title": "Ragna Crimson",
    "matchedKey": "ragna crimson",
@@ -25885,6 +26210,11 @@
   {
    "url": "https://www.mxplayer.in/show/watch-sword-of-the-demon-hunter-series-online-9f3c7a16d645d39bb75741fc8137f51f",
    "freeSeasons": "Season 1",
+   "freeSeasonsShort": "Season 1",
+   "freeEpisodes": 24,
+   "hindiEpisodes": 24,
+   "totalStatus": "1 Season",
+   "audioOptions": null,
    "type": "Anime",
    "title": "Sword of the Demon Hunter",
    "matchedKey": null,
@@ -25893,6 +26223,11 @@
   {
    "url": "https://www.mxplayer.in/show/watch-welcome-to-demon-school-iruma-kun/season-1/welcome-to-demon-school-iruma-kun-ep-1-online-283231204ea01b1d6e848a07cc239e6d",
    "freeSeasons": "Season 1",
+   "freeSeasonsShort": "Season 1",
+   "freeEpisodes": 23,
+   "hindiEpisodes": 23,
+   "totalStatus": "3 Seasons",
+   "audioOptions": null,
    "type": "Anime",
    "title": "Welcome to Demon School! Iruma-kun",
    "matchedKey": "welcome to demon school! iruma-kun",
@@ -25900,7 +26235,12 @@
   },
   {
    "url": "https://www.mxplayer.in/show/watch-your-lie-in-april-series-online-76e3bde8e584e842dafcad7d75035e47",
-   "freeSeasons": "Complete Series",
+   "freeSeasons": "Complete Series (Season 1)",
+   "freeSeasonsShort": "Complete Series",
+   "freeEpisodes": 22,
+   "hindiEpisodes": 22,
+   "totalStatus": "Complete (22 eps)",
+   "audioOptions": null,
    "type": "Anime",
    "title": "Your Lie in April",
    "matchedKey": null,
@@ -25909,6 +26249,11 @@
   {
    "url": "https://www.mxplayer.in/show/watch-chainsaw-man-series-online-eba58cd2ac23a9744072fb877555b31d",
    "freeSeasons": "Season 1",
+   "freeSeasonsShort": "Season 1",
+   "freeEpisodes": 12,
+   "hindiEpisodes": 12,
+   "totalStatus": "1 Season (12 eps)",
+   "audioOptions": null,
    "type": "Anime",
    "title": "Chainsaw Man",
    "matchedKey": null,
@@ -25917,6 +26262,11 @@
   {
    "url": "https://www.mxplayer.in/show/watch-mob-psycho-100-series-online-f4882bd59f9569a33171a160bc4bc75f",
    "freeSeasons": "Season 1",
+   "freeSeasonsShort": "Season 1",
+   "freeEpisodes": 12,
+   "hindiEpisodes": 12,
+   "totalStatus": "3 Seasons (37 eps)",
+   "audioOptions": null,
    "type": "Anime",
    "title": "Mob Psycho 100",
    "matchedKey": "mob psycho 100",
@@ -25925,6 +26275,11 @@
   {
    "url": "https://www.mxplayer.in/show/watch-kaguyasama-love-is-war/season-1/kaguyasama-love-is-war-ep-1-online-ba634d6cea97104ade9db8e3223bfdf9",
    "freeSeasons": "Season 1",
+   "freeSeasonsShort": "Season 1",
+   "freeEpisodes": 12,
+   "hindiEpisodes": 12,
+   "totalStatus": "3 Seasons (37 eps)",
+   "audioOptions": null,
    "type": "Anime",
    "title": "Kaguya-sama: Love Is War",
    "matchedKey": null,
@@ -25933,6 +26288,11 @@
   {
    "url": "https://www.mxplayer.in/show/watch-goblin-slayer-series-online-7753cf0b1b369a4e09dfa40022b20bf2",
    "freeSeasons": "Season 1",
+   "freeSeasonsShort": "Season 1",
+   "freeEpisodes": 12,
+   "hindiEpisodes": 12,
+   "totalStatus": "2 Seasons",
+   "audioOptions": null,
    "type": "Anime",
    "title": "Goblin Slayer",
    "matchedKey": null,
@@ -25941,6 +26301,11 @@
   {
    "url": "https://www.mxplayer.in/show/watch-rentagirlfriend-series-online-10efc2ce3e6bd68748be48a3b3d39904",
    "freeSeasons": "Season 1",
+   "freeSeasonsShort": "Season 1",
+   "freeEpisodes": 12,
+   "hindiEpisodes": 12,
+   "totalStatus": "3+ Seasons",
+   "audioOptions": null,
    "type": "Anime",
    "title": "Rent-a-Girlfriend",
    "matchedKey": null,
@@ -25948,7 +26313,12 @@
   },
   {
    "url": "https://www.mxplayer.in/show/watch-zom-100-bucket-list-of-the-dead-series-online-abaed00c204a09dd59d30f0f687737d7",
-   "freeSeasons": "Season 1",
+   "freeSeasons": "Season 1 (Muse Dub)",
+   "freeSeasonsShort": "Season 1",
+   "freeEpisodes": 12,
+   "hindiEpisodes": 12,
+   "totalStatus": "1 Season (12 eps)",
+   "audioOptions": null,
    "type": "Anime",
    "title": "Zom 100: Bucket List of the Dead",
    "matchedKey": "zom 100: bucket list of the dead",
@@ -25957,6 +26327,11 @@
   {
    "url": "https://www.mxplayer.in/show/watch-re-monster/seasons/season-1-fc41c1ba606fac932d9a4cef956a8bfa",
    "freeSeasons": "Season 1",
+   "freeSeasonsShort": "Season 1",
+   "freeEpisodes": 12,
+   "hindiEpisodes": 12,
+   "totalStatus": "1 Season (12 eps)",
+   "audioOptions": null,
    "type": "Anime",
    "title": "Re:Monster",
    "matchedKey": null,
@@ -25965,6 +26340,11 @@
   {
    "url": "https://www.mxplayer.in/show/watch-my-unique-skill-makes-me-op-even-at-level-1-series-online-504163a38f19140e15ab2fa55723a78d",
    "freeSeasons": "Season 1",
+   "freeSeasonsShort": "Season 1",
+   "freeEpisodes": 12,
+   "hindiEpisodes": 12,
+   "totalStatus": "1 Season (12 eps)",
+   "audioOptions": null,
    "type": "Anime",
    "title": "My Unique Skill Makes Me OP Even at Level 1",
    "matchedKey": "my unique skill makes me op even at level 1",
@@ -25973,6 +26353,11 @@
   {
    "url": "https://www.mxplayer.in/show/watch-oshi-no-ko-series-online-f52ff527a81312af24ebd472a9e251da",
    "freeSeasons": "Season 1",
+   "freeSeasonsShort": "Season 1",
+   "freeEpisodes": 11,
+   "hindiEpisodes": 11,
+   "totalStatus": "2+ Seasons",
+   "audioOptions": null,
    "type": "Anime",
    "title": "Oshi no Ko",
    "matchedKey": null,
@@ -25981,6 +26366,11 @@
   {
    "url": "https://www.mxplayer.in/show/watch-heaven-officials-blessing/seasons/season-1-6dfb6d4bdd0200de448e815156cd2fc7",
    "freeSeasons": "Season 1",
+   "freeSeasonsShort": "Season 1",
+   "freeEpisodes": null,
+   "hindiEpisodes": null,
+   "totalStatus": null,
+   "audioOptions": "Hindi Dub + Mandarin (Eng Sub)",
    "type": "Donghua",
    "title": "Heaven Official's Blessing",
    "matchedKey": null,
@@ -25989,6 +26379,11 @@
   {
    "url": "https://www.mxplayer.in/show/watch-cinderella-chef-series-online-6cb5eb24aa416dbcbca94104d01498f8",
    "freeSeasons": "Seasons 1–3",
+   "freeSeasonsShort": "Seasons 1–3",
+   "freeEpisodes": null,
+   "hindiEpisodes": null,
+   "totalStatus": null,
+   "audioOptions": "Hindi Dub + Mandarin (Eng Sub)",
    "type": "Donghua",
    "title": "Cinderella Chef",
    "matchedKey": null,
@@ -25997,6 +26392,11 @@
   {
    "url": "https://www.mxplayer.in/show/watch-a-mortals-journey-series-online-321323aa9931f3a84c978537175b2e5b",
    "freeSeasons": "Season 1",
+   "freeSeasonsShort": "Season 1",
+   "freeEpisodes": null,
+   "hindiEpisodes": null,
+   "totalStatus": null,
+   "audioOptions": "Hindi Dub + Mandarin (Eng Sub)",
    "type": "Donghua",
    "title": "A Mortal's Journey",
    "matchedKey": null,
@@ -26005,6 +26405,11 @@
   {
    "url": "https://www.mxplayer.in/show/watch-the-first-order-series-online-49fb822fdb5acb8a459c51e8596889d2",
    "freeSeasons": "Season 1",
+   "freeSeasonsShort": "Season 1",
+   "freeEpisodes": null,
+   "hindiEpisodes": null,
+   "totalStatus": null,
+   "audioOptions": "Hindi Dub + Mandarin (Eng Sub)",
    "type": "Donghua",
    "title": "The First Order",
    "matchedKey": null,
@@ -26013,6 +26418,11 @@
   {
    "url": "https://www.mxplayer.in/show/watch-first-dragon-series-online-dc02be2d67ec50f6225ad0b37c24b6cf",
    "freeSeasons": "Season 1",
+   "freeSeasonsShort": "Season 1",
+   "freeEpisodes": null,
+   "hindiEpisodes": null,
+   "totalStatus": null,
+   "audioOptions": "Hindi Dub + Mandarin (Eng Sub)",
    "type": "Donghua",
    "title": "First Dragon",
    "matchedKey": null,
