@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:39:53Z",
+  "generated_at": "2026-12-11T23:09:07Z",
   "channels": [
     {
       "name": "Muse India",
@@ -157,6 +157,43 @@
       ],
       "playlists": [
         {
+          "id": "PLWf4p9Q8Jlgg",
+          "title": "⟪HINDI DUB⟫ ⟪MY HERO ACADEMIA⟫ | S4",
+          "url": "https://www.youtube.com/watch?v=PLWf4p9Q8Jlgg",
+          "duration": null,
+          "video_count": 2,
+          "video_titles": [
+            "⟪HINDI DUB⟫ ⟪MY HERO ACADEMIA⟫ Episode-64【Ani-One India】",
+            "⟪HINDI DUB⟫ ⟪MY HERO ACADEMIA⟫ Episode-65【Ani-One India】"
+          ]
+        },
+        {
+          "id": "PLCrQgrzEhX-Q",
+          "title": "⟪MY HERO ACADEMIA⟫ | Season 4",
+          "url": "https://www.youtube.com/watch?v=PLCrQgrzEhX-Q",
+          "duration": null,
+          "video_count": 2,
+          "video_titles": [
+            "⟪MY HERO ACADEMIA⟫ Episode-64 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪MY HERO ACADEMIA⟫ Episode-65 (EN Sub / JP Dub)【Ani-One India】"
+          ]
+        },
+        {
+          "id": "PLJNgRxsNBTr8",
+          "title": "⟪HINDI DUB⟫ ⟪Love Unseen Beneath the Clear Night Sky⟫",
+          "url": "https://www.youtube.com/watch?v=PLJNgRxsNBTr8",
+          "duration": null,
+          "video_count": 6,
+          "video_titles": [
+            "⟪HINDI DUB⟫ ⟪Love Unseen Beneath the Clear Night Sky⟫ Episode-1【Ani-One India】",
+            "⟪HINDI DUB⟫ ⟪Love Unseen Beneath the Clear Night Sky⟫ Episode-2【Ani-One India】",
+            "⟪HINDI DUB⟫ ⟪Love Unseen Beneath the Clear Night Sky⟫ Episode-3【Ani-One India】",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
           "id": "PLf61U2juhPMY",
           "title": "⟪TELUGU DUB⟫ ⟪BLUE LOCK⟫",
           "url": "https://www.youtube.com/watch?v=PLf61U2juhPMY",
@@ -180,11 +217,11 @@
             "⟪TELUGU DUB⟫ ⟪BLUE LOCK⟫ Episode-15【Ani-One India】",
             "⟪TELUGU DUB⟫ ⟪BLUE LOCK⟫ Episode-16【Ani-One India】",
             "⟪TELUGU DUB⟫ ⟪BLUE LOCK⟫ Episode-17【Ani-One India】",
-            "",
-            "",
-            "",
-            "",
-            "",
+            "⟪TELUGU DUB⟫ ⟪BLUE LOCK⟫ Episode-18【Ani-One India】",
+            "⟪TELUGU DUB⟫ ⟪BLUE LOCK⟫ Episode-19【Ani-One India】",
+            "⟪TELUGU DUB⟫ ⟪BLUE LOCK⟫ Episode-20【Ani-One India】",
+            "⟪TELUGU DUB⟫ ⟪BLUE LOCK⟫ Episode-21【Ani-One India】",
+            "⟪TELUGU DUB⟫ ⟪BLUE LOCK⟫ Episode-22【Ani-One India】",
             "",
             ""
           ]
@@ -224,40 +261,6 @@
           ]
         },
         {
-          "id": "PLYqFCrwLKDWg",
-          "title": "⟪MY HERO ACADEMIA⟫ | Season 3",
-          "url": "https://www.youtube.com/watch?v=PLYqFCrwLKDWg",
-          "duration": null,
-          "video_count": 25,
-          "video_titles": [
-            "⟪MY HERO ACADEMIA⟫ Episode-39 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-40 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-41 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-42 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-43 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-44 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-45 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-46 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-47 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-48 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-49 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-50 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-51 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-52 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-53 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-54 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-55 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-56 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-57 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-58 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-59 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-60 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-61 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-62 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-63 (EN Sub / JP Dub)【Ani-One India】"
-          ]
-        },
-        {
           "id": "PLA1C3fGaWkps",
           "title": "⟪TETSURYO! meet with Tetsudou Musume⟫",
           "url": "https://www.youtube.com/watch?v=PLA1C3fGaWkps",
@@ -273,45 +276,7 @@
             "⟪TETSURYO! meet with Tetsudou Musume⟫ Episode-7 (EN Sub / JP Dub)【Ani-One India】",
             "⟪TETSURYO! meet with Tetsudou Musume⟫ Episode-8 (EN Sub / JP Dub)【Ani-One India】",
             "⟪TETSURYO! meet with Tetsudou Musume⟫ Episode-9 (EN Sub / JP Dub)【Ani-One India】",
-            ""
-          ]
-        },
-        {
-          "id": "PLARxafV-LlS8",
-          "title": "⟪ Magic Knight Rayearth ⟫",
-          "url": "https://www.youtube.com/watch?v=PLARxafV-LlS8",
-          "duration": null,
-          "video_count": 10,
-          "video_titles": [
-            "⟪Magic Knight Rayearth ⟫ Episode-1 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Magic Knight Rayearth ⟫ Episode-2 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Magic Knight Rayearth ⟫ Episode-3 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Magic Knight Rayearth ⟫ Episode-4 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Magic Knight Rayearth ⟫ Episode-5 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Magic Knight Rayearth ⟫ Episode-6 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Magic Knight Rayearth ⟫ Episode-7 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Magic Knight Rayearth ⟫ Episode-8 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Magic Knight Rayearth ⟫ Episode-9 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Magic Knight Rayearth ⟫ Episode-10 (EN Sub / JP Dub)【Ani-One India】"
-          ]
-        },
-        {
-          "id": "PLEKFJvgPvkFA",
-          "title": "⟪Reincarnated as a Sword Season 2⟫",
-          "url": "https://www.youtube.com/watch?v=PLEKFJvgPvkFA",
-          "duration": null,
-          "video_count": 10,
-          "video_titles": [
-            "⟪Reincarnated as a Sword Season 2⟫ Episode-1 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Reincarnated as a Sword Season 2⟫ Episode-2 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Reincarnated as a Sword Season 2⟫ Episode-3 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Reincarnated as a Sword Season 2⟫ Episode-4 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Reincarnated as a Sword Season 2⟫ Episode-5 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Reincarnated as a Sword Season 2⟫ Episode-6 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Reincarnated as a Sword Season 2⟫ Episode-7 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Reincarnated as a Sword Season 2⟫ Episode-8 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Reincarnated as a Sword Season 2⟫ Episode-9 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Reincarnated as a Sword Season 2⟫ Episode-10 (EN Sub / JP Dub)【Ani-One India】"
+            "⟪TETSURYO! meet with Tetsudou Musume⟫ Episode-10 (EN Sub / JP Dub)【Ani-One India】"
           ]
         },
         {
@@ -331,7 +296,7 @@
             "⟪With Vengeance, Sincerely, Your Broken Saintess Season 2⟫ Ep-8 (EN Sub / JP Dub)【Ani-One India】",
             "⟪With Vengeance, Sincerely, Your Broken Saintess Season 2⟫ Ep-9 (EN Sub / JP Dub)【Ani-One India】",
             "⟪With Vengeance, Sincerely, Your Broken Saintess Season 2⟫ Ep-10 (EN Sub / JP Dub)【Ani-One India】",
-            ""
+            "⟪With Vengeance, Sincerely, Your Broken Saintess Season 2⟫ Ep-11 (EN Sub / JP Dub)【Ani-One India】"
           ]
         },
         {
