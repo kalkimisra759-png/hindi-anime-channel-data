@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T21:53:43Z",
+  "generated_at": "2026-12-13T21:11:47Z",
   "channels": [
     {
       "name": "Muse India",
@@ -157,43 +157,6 @@
       ],
       "playlists": [
         {
-          "id": "PLWf4p9Q8Jlgg",
-          "title": "⟪HINDI DUB⟫ ⟪MY HERO ACADEMIA⟫ | S4",
-          "url": "https://www.youtube.com/watch?v=PLWf4p9Q8Jlgg",
-          "duration": null,
-          "video_count": 2,
-          "video_titles": [
-            "⟪HINDI DUB⟫ ⟪MY HERO ACADEMIA⟫ Episode-64【Ani-One India】",
-            "⟪HINDI DUB⟫ ⟪MY HERO ACADEMIA⟫ Episode-65【Ani-One India】"
-          ]
-        },
-        {
-          "id": "PLCrQgrzEhX-Q",
-          "title": "⟪MY HERO ACADEMIA⟫ | Season 4",
-          "url": "https://www.youtube.com/watch?v=PLCrQgrzEhX-Q",
-          "duration": null,
-          "video_count": 2,
-          "video_titles": [
-            "⟪MY HERO ACADEMIA⟫ Episode-64 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-65 (EN Sub / JP Dub)【Ani-One India】"
-          ]
-        },
-        {
-          "id": "PLJNgRxsNBTr8",
-          "title": "⟪HINDI DUB⟫ ⟪Love Unseen Beneath the Clear Night Sky⟫",
-          "url": "https://www.youtube.com/watch?v=PLJNgRxsNBTr8",
-          "duration": null,
-          "video_count": 6,
-          "video_titles": [
-            "⟪HINDI DUB⟫ ⟪Love Unseen Beneath the Clear Night Sky⟫ Episode-1【Ani-One India】",
-            "⟪HINDI DUB⟫ ⟪Love Unseen Beneath the Clear Night Sky⟫ Episode-2【Ani-One India】",
-            "⟪HINDI DUB⟫ ⟪Love Unseen Beneath the Clear Night Sky⟫ Episode-3【Ani-One India】",
-            "",
-            "",
-            ""
-          ]
-        },
-        {
           "id": "PLf61U2juhPMY",
           "title": "⟪TELUGU DUB⟫ ⟪BLUE LOCK⟫",
           "url": "https://www.youtube.com/watch?v=PLf61U2juhPMY",
@@ -224,6 +187,44 @@
             "⟪TELUGU DUB⟫ ⟪BLUE LOCK⟫ Episode-22【Ani-One India】",
             "",
             ""
+          ]
+        },
+        {
+          "id": "PLbLCgBQcH-tY",
+          "title": "⟪YU-SANCHi! from YU-HACHi⟫",
+          "url": "https://www.youtube.com/watch?v=PLbLCgBQcH-tY",
+          "duration": null,
+          "video_count": 10,
+          "video_titles": [
+            "⟪YU-SANCHi! from YU-HACHi⟫ Ep-1 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪YU-SANCHi! from YU-HACHi⟫ Ep-2 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪YU-SANCHi! from YU-HACHi⟫ Ep-3 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪YU-SANCHi! from YU-HACHi⟫ Ep-4 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪YU-SANCHi! from YU-HACHi⟫ Ep-5 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪YU-SANCHi! from YU-HACHi⟫ Ep-6 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪YU-SANCHi! from YU-HACHi⟫ Ep-7 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪YU-SANCHi! from YU-HACHi⟫ Ep-8 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪YU-SANCHi! from YU-HACHi⟫ Ep-9 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪YU-SANCHi! from YU-HACHi⟫ Ep-10 (EN Sub / JP Dub)【Ani-One India】"
+          ]
+        },
+        {
+          "id": "PLFQowZEXr9IE",
+          "title": "⟪AOASHI Season2⟫",
+          "url": "https://www.youtube.com/watch?v=PLFQowZEXr9IE",
+          "duration": null,
+          "video_count": 10,
+          "video_titles": [
+            "⟪AOASHI Season2⟫ Episode-1 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪AOASHI Season2⟫ Episode-2 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪AOASHI Season2⟫ Episode-3 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪AOASHI Season2⟫ Episode-4 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪AOASHI Season2⟫ Episode-5 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪AOASHI Season2⟫ Episode-6 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪AOASHI Season2⟫ Episode-7 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪AOASHI Season2⟫ Episode-8 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪AOASHI Season2⟫ Episode-9 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪AOASHI Season2⟫ Episode-10 (EN Sub / JP Dub)【Ani-One India】"
           ]
         },
         {
