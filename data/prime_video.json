@@ -1,6 +1,6 @@
 {
  "exampleProbe": [],
- "generated_at": "2026-12-10T21:01:01Z",
+ "generated_at": "2026-12-15T03:13:23Z",
  "source": "Prime /detail/<id> extraction (GitHub Actions): Bing ck/a decoding, Prime search JSON, DuckDuckGo",
  "exampleIdBelongsTo": null,
  "entries": [
@@ -122,6 +122,15 @@
    "score": 1.0
   },
   {
+   "title": "Haikyu!!",
+   "type": "Anime",
+   "primeId": "0QVTNSVW34HKFXJR5QQ3914ZWL",
+   "primeUrl": "https://www.primevideo.com/detail/0QVTNSVW34HKFXJR5QQ3914ZWL",
+   "source": "bing",
+   "matchedText": "Haikyu !! - Prime Video",
+   "score": 1.0
+  },
+  {
    "title": "Food Wars!: Shokugeki no Soma",
    "type": "Anime",
    "primeId": "0M8YK4ZE3HJWRKGYAOWKV1CV0S",
@@ -191,6 +200,15 @@
    "primeUrl": "https://www.primevideo.com/detail/0MSX3L1I5O2KHYWLDF7LZLQ44W",
    "source": "bingp2",
    "matchedText": "Zom 100: Bucket List of the Dead (English) - Prime Video",
+   "score": 1.0
+  },
+  {
+   "title": "Re:Monster",
+   "type": "Anime",
+   "primeId": "0GKOMS10PD9NL75RLUGLL9EUXF",
+   "primeUrl": "https://www.primevideo.com/detail/0GKOMS10PD9NL75RLUGLL9EUXF",
+   "source": "bing",
+   "matchedText": "Re: Monster - Prime Video",
    "score": 1.0
   },
   {
@@ -311,16 +329,6 @@
    }
   },
   {
-   "title": "Haikyu!!",
-   "candidates": {
-    "bing": [],
-    "bingp2": [],
-    "bing2": [],
-    "prime": [],
-    "ddg": []
-   }
-  },
-  {
    "title": "Blue Lock",
    "candidates": {
     "bing": [],
@@ -343,9 +351,13 @@
   {
    "title": "Goblin Slayer",
    "candidates": {
-    "bing": [],
-    "bingp2": [],
-    "bing2": [
+    "bing": [
+     [
+      "0LLETLX69T6YKAFYLRBEJKCBZW",
+      "Goblin : The Lonely and great god - Prime Video"
+     ]
+    ],
+    "bingp2": [
      [
       "0LLETLX69T6YKAFYLRBEJKCBZW",
       "Goblin : The Lonely and great god - Prime Video"
@@ -355,6 +367,12 @@
       "Read more"
      ]
     ],
+    "bing2": [
+     [
+      "0LLETLX69T6YKAFYLRBEJKCBZW",
+      "Goblin : The Lonely and great god - Prime Video"
+     ]
+    ],
     "prime": [],
     "ddg": []
    }
@@ -362,18 +380,18 @@
   {
    "title": "Rent-a-Girlfriend",
    "candidates": {
-    "bing": [],
-    "bingp2": [],
-    "bing2": [],
-    "prime": [],
-    "ddg": []
-   }
-  },
-  {
-   "title": "Re:Monster",
-   "candidates": {
-    "bing": [],
-    "bingp2": [],
+    "bing": [
+     [
+      "0S4GR78PVDKU6P1J2VLP06IYO7",
+      "Prime Video: Season 1"
+     ]
+    ],
+    "bingp2": [
+     [
+      "0S4GR78PVDKU6P1J2VLP06IYO7",
+      "Prime Video: Season 1"
+     ]
+    ],
     "bing2": [],
     "prime": [],
     "ddg": []
@@ -382,18 +400,8 @@
   {
    "title": "Oshi no Ko",
    "candidates": {
-    "bing": [
-     [
-      "0PZTA4R91YDJYNMGUVLODMQ0BN",
-      "Prime Video: Season 1"
-     ]
-    ],
-    "bingp2": [
-     [
-      "0PZTA4R91YDJYNMGUVLODMQ0BN",
-      "Prime Video: Season 1"
-     ]
-    ],
+    "bing": [],
+    "bingp2": [],
     "bing2": [],
     "prime": [],
     "ddg": []
