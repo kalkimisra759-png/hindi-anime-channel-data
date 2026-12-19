@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:22:01Z",
+  "generated_at": "2026-12-19T11:45:18Z",
   "channels": [
     {
       "name": "Muse India",
@@ -74,8 +74,10 @@
           "title": "Promotion Video",
           "url": "https://www.youtube.com/watch?v=PLpm1VVK4UL17Gh9fMPRzEqD0SQWRkKHyH",
           "duration": null,
-          "video_count": 487,
+          "video_count": 489,
           "video_titles": [
+            "《KAGURABACHI》 - Main PV",
+            "《KAGURABACHI》 - Genichi Sojo Character PV",
             "《The Detective Is Already Dead Season 2》 - Preview of Episode 11",
             "《Berserk of Gluttony》 - Look back on Season 1",
             "《The Detective Is Already Dead Season 2》 - Preview of Episode 10",
@@ -103,9 +105,7 @@
             "《Sasaki and Peeps Season 2》 - Main PV",
             "《Sasaki and Peeps Season 2》 - Teaser PV",
             "《Ace of the Diamond actⅡ -Second Season-》 - 2nd Cour Teaser PV",
-            "《The Detective Is Already Dead Season 2》 - Announcement PV",
-            "《KAGURABACHI》 - Soshiro Azami Character PV",
-            "《Re:ZERO -Starting Life in Another World- Season 4》 - Preview of Episode 85"
+            "《The Detective Is Already Dead Season 2》 - Announcement PV"
           ]
         }
       ],
@@ -157,24 +157,6 @@
       ],
       "playlists": [
         {
-          "id": "PLCrQgrzEhX-Q",
-          "title": "⟪MY HERO ACADEMIA⟫ | Season 4",
-          "url": "https://www.youtube.com/watch?v=PLCrQgrzEhX-Q",
-          "duration": null,
-          "video_count": 9,
-          "video_titles": [
-            "⟪MY HERO ACADEMIA⟫ Episode-64 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-65 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-66 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-67 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-68 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-69 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-70 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-71 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-72 (EN Sub / JP Dub)【Ani-One India】"
-          ]
-        },
-        {
           "id": "PLf61U2juhPMY",
           "title": "⟪TELUGU DUB⟫ ⟪BLUE LOCK⟫",
           "url": "https://www.youtube.com/watch?v=PLf61U2juhPMY",
@@ -225,47 +207,6 @@
             "⟪AOASHI Season2⟫ Episode-9 (EN Sub / JP Dub)【Ani-One India】",
             "⟪AOASHI Season2⟫ Episode-10 (EN Sub / JP Dub)【Ani-One India】",
             ""
-          ]
-        },
-        {
-          "id": "PLA1C3fGaWkps",
-          "title": "⟪TETSURYO! meet with Tetsudou Musume⟫",
-          "url": "https://www.youtube.com/watch?v=PLA1C3fGaWkps",
-          "duration": null,
-          "video_count": 11,
-          "video_titles": [
-            "⟪TETSURYO! meet with Tetsudou Musume⟫ Episode-1 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪TETSURYO! meet with Tetsudou Musume⟫ Episode-2 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪TETSURYO! meet with Tetsudou Musume⟫ Episode-3 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪TETSURYO! meet with Tetsudou Musume⟫ Episode-4 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪TETSURYO! meet with Tetsudou Musume⟫ Episode-5 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪TETSURYO! meet with Tetsudou Musume⟫ Episode-6 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪TETSURYO! meet with Tetsudou Musume⟫ Episode-7 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪TETSURYO! meet with Tetsudou Musume⟫ Episode-8 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪TETSURYO! meet with Tetsudou Musume⟫ Episode-9 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪TETSURYO! meet with Tetsudou Musume⟫ Episode-10 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪TETSURYO! meet with Tetsudou Musume⟫ Episode-11 (EN Sub / JP Dub)【Ani-One India】"
-          ]
-        },
-        {
-          "id": "PLT4gl3tz4ZvQ",
-          "title": "⟪With Vengeance, Sincerely, Your Broken Saintess Season 2⟫",
-          "url": "https://www.youtube.com/watch?v=PLT4gl3tz4ZvQ",
-          "duration": null,
-          "video_count": 12,
-          "video_titles": [
-            "⟪With Vengeance, Sincerely, Your Broken Saintess Season 2⟫ Ep-1 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪With Vengeance, Sincerely, Your Broken Saintess Season 2⟫ Ep-2 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪With Vengeance, Sincerely, Your Broken Saintess Season 2⟫ Ep-3 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪With Vengeance, Sincerely, Your Broken Saintess Season 2⟫ Ep-4 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪With Vengeance, Sincerely, Your Broken Saintess Season 2⟫ Ep-5 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪With Vengeance, Sincerely, Your Broken Saintess Season 2⟫ Ep-6 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪With Vengeance, Sincerely, Your Broken Saintess Season 2⟫ Ep-7 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪With Vengeance, Sincerely, Your Broken Saintess Season 2⟫ Ep-8 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪With Vengeance, Sincerely, Your Broken Saintess Season 2⟫ Ep-9 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪With Vengeance, Sincerely, Your Broken Saintess Season 2⟫ Ep-10 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪With Vengeance, Sincerely, Your Broken Saintess Season 2⟫ Ep-11 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪With Vengeance, Sincerely, Your Broken Saintess Season 2⟫ Ep-12 (EN Sub / JP Dub)【Ani-One India】"
           ]
         },
         {
