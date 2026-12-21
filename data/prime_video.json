@@ -1,6 +1,6 @@
 {
  "exampleProbe": [],
- "generated_at": "2026-12-15T03:13:23Z",
+ "generated_at": "2026-12-21T16:39:50Z",
  "source": "Prime /detail/<id> extraction (GitHub Actions): Bing ck/a decoding, Prime search JSON, DuckDuckGo",
  "exampleIdBelongsTo": null,
  "entries": [
@@ -29,6 +29,15 @@
    "primeUrl": "https://www.primevideo.com/detail/0TSM51XHC0COY47WKLNH4J42XE",
    "source": "bing",
    "matchedText": "Prime Video: BLEACH: Thousand-Year Blood War - Season 1",
+   "score": 1.0
+  },
+  {
+   "title": "My Hero Academia",
+   "type": "Anime",
+   "primeId": "0J2F8IA44C5QZZQ7XV7S6IIPB6",
+   "primeUrl": "https://www.primevideo.com/detail/0J2F8IA44C5QZZQ7XV7S6IIPB6",
+   "source": "bing",
+   "matchedText": "My Hero Academia",
    "score": 1.0
   },
   {
@@ -131,6 +140,15 @@
    "score": 1.0
   },
   {
+   "title": "Blue Lock",
+   "type": "Anime",
+   "primeId": "0KU6QOMZ0W5ZJQO7CFFKK2XBM7",
+   "primeUrl": "https://www.primevideo.com/detail/0KU6QOMZ0W5ZJQO7CFFKK2XBM7",
+   "source": "bing",
+   "matchedText": "Prime Video: Blue Lock",
+   "score": 1.0
+  },
+  {
    "title": "Food Wars!: Shokugeki no Soma",
    "type": "Anime",
    "primeId": "0M8YK4ZE3HJWRKGYAOWKV1CV0S",
@@ -155,6 +173,15 @@
    "primeUrl": "https://www.primevideo.com/detail/0OS4TH6ANLWJ49K8NQPMSKPIVY",
    "source": "bing",
    "matchedText": "Sword Of The Demon Hunter - Prime Video",
+   "score": 1.0
+  },
+  {
+   "title": "Welcome to Demon School! Iruma-kun",
+   "type": "Anime",
+   "primeId": "0L42HC53LR89JNZHZMBKV163YQ",
+   "primeUrl": "https://www.primevideo.com/detail/0L42HC53LR89JNZHZMBKV163YQ",
+   "source": "bing",
+   "matchedText": "Welcome to Demon School! Iruma-kun",
    "score": 1.0
   },
   {
@@ -269,16 +296,6 @@
    }
   },
   {
-   "title": "My Hero Academia",
-   "candidates": {
-    "bing": [],
-    "bingp2": [],
-    "bing2": [],
-    "prime": [],
-    "ddg": []
-   }
-  },
-  {
    "title": "Hunter x Hunter (2011)",
    "candidates": {
     "bing": [],
@@ -329,50 +346,11 @@
    }
   },
   {
-   "title": "Blue Lock",
-   "candidates": {
-    "bing": [],
-    "bingp2": [],
-    "bing2": [],
-    "prime": [],
-    "ddg": []
-   }
-  },
-  {
-   "title": "Welcome to Demon School! Iruma-kun",
-   "candidates": {
-    "bing": [],
-    "bingp2": [],
-    "bing2": [],
-    "prime": [],
-    "ddg": []
-   }
-  },
-  {
    "title": "Goblin Slayer",
    "candidates": {
-    "bing": [
-     [
-      "0LLETLX69T6YKAFYLRBEJKCBZW",
-      "Goblin : The Lonely and great god - Prime Video"
-     ]
-    ],
-    "bingp2": [
-     [
-      "0LLETLX69T6YKAFYLRBEJKCBZW",
-      "Goblin : The Lonely and great god - Prime Video"
-     ],
-     [
-      "0LLETLX69T6YKAFYLRBEJKCBZW",
-      "Read more"
-     ]
-    ],
-    "bing2": [
-     [
-      "0LLETLX69T6YKAFYLRBEJKCBZW",
-      "Goblin : The Lonely and great god - Prime Video"
-     ]
-    ],
+    "bing": [],
+    "bingp2": [],
+    "bing2": [],
     "prime": [],
     "ddg": []
    }
