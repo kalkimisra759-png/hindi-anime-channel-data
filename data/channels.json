@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:27:51Z",
+  "generated_at": "2026-12-24T13:35:31Z",
   "channels": [
     {
       "name": "Muse India",
@@ -76,6 +76,7 @@
           "duration": null,
           "video_count": 493,
           "video_titles": [
+            "《KAGURABACHI》 - Genichi Sojo Character PV",
             "《KAGURABACHI》 - Main PV",
             "《I Got a CHEAT SKILL in ANOTHER WORLD and Became UNRIVALED in the REAL WORLD, Too》 - Season 2 PV2",
             "《The World's Finest Assassin Season 2》 - Main PV1",
@@ -104,8 +105,7 @@
             "《Berserk of Gluttony S2》 - Voice Actor PV",
             "《The Detective Is Already Dead Season 2》 - PV3",
             "《The Detective Is Already Dead Season 2》 - PV2",
-            "《The Detective Is Already Dead Season 2》 - PV1",
-            "《Sasaki and Peeps Season 2》 - Main PV"
+            "《The Detective Is Already Dead Season 2》 - PV1"
           ]
         }
       ],
@@ -184,6 +184,27 @@
           ]
         },
         {
+          "id": "PLA1C3fGaWkps",
+          "title": "⟪TETSURYO! meet with Tetsudou Musume⟫",
+          "url": "https://www.youtube.com/watch?v=PLA1C3fGaWkps",
+          "duration": null,
+          "video_count": 12,
+          "video_titles": [
+            "⟪TETSURYO! meet with Tetsudou Musume⟫ Episode-1 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪TETSURYO! meet with Tetsudou Musume⟫ Episode-2 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪TETSURYO! meet with Tetsudou Musume⟫ Episode-3 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪TETSURYO! meet with Tetsudou Musume⟫ Episode-4 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪TETSURYO! meet with Tetsudou Musume⟫ Episode-5 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪TETSURYO! meet with Tetsudou Musume⟫ Episode-6 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪TETSURYO! meet with Tetsudou Musume⟫ Episode-7 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪TETSURYO! meet with Tetsudou Musume⟫ Episode-8 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪TETSURYO! meet with Tetsudou Musume⟫ Episode-9 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪TETSURYO! meet with Tetsudou Musume⟫ Episode-10 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪TETSURYO! meet with Tetsudou Musume⟫ Episode-11 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪TETSURYO! meet with Tetsudou Musume⟫ Episode-12 (EN Sub / JP Dub)【Ani-One India】"
+          ]
+        },
+        {
           "id": "PLEKFJvgPvkFA",
           "title": "⟪Reincarnated as a Sword Season 2⟫",
           "url": "https://www.youtube.com/watch?v=PLEKFJvgPvkFA",
@@ -202,26 +223,6 @@
             "⟪Reincarnated as a Sword Season 2⟫ Episode-10 (EN Sub / JP Dub)【Ani-One India】",
             "⟪Reincarnated as a Sword Season 2⟫ Episode-11 (EN Sub / JP Dub)【Ani-One India】",
             "⟪Reincarnated as a Sword Season 2⟫ Episode-12 (EN Sub / JP Dub)【Ani-One India】"
-          ]
-        },
-        {
-          "id": "PLHns6hGo6sUA",
-          "title": "⟪Battle Spirits [Re] ZEKKAI NO KU⟫",
-          "url": "https://www.youtube.com/watch?v=PLHns6hGo6sUA",
-          "duration": null,
-          "video_count": 11,
-          "video_titles": [
-            "⟪Battle Spirits [Re] ZEKKAI NO KU⟫ Episode-1 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Battle Spirits [Re] ZEKKAI NO KU⟫ Episode-2 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Battle Spirits [Re] ZEKKAI NO KU⟫ Episode-3 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Battle Spirits [Re] ZEKKAI NO KU⟫ Episode-4 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Battle Spirits [Re] ZEKKAI NO KU⟫ Episode-5 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Battle Spirits [Re] ZEKKAI NO KU⟫ Episode-6 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Battle Spirits [Re] ZEKKAI NO KU⟫ Episode-7 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Battle Spirits [Re] ZEKKAI NO KU⟫ Episode-8 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Battle Spirits [Re] ZEKKAI NO KU⟫ Episode-9 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Battle Spirits [Re] ZEKKAI NO KU⟫ Episode-10 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Battle Spirits [Re] ZEKKAI NO KU⟫ Episode-11 (EN Sub / JP Dub)【Ani-One India】"
           ]
         },
         {
