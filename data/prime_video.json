@@ -1,6 +1,6 @@
 {
  "exampleProbe": [],
- "generated_at": "2026-12-21T16:39:50Z",
+ "generated_at": "2026-12-28T17:30:46Z",
  "source": "Prime /detail/<id> extraction (GitHub Actions): Bing ck/a decoding, Prime search JSON, DuckDuckGo",
  "exampleIdBelongsTo": null,
  "entries": [
@@ -282,6 +282,15 @@
    "source": "bing",
    "matchedText": "Kuroko's Basketball - Prime Video",
    "score": 1.0
+  },
+  {
+   "title": "Legend of Exorcism",
+   "type": "Donghua",
+   "primeId": "0KV8L09PYAT3T7E239SQ351QOH",
+   "primeUrl": "https://www.primevideo.com/detail/0KV8L09PYAT3T7E239SQ351QOH",
+   "source": "bing",
+   "matchedText": "Legend of Exorcism - Prime Video",
+   "score": 1.0
   }
  ],
  "missing": [
@@ -298,10 +307,28 @@
   {
    "title": "Hunter x Hunter (2011)",
    "candidates": {
-    "bing": [],
-    "bingp2": [],
+    "bing": [
+     [
+      "0SZSUXD1KQUOEU9L8U6T0XAXKK",
+      "Prime Video: Hunter Exam Arc (1-21)"
+     ],
+     [
+      "0SZSUXD1KQUOEU9L8U6T0XAXKK",
+      "Read more"
+     ]
+    ],
+    "bingp2": [
+     [
+      "0SZSUXD1KQUOEU9L8U6T0XAXKK",
+      "Prime Video: Hunter Exam Arc (1-21)"
+     ],
+     [
+      "0SZSUXD1KQUOEU9L8U6T0XAXKK",
+      "Read more"
+     ]
+    ],
     "bing2": [],
-    "prime": [],
+    "prime_error": "HTTP Error 503: Service Temporarily Unavailable",
     "ddg": []
    }
   },
@@ -350,7 +377,16 @@
    "candidates": {
     "bing": [],
     "bingp2": [],
-    "bing2": [],
+    "bing2": [
+     [
+      "0LLETLX69T6YKAFYLRBEJKCBZW",
+      "Goblin : The Lonely and great god - Prime Video"
+     ],
+     [
+      "0LLETLX69T6YKAFYLRBEJKCBZW",
+      "Read more"
+     ]
+    ],
     "prime": [],
     "ddg": []
    }
@@ -358,18 +394,8 @@
   {
    "title": "Rent-a-Girlfriend",
    "candidates": {
-    "bing": [
-     [
-      "0S4GR78PVDKU6P1J2VLP06IYO7",
-      "Prime Video: Season 1"
-     ]
-    ],
-    "bingp2": [
-     [
-      "0S4GR78PVDKU6P1J2VLP06IYO7",
-      "Prime Video: Season 1"
-     ]
-    ],
+    "bing": [],
+    "bingp2": [],
     "bing2": [],
     "prime": [],
     "ddg": []
@@ -378,8 +404,26 @@
   {
    "title": "Oshi no Ko",
    "candidates": {
-    "bing": [],
-    "bingp2": [],
+    "bing": [
+     [
+      "0PZTA4R91YDJYNMGUVLODMQ0BN",
+      "Prime Video: Season 1"
+     ],
+     [
+      "0PZTA4R91YDJYNMGUVLODMQ0BN",
+      "Read more"
+     ]
+    ],
+    "bingp2": [
+     [
+      "0PZTA4R91YDJYNMGUVLODMQ0BN",
+      "Prime Video: Season 1"
+     ],
+     [
+      "0PZTA4R91YDJYNMGUVLODMQ0BN",
+      "Read more"
+     ]
+    ],
     "bing2": [],
     "prime": [],
     "ddg": []
@@ -397,16 +441,6 @@
   },
   {
    "title": "First Dragon",
-   "candidates": {
-    "bing": [],
-    "bingp2": [],
-    "bing2": [],
-    "prime": [],
-    "ddg": []
-   }
-  },
-  {
-   "title": "Legend of Exorcism",
    "candidates": {
     "bing": [],
     "bingp2": [],
