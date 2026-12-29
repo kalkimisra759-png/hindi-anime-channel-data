@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T16:00:42Z",
+  "generated_at": "2026-12-29T14:48:56Z",
   "channels": [
     {
       "name": "Muse India",
@@ -74,8 +74,11 @@
           "title": "Promotion Video",
           "url": "https://www.youtube.com/watch?v=PLpm1VVK4UL17Gh9fMPRzEqD0SQWRkKHyH",
           "duration": null,
-          "video_count": 493,
+          "video_count": 500,
           "video_titles": [
+            "《Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!》 - Character PV1 feat. Yukito",
+            "《I Got a CHEAT SKILL in ANOTHER WORLD and Became UNRIVALED in the REAL WORLD, Too》 - VA Greeting",
+            "《Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!》 - PV2",
             "《KAGURABACHI》 - Genichi Sojo Character PV",
             "《KAGURABACHI》 - Main PV",
             "《I Got a CHEAT SKILL in ANOTHER WORLD and Became UNRIVALED in the REAL WORLD, Too》 - Season 2 PV2",
@@ -102,10 +105,7 @@
             "《A Certain Dark Item》 - Main PV",
             "《Berserk of Gluttony S2》 - Teaser PV",
             "《A Certain Dark Item》 - Teaser PV",
-            "《Berserk of Gluttony S2》 - Voice Actor PV",
-            "《The Detective Is Already Dead Season 2》 - PV3",
-            "《The Detective Is Already Dead Season 2》 - PV2",
-            "《The Detective Is Already Dead Season 2》 - PV1"
+            "《Berserk of Gluttony S2》 - Voice Actor PV"
           ]
         }
       ],
@@ -151,24 +151,24 @@
       ],
       "playlists": [
         {
-          "id": "PLFQowZEXr9IE",
-          "title": "⟪AOASHI Season2⟫",
-          "url": "https://www.youtube.com/watch?v=PLFQowZEXr9IE",
+          "id": "PLHns6hGo6sUA",
+          "title": "⟪Battle Spirits [Re] ZEKKAI NO KU⟫",
+          "url": "https://www.youtube.com/watch?v=PLHns6hGo6sUA",
           "duration": null,
           "video_count": 12,
           "video_titles": [
-            "⟪AOASHI Season2⟫ Episode-1 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪AOASHI Season2⟫ Episode-2 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪AOASHI Season2⟫ Episode-3 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪AOASHI Season2⟫ Episode-4 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪AOASHI Season2⟫ Episode-5 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪AOASHI Season2⟫ Episode-6 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪AOASHI Season2⟫ Episode-7 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪AOASHI Season2⟫ Episode-8 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪AOASHI Season2⟫ Episode-9 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪AOASHI Season2⟫ Episode-10 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪AOASHI Season2⟫ Episode-11 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪AOASHI Season2⟫ Episode-12 (EN Sub / JP Dub)【Ani-One India】"
+            "⟪Battle Spirits [Re] ZEKKAI NO KU⟫ Episode-1 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪Battle Spirits [Re] ZEKKAI NO KU⟫ Episode-2 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪Battle Spirits [Re] ZEKKAI NO KU⟫ Episode-3 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪Battle Spirits [Re] ZEKKAI NO KU⟫ Episode-4 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪Battle Spirits [Re] ZEKKAI NO KU⟫ Episode-5 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪Battle Spirits [Re] ZEKKAI NO KU⟫ Episode-6 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪Battle Spirits [Re] ZEKKAI NO KU⟫ Episode-7 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪Battle Spirits [Re] ZEKKAI NO KU⟫ Episode-8 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪Battle Spirits [Re] ZEKKAI NO KU⟫ Episode-9 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪Battle Spirits [Re] ZEKKAI NO KU⟫ Episode-10 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪Battle Spirits [Re] ZEKKAI NO KU⟫ Episode-11 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪Battle Spirits [Re] ZEKKAI NO KU⟫ Episode-12 (EN Sub / JP Dub)【Ani-One India】"
           ]
         },
         {
