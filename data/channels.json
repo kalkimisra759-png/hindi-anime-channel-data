@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:48:56Z",
+  "generated_at": "2026-12-30T13:56:23Z",
   "channels": [
     {
       "name": "Muse India",
@@ -76,6 +76,9 @@
           "duration": null,
           "video_count": 500,
           "video_titles": [
+            "《Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!》 - Character PV2 feat. Charlotte",
+            "《The Detective Is Already Dead Season 2》 - Preview of Episode 13",
+            "《The Detective Is Already Dead Season 2》 - Preview of Episode 12",
             "《Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!》 - Character PV1 feat. Yukito",
             "《I Got a CHEAT SKILL in ANOTHER WORLD and Became UNRIVALED in the REAL WORLD, Too》 - VA Greeting",
             "《Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!》 - PV2",
@@ -102,10 +105,7 @@
             "《The Detective Is Already Dead Season 2》 - Preview of Episode 03",
             "《Mushoku Tensei: Jobless Reincarnation Season 3》 - Part 2 Teaser PV",
             "《The Detective Is Already Dead Season 2》 - Preview of Episode 02",
-            "《A Certain Dark Item》 - Main PV",
-            "《Berserk of Gluttony S2》 - Teaser PV",
-            "《A Certain Dark Item》 - Teaser PV",
-            "《Berserk of Gluttony S2》 - Voice Actor PV"
+            "《A Certain Dark Item》 - Main PV"
           ]
         }
       ],
@@ -124,6 +124,12 @@
       "handle": "@AniOneIN",
       "channel_id": "UC67pLBZ_z4Gd46t6mW7uHjA",
       "videos": [
+        {
+          "id": "cNmmEBWED2U",
+          "title": "⟪MY HERO ACADEMIA⟫ Episode-82 (EN Sub / JP Dub)【Ani-One India】",
+          "url": "https://www.youtube.com/watch?v=cNmmEBWED2U",
+          "duration": null
+        },
         {
           "id": "ZhIUIunHxKY",
           "title": "CON-CON 2026: Asia’s First IP Mega Festival | Music, Creators, Brands & Entertainment! #concon ",
@@ -150,6 +156,35 @@
         }
       ],
       "playlists": [
+        {
+          "id": "PLCrQgrzEhX-Q",
+          "title": "⟪MY HERO ACADEMIA⟫ | Season 4",
+          "url": "https://www.youtube.com/watch?v=PLCrQgrzEhX-Q",
+          "duration": null,
+          "video_count": 20,
+          "video_titles": [
+            "⟪MY HERO ACADEMIA⟫ Episode-64 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪MY HERO ACADEMIA⟫ Episode-65 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪MY HERO ACADEMIA⟫ Episode-66 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪MY HERO ACADEMIA⟫ Episode-67 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪MY HERO ACADEMIA⟫ Episode-68 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪MY HERO ACADEMIA⟫ Episode-69 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪MY HERO ACADEMIA⟫ Episode-70 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪MY HERO ACADEMIA⟫ Episode-71 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪MY HERO ACADEMIA⟫ Episode-72 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪MY HERO ACADEMIA⟫ Episode-73 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪MY HERO ACADEMIA⟫ Episode-74 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪MY HERO ACADEMIA⟫ Episode-75 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪MY HERO ACADEMIA⟫ Episode-76 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪MY HERO ACADEMIA⟫ Episode-77 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪MY HERO ACADEMIA⟫ Episode-78 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪MY HERO ACADEMIA⟫ Episode-79 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪MY HERO ACADEMIA⟫ Episode-80 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪MY HERO ACADEMIA⟫ Episode-81 (EN Sub / JP Dub)【Ani-One India】",
+            "⟪MY HERO ACADEMIA⟫ Episode-82 (EN Sub / JP Dub)【Ani-One India】",
+            ""
+          ]
+        },
         {
           "id": "PLHns6hGo6sUA",
           "title": "⟪Battle Spirits [Re] ZEKKAI NO KU⟫",
