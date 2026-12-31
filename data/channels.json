@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:56:23Z",
+  "generated_at": "2026-12-31T14:11:13Z",
   "channels": [
     {
       "name": "Muse India",
@@ -76,6 +76,7 @@
           "duration": null,
           "video_count": 500,
           "video_titles": [
+            "《Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!》 - Character PV3 feat. Lumilia",
             "《Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!》 - Character PV2 feat. Charlotte",
             "《The Detective Is Already Dead Season 2》 - Preview of Episode 13",
             "《The Detective Is Already Dead Season 2》 - Preview of Episode 12",
@@ -104,8 +105,7 @@
             "《The Detective Is Already Dead Season 2》 - Preview of Episode 04",
             "《The Detective Is Already Dead Season 2》 - Preview of Episode 03",
             "《Mushoku Tensei: Jobless Reincarnation Season 3》 - Part 2 Teaser PV",
-            "《The Detective Is Already Dead Season 2》 - Preview of Episode 02",
-            "《A Certain Dark Item》 - Main PV"
+            "《The Detective Is Already Dead Season 2》 - Preview of Episode 02"
           ]
         }
       ],
@@ -124,12 +124,6 @@
       "handle": "@AniOneIN",
       "channel_id": "UC67pLBZ_z4Gd46t6mW7uHjA",
       "videos": [
-        {
-          "id": "cNmmEBWED2U",
-          "title": "⟪MY HERO ACADEMIA⟫ Episode-82 (EN Sub / JP Dub)【Ani-One India】",
-          "url": "https://www.youtube.com/watch?v=cNmmEBWED2U",
-          "duration": null
-        },
         {
           "id": "ZhIUIunHxKY",
           "title": "CON-CON 2026: Asia’s First IP Mega Festival | Music, Creators, Brands & Entertainment! #concon ",
@@ -183,27 +177,6 @@
             "⟪MY HERO ACADEMIA⟫ Episode-81 (EN Sub / JP Dub)【Ani-One India】",
             "⟪MY HERO ACADEMIA⟫ Episode-82 (EN Sub / JP Dub)【Ani-One India】",
             ""
-          ]
-        },
-        {
-          "id": "PLHns6hGo6sUA",
-          "title": "⟪Battle Spirits [Re] ZEKKAI NO KU⟫",
-          "url": "https://www.youtube.com/watch?v=PLHns6hGo6sUA",
-          "duration": null,
-          "video_count": 12,
-          "video_titles": [
-            "⟪Battle Spirits [Re] ZEKKAI NO KU⟫ Episode-1 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Battle Spirits [Re] ZEKKAI NO KU⟫ Episode-2 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Battle Spirits [Re] ZEKKAI NO KU⟫ Episode-3 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Battle Spirits [Re] ZEKKAI NO KU⟫ Episode-4 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Battle Spirits [Re] ZEKKAI NO KU⟫ Episode-5 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Battle Spirits [Re] ZEKKAI NO KU⟫ Episode-6 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Battle Spirits [Re] ZEKKAI NO KU⟫ Episode-7 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Battle Spirits [Re] ZEKKAI NO KU⟫ Episode-8 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Battle Spirits [Re] ZEKKAI NO KU⟫ Episode-9 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Battle Spirits [Re] ZEKKAI NO KU⟫ Episode-10 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Battle Spirits [Re] ZEKKAI NO KU⟫ Episode-11 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪Battle Spirits [Re] ZEKKAI NO KU⟫ Episode-12 (EN Sub / JP Dub)【Ani-One India】"
           ]
         },
         {
