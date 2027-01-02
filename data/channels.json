@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:45:58Z",
+  "generated_at": "2027-01-02T13:21:57Z",
   "channels": [
     {
       "name": "Muse India",
@@ -76,6 +76,7 @@
           "duration": null,
           "video_count": 500,
           "video_titles": [
+            "《Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!》 - Character PV5 feat. Sana",
             "《Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!》 - Character PV4 feat. Liverna",
             "《Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!》 - Character PV3 feat. Lumilia",
             "《Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!》 - Character PV2 feat. Charlotte",
@@ -104,8 +105,7 @@
             "《The Exiled Heavy Knight Knows How to Game the System》 - Looking back with Ruche",
             "《The Detective Is Already Dead Season 2》 - Preview of Episode 05",
             "《The Detective Is Already Dead Season 2》 - Preview of Episode 04",
-            "《The Detective Is Already Dead Season 2》 - Preview of Episode 03",
-            "《Mushoku Tensei: Jobless Reincarnation Season 3》 - Part 2 Teaser PV"
+            "《The Detective Is Already Dead Season 2》 - Preview of Episode 03"
           ]
         }
       ],
@@ -150,35 +150,6 @@
         }
       ],
       "playlists": [
-        {
-          "id": "PLCrQgrzEhX-Q",
-          "title": "⟪MY HERO ACADEMIA⟫ | Season 4",
-          "url": "https://www.youtube.com/watch?v=PLCrQgrzEhX-Q",
-          "duration": null,
-          "video_count": 20,
-          "video_titles": [
-            "⟪MY HERO ACADEMIA⟫ Episode-64 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-65 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-66 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-67 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-68 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-69 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-70 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-71 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-72 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-73 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-74 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-75 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-76 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-77 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-78 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-79 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-80 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-81 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-82 (EN Sub / JP Dub)【Ani-One India】",
-            "⟪MY HERO ACADEMIA⟫ Episode-83 (EN Sub / JP Dub)【Ani-One India】"
-          ]
-        },
         {
           "id": "PLhpMvmtHsuqLD3i3dDV2EkjG2_P2Hmjol",
           "title": "Jujutsu Kaisen | Understanding the Culling Games | Ani-One India",
